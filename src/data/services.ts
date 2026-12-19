@@ -3,10 +3,10 @@
  *
  * Order is intentional: it drives the Home Services composition, where the
  * first entry becomes the priority feature plate.
- *   1. WEB, SEO & GROWTH — shown publicly as "Web corporativa & SEO"
+ *   1. PORTALES & SISTEMAS B2B
  *   2. ECOMMERCE & SHOPIFY
- *   3. PORTALES & SISTEMAS B2B
- *   4. SISTEMAS & INTEGRACIONES
+ *   3. SISTEMAS & INTEGRACIONES
+ *   4. WEB, SEO & GROWTH — shown publicly as "Web corporativa & SEO"
  *
  * Each area is sold as a solution to a business problem, not as a list of
  * technologies. `problem` states the recognisable situation; `short` states
@@ -38,28 +38,25 @@ export interface ServiceArea {
 export const serviceAreas: ServiceArea[] = [
   {
     num: "01",
-    id: "growth",
-    title: "Web corporativa & SEO",
+    id: "b2b",
+    title: "Portales & Sistemas B2B",
     problem:
-      "Tu web no refleja tu negocio, no aparece en buscadores o no facilita el contacto.",
+      "Tus clientes profesionales consultan tarifas y hacen pedidos por varios canales.",
     short:
-      "Web a medida, rendimiento y SEO técnico para ganar visibilidad y generar consultas.",
-    audience: "Empresas y profesionales",
-    linkLabel: "Ver diseño web y SEO",
+      "Centraliza pedidos mayoristas y protege las tarifas de cada cliente profesional.",
+    audience: "Fabricantes y distribuidores",
+    linkLabel: "Ver soluciones B2B",
     problems: [
-      "Web que no comunica lo que haces ni genera consultas",
-      "Una web antigua, lenta o rota que conviene recuperar antes de rehacerla",
-      "No aparecer en búsquedas locales o sectoriales",
-      "Tomar decisiones sin datos fiables de tráfico y conversión",
+      "Dar de alta y validar empresas antes de mostrarles catálogo y precios",
+      "Gestionar referencias, tarifas restringidas, roles y condiciones por cuenta",
+      "Recibir pedidos y solicitudes de presupuesto entre email, teléfono y hojas de cálculo",
+      "Coordinar al comprador y al equipo comercial sin un recorrido claro de seguimiento",
     ],
     includes: [
-      "Diseño y desarrollo web, frontend y accesibilidad",
-      "Reparación, recuperación y ampliación de webs existentes",
-      "WordPress, Elementor y WooCommerce: diagnóstico, ajustes y mejoras",
-      "SEO técnico y local, Search Console y Perfil de Empresa en Google",
-      "Analítica, eventos y medición de conversión",
-      "CRO, rendimiento y mejora continua",
-      "Apoyo de IA en contenido y mantenimiento, con revisión manual",
+      "Registro y validación de empresas; usuarios, roles y permisos según el alcance",
+      "Catálogo privado, referencias y precios o tarifas restringidas por cuenta",
+      "Solicitudes de presupuesto, pedidos, reposición y seguimiento comercial",
+      "CRM, ERP u otras conexiones solo cuando sean necesarias y viables",
     ],
   },
   {
@@ -86,29 +83,6 @@ export const serviceAreas: ServiceArea[] = [
   },
   {
     num: "03",
-    id: "b2b",
-    title: "Portales & Sistemas B2B",
-    problem:
-      "Tus clientes profesionales consultan tarifas y hacen pedidos por varios canales.",
-    short:
-      "Centraliza pedidos mayoristas y protege las tarifas de cada cliente profesional.",
-    audience: "Fabricantes y distribuidores",
-    linkLabel: "Ver soluciones B2B",
-    problems: [
-      "Dar de alta y validar empresas antes de mostrarles catálogo y precios",
-      "Gestionar referencias, tarifas restringidas, roles y condiciones por cuenta",
-      "Recibir pedidos y solicitudes de presupuesto entre email, teléfono y hojas de cálculo",
-      "Coordinar al comprador y al equipo comercial sin un recorrido claro de seguimiento",
-    ],
-    includes: [
-      "Registro y validación de empresas; usuarios, roles y permisos según el alcance",
-      "Catálogo privado, referencias y precios o tarifas restringidas por cuenta",
-      "Solicitudes de presupuesto, pedidos, reposición y seguimiento comercial",
-      "CRM, ERP u otras conexiones solo cuando sean necesarias y viables",
-    ],
-  },
-  {
-    num: "04",
     id: "sistemas",
     title: "Sistemas & Integraciones",
     problem:
@@ -129,6 +103,32 @@ export const serviceAreas: ServiceArea[] = [
       "Automatización de flujos internos, con IA aplicada donde encaja y revisión humana",
       "Herramientas internas, paneles y aplicaciones a medida",
       "Consolidación y medición de datos",
+    ],
+  },
+  {
+    num: "04",
+    id: "growth",
+    title: "Web corporativa & SEO",
+    problem:
+      "Tu web no refleja tu negocio, no aparece en buscadores o no facilita el contacto.",
+    short:
+      "Web a medida, rendimiento y SEO técnico para ganar visibilidad y generar consultas.",
+    audience: "Empresas y profesionales",
+    linkLabel: "Ver diseño web y SEO",
+    problems: [
+      "Web que no comunica lo que haces ni genera consultas",
+      "Una web antigua, lenta o rota que conviene recuperar antes de rehacerla",
+      "No aparecer en búsquedas locales o sectoriales",
+      "Tomar decisiones sin datos fiables de tráfico y conversión",
+    ],
+    includes: [
+      "Diseño y desarrollo web, frontend y accesibilidad",
+      "Reparación, recuperación y ampliación de webs existentes",
+      "WordPress, Elementor y WooCommerce: diagnóstico, ajustes y mejoras",
+      "SEO técnico y local, Search Console y Perfil de Empresa en Google",
+      "Analítica, eventos y medición de conversión",
+      "CRO, rendimiento y mejora continua",
+      "Apoyo de IA en contenido y mantenimiento, con revisión manual",
     ],
   },
 ];

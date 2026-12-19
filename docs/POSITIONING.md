@@ -31,7 +31,7 @@ They buy **outcomes and reduced friction**, not technology. They care about thei
 3. **SISTEMAS & INTEGRACIONES** — integrations, workflows, connected data, internal tools. Automation is one capability inside this area, never a separate specialisation.
 4. **WEB, SEO & GROWTH** (shown publicly as "Web corporativa & SEO") — corporate web, repair/recovery and extension of existing websites, technical/local SEO, analytics and conversion.
 
-On the Home the four areas are ordered with **Web corporativa & SEO** first, because a professional website and the repair or improvement of an existing one are the fastest entry point for new work. This is a Home presentation order, not a change of depth: Ecommerce and B2B keep their full commercial weight, their dedicated routes and their evidence.
+On the Home the four areas are ordered **Portales & Sistemas B2B → Ecommerce & Shopify → Sistemas & Integraciones → Web corporativa & SEO** (December 2026 repositioning toward commerce and systems). Web and repair keep their dedicated routes and the Web Rescue entry offer; this is a Home presentation order, not a removal of depth.
 
 Design (UI/UX), frontend development, web, technical/local SEO, analytics, CRO, accessibility, performance and integrations are **capabilities** used across those areas. They are supporting means, never the headline or a separate top-level service. Do not promise every capability on every engagement.
 
@@ -138,7 +138,7 @@ frnq.studio  English, technical  →  shows craft and evidence (external link)
 
 ## Current status
 
-- **CURRENT.** The Home acquisition order is Web corporativa & SEO → Ecommerce & Shopify → Portales & Sistemas B2B → Sistemas & Integraciones. Its commercial brutalist identity is preserved; the **Revisión y reparación web** block (`#revision-web`) remains the entry offer, with a discreet block for businesses of any type and sector (retail, hospitality, industry, services, professionals and B2B). This does not remove Ecommerce/B2B depth or evidence.
+- **CURRENT.** The Home acquisition order is Portales & Sistemas B2B → Ecommerce & Shopify → Sistemas & Integraciones → Web corporativa & SEO. Its commercial brutalist identity is preserved; the **Revisión y reparación web** block (`#revision-web`) remains the entry offer, with a discreet block for businesses of any type and sector (retail, hospitality, industry, services, professionals and B2B). This does not remove Ecommerce/B2B depth or evidence.
 - The organic-search scope includes static solution routes for Ecommerce & Shopify, Portales & Sistemas B2B, Sistemas & Integraciones and Web corporativa & SEO (`/soluciones/desarrollo-web/`, covering diseño y desarrollo web a medida, including natural Granada relevance on one canonical page), plus the repair-intent route below; these deepen the existing offer without creating new specialisations or city doorway pages.
 - **Repair landing** (`/soluciones/revision-web/`) is the repair-intent page: fixing, updating and improving an existing website (WordPress, Elementor, WooCommerce), starting from the Diagnóstico Web 360 (99 €, descontable de una reparación elegible) and landing repair (desde 299 €) reused from the Home Web Rescue block. Creating or redesigning a site stays on `/soluciones/desarrollo-web/`.
 - Further routes require distinct search intent and useful evidence-led content; no city doorway pages.

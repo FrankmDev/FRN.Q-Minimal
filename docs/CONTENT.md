@@ -24,7 +24,7 @@ All editable commercial copy lives in `src/data/*`:
 | `projects.ts` | Collection accessor (`getProjects`), category/status labels, case groups for `/casos/`, case paths |
 | `guias.ts` | Guides accessor (`getGuides`), `guidePath` and `formatEditorialDate` |
 | `navigation.ts` | Primary navigation and header CTA |
-| `services.ts` | The four commercial areas (Home order: Web corporativa & SEO first), each with its problem, outcome and section copy |
+| `services.ts` | The four commercial areas (Home order: Portales & Sistemas B2B first), each with its problem, outcome and section copy |
 | `solutions.ts` | The four focused solution pages: unique metadata, audience, process, integration scope, page-specific blocks (`webDetails`, `b2bDetails`), evidence selection, FAQs and cross-links |
 | `pricing.ts` | The public price reference: the published starting points (`START`, `STUDIO`, `PRESENCE`, `BUSINESS`, `SHOPIFY`, `CARE`), the Web Rescue entry offers, the three pricing modes, the written-conditions copy, the `/precios/` FAQ and page copy. Every visible amount comes from here |
 | `support.ts` | The FRN.Q Support page (`/soporte/`) copy: differences, capabilities, scope, onboarding and FAQs. The public CARE starting point is read from `pricing.ts`; `/precios/` remains the full reference |

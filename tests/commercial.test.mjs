@@ -19,8 +19,8 @@ test("the approved public price references stay central and discovery-led work h
   expect(webRescueOffers().map((offer) => offer.price ?? offer.priceSpecification.minPrice)).toEqual(webRescueCopy.prices.filter(({ amount }) => amount).map(({ amount }) => amount));
 });
 
-test("Home keeps web first and every solution resolves to a valid consultation type", () => {
-  expect(serviceAreas.map(({ id }) => id)).toEqual(["growth", "ecommerce", "b2b", "sistemas"]);
+test("Home leads with B2B commerce and every solution resolves to a valid consultation type", () => {
+  expect(serviceAreas.map(({ id }) => id)).toEqual(["b2b", "ecommerce", "sistemas", "growth"]);
   for (const solution of solutionPages) expect(isContactType(solutionContactTypes[solution.id])).toBe(true);
   expect(isContactType(agencyCollaboration.contactType)).toBe(true);
   expect(agencyCollaboration.process.at(-1).title).toBe("QA y entrega");
