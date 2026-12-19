@@ -41,10 +41,10 @@ export const serviceAreas: ServiceArea[] = [
     id: "b2b",
     title: "Portales & Sistemas B2B",
     problem:
-      "Tus clientes profesionales consultan tarifas y hacen pedidos por varios canales.",
+      "Tus clientes profesionales consultan tarifas y hacen pedidos por email, teléfono o mensajes, mientras el equipo gestiona cuentas y referencias por separado.",
     short:
-      "Centraliza pedidos mayoristas y protege las tarifas de cada cliente profesional.",
-    audience: "Fabricantes y distribuidores",
+      "Ordena el canal mayorista con cuentas verificadas, tarifas por cliente, catálogo privado y pedidos en un mismo portal.",
+    audience: "Fabricantes, mayoristas y distribuidores",
     linkLabel: "Ver soluciones B2B",
     problems: [
       "Dar de alta y validar empresas antes de mostrarles catálogo y precios",
@@ -64,9 +64,9 @@ export const serviceAreas: ServiceArea[] = [
     id: "ecommerce",
     title: "Ecommerce & Shopify",
     problem:
-      "Quieres vender online o tu tienda actual dificulta la compra y la gestión.",
+      "Necesitas abrir o mejorar un canal de venta online sin separar la tienda de la gestión de catálogo, stock y pedidos.",
     short:
-      "Tiendas Shopify con catálogo organizado, compra clara y gestión conectada.",
+      "Ecommerce sobre Shopify o a medida, con catálogo, variantes, compra y operación definidos como un mismo recorrido.",
     audience: "Marcas que venden online",
     linkLabel: "Ver soluciones ecommerce",
     problems: [
@@ -86,10 +86,10 @@ export const serviceAreas: ServiceArea[] = [
     id: "sistemas",
     title: "Sistemas & Integraciones",
     problem:
-      "Repites tareas y copias datos entre herramientas desconectadas.",
+      "Tu equipo repite tareas, mueve datos a mano y depende de varias herramientas que no comparten la misma información.",
     short:
-      "Integraciones, automatización e IA aplicada a procesos para reducir trabajo manual y errores.",
-    audience: "Equipos con datos dispersos",
+      "Conecta herramientas y ordena flujos de trabajo para reducir duplicidades, errores y tareas manuales; IA solo cuando aporta valor y puede supervisarse.",
+    audience: "Empresas con procesos y herramientas desconectados",
     linkLabel: "Ver integraciones",
     problems: [
       "Datos de venta, stock, facturación o CRM repartidos en sistemas que no se hablan",
@@ -110,9 +110,9 @@ export const serviceAreas: ServiceArea[] = [
     id: "growth",
     title: "Web corporativa & SEO",
     problem:
-      "Tu web no refleja tu negocio, no aparece en buscadores o no facilita el contacto.",
+      "Tu web no explica bien tu actividad, no aparece en búsquedas relevantes o no facilita que un posible cliente contacte.",
     short:
-      "Web a medida, rendimiento y SEO técnico para ganar visibilidad y generar consultas.",
+      "Web corporativa, rendimiento y SEO técnico para explicar mejor tu actividad y facilitar que te encuentren y contacten.",
     audience: "Empresas y profesionales",
     linkLabel: "Ver diseño web y SEO",
     problems: [
@@ -145,5 +145,5 @@ export const servicesCopy = {
   titleLine: "Para vender.",
   titleHighlight: "Y para operar.",
   lead:
-    "Tienda online, portal B2B, automatización e integraciones, y web a medida. Cuatro áreas para vender mejor y ordenar la operación.",
+    "Portales B2B, ecommerce, integraciones y desarrollo web. Soluciones distintas para ordenar el canal comercial, conectar la operación y facilitar la relación con tus clientes.",
 } as const;
