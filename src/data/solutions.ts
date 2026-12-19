@@ -151,7 +151,7 @@ export const solutionPages: SolutionPage[] = [
       "Desarrollo y mejora de tiendas Shopify a medida: catálogo, variantes, checkout, pagos, pedidos, SEO ecommerce y analítica.",
     h1: "Desarrollo de tiendas online y Shopify",
     intro:
-      "Diseño y desarrollo tiendas online para lanzar un canal de venta, migrar desde otra plataforma o mejorar una tienda existente. Organizo el catálogo, simplifico el proceso de compra y adapto la solución a la gestión diaria de tu negocio. Shopify es la base cuando encaja con tus necesidades.",
+      "Diseño y desarrollo tiendas online para lanzar un canal de venta, migrar de plataforma o mejorar una tienda existente. El trabajo conecta catálogo, variantes, compra y gestión diaria para que la tienda encaje con la operación del negocio. Shopify es la opción de partida cuando cubre los requisitos sin añadir complejidad innecesaria.",
     audience:
       "Marcas y empresas que venden producto online y necesitan lanzar una tienda, cambiar de plataforma o resolver fricciones concretas sin perder de vista cómo se gestionará después.",
     systemDescription:
@@ -329,9 +329,9 @@ export const solutionPages: SolutionPage[] = [
       "Portal B2B y catálogo mayorista para fabricantes y distribuidores: registro de empresas, precios privados, referencias y pedidos online.",
     h1: "Portal B2B para vender a clientes profesionales",
     intro:
-      "Digitalizo la venta mayorista de fabricantes y distribuidores: tus clientes profesionales pueden registrarse, consultar referencias y tarifas autorizadas y preparar pedidos en un mismo portal. El alcance se adapta a tu proceso, desde un catálogo privado hasta un sistema comercial completo.",
+      "Diseño portales para fabricantes y distribuidores que venden a clientes profesionales. Cada empresa accede a las referencias, tarifas y funciones que le corresponden; puede consultar catálogo, solicitar presupuesto, preparar pedidos o repetir compras según las reglas comerciales. El alcance parte de tu proceso actual, desde un catálogo privado hasta un portal con cuentas, pedidos y administración.",
     audience:
-      "Empresas que venden a otras empresas y necesitan ordenar catálogo, condiciones comerciales y pedidos sin obligar a todos sus clientes a comprar de la misma manera.",
+      "Fabricantes, mayoristas y distribuidores que gestionan cuentas profesionales, tarifas distintas, referencias y pedidos recurrentes, y necesitan un canal digital que respete sus condiciones comerciales.",
     systemDescription:
       "El ecommerce B2B puede empezar con un catálogo mayorista privado y pedidos sencillos, o convertirse en un portal comercial con cuentas, reglas y recorridos distintos. Se implementa solo lo que el proceso necesita.",
     integrationDescription:
@@ -474,7 +474,7 @@ export const solutionPages: SolutionPage[] = [
       "Integraciones entre herramientas, APIs y sistemas, automatización de pedidos y stock y herramientas internas a medida para tu empresa.",
     h1: "Conecta los sistemas y datos de tu empresa",
     intro:
-      "Conecto las herramientas de tu empresa para reducir tareas repetitivas, duplicidades y errores. Reviso primero cómo gestionas pedidos, stock, clientes y datos; después defino qué integrar, automatizar o desarrollar a medida.",
+      "Analizo cómo circulan los pedidos, clientes, productos y datos entre las herramientas de tu empresa. A partir de ese mapa, defino qué integrar, qué tarea conviene automatizar y cuándo hace falta una herramienta interna. El objetivo no es automatizarlo todo: es eliminar pasos manuales y errores donde la mejora sea verificable.",
     audience:
       "Equipos que gestionan pedidos, stock, facturación, clientes o reporting en varias herramientas y necesitan entender cómo hacerlas trabajar juntas.",
     systemDescription:
@@ -581,7 +581,7 @@ export const solutionPages: SolutionPage[] = [
       "Automatización de pedidos para distribuidores y fabricantes: un flujo único con validación, estados y conexión con ERP o CRM.",
     h1: "Automatización de la gestión de pedidos",
     intro:
-      "Si tus pedidos llegan por email, teléfono, WhatsApp u hojas de cálculo y alguien los reescribe a mano en otro sistema, el problema no es el volumen: es que no existe un flujo único. Diseño ese flujo: cómo entra el pedido, qué se valida, quién lo revisa y a qué sistema pasa.",
+      "Si los pedidos llegan por email, teléfono, WhatsApp o archivos y alguien tiene que interpretarlos y volver a introducirlos en otro sistema, hay un proceso que merece revisarse. Diseño el flujo de entrada, identificación de cliente y referencias, validación de cantidades y condiciones, revisión de excepciones y registro en el sistema que corresponda. La automatización empieza por el tramo que sea viable y aporte una mejora real.",
     audience:
       "Distribuidores, mayoristas y fabricantes con varios canales de entrada de pedidos, clientes recurrentes y un equipo comercial o administrativo que copia datos entre herramientas.",
     problems: [
@@ -678,7 +678,7 @@ export const solutionPages: SolutionPage[] = [
     faqs: [
       {
         q: "¿Qué incluye el diagnóstico de procesos?",
-        a: "Una primera conversación para entender cómo recibes pedidos, qué herramientas usas, qué tareas repites a mano y dónde pierdes tiempo. Sirve para cualificar el encargo y decidir si tiene sentido una propuesta; no es una consultoría gratuita extensa.",
+        a: "Una primera conversación para entender los canales de entrada, las herramientas implicadas, quién valida los pedidos y dónde se repite trabajo. Sirve para valorar el encaje y decidir si procede una propuesta de alcance; no sustituye un análisis operativo completo.",
       },
       {
         q: "¿Cuánto cuesta automatizar la gestión de pedidos?",
