@@ -114,7 +114,7 @@ export const serviceAreas: ServiceArea[] = [
     problem:
       "Repites tareas y copias datos entre herramientas desconectadas.",
     short:
-      "Integraciones, automatización y herramientas internas para reducir trabajo manual y errores.",
+      "Integraciones, automatización e IA aplicada a procesos para reducir trabajo manual y errores.",
     audience: "Equipos con datos dispersos",
     linkLabel: "Ver integraciones",
     problems: [
@@ -126,7 +126,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     includes: [
       "Integraciones entre herramientas y servicios que ya usas",
-      "Automatización de tareas y flujos internos",
+      "Automatización de flujos internos, con IA aplicada donde encaja y revisión humana",
       "Herramientas internas, paneles y aplicaciones a medida",
       "Consolidación y medición de datos",
     ],
@@ -145,5 +145,5 @@ export const servicesCopy = {
   titleLine: "Para vender.",
   titleHighlight: "Y para operar.",
   lead:
-    "Web a medida, tienda online, portal B2B y sistemas conectados. Cuatro áreas para vender mejor y ordenar la operación.",
+    "Tienda online, portal B2B, automatización e integraciones, y web a medida. Cuatro áreas para vender mejor y ordenar la operación.",
 } as const;

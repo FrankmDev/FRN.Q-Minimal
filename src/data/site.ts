@@ -26,7 +26,7 @@ export const siteConfig = {
     country: "ES",
   },
   description:
-    "FRN.Q es un estudio técnico independiente en Granada especializado en comercio digital, portales B2B, integraciones y sistemas para empresas.",
+    "FRN.Q es un estudio técnico independiente en Granada especializado en comercio digital, portales B2B, automatización, integraciones e IA aplicada para empresas.",
 } as const;
 
 /**
