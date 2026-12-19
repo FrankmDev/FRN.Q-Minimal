@@ -26,12 +26,12 @@ They buy **outcomes and reduced friction**, not technology. They care about thei
 
 ## Commercial hierarchy (priority order)
 
-1. **ECOMMERCE & SHOPIFY** — D2C selling: catalogue, product, checkout, measurement, connected operations.
-2. **PORTALES & SISTEMAS B2B** — professional customers: private prices, orders, accounts, roles, portals.
-3. **SISTEMAS & INTEGRACIONES** — integrations, workflows, connected data, internal tools. Automation is one capability inside this area, never a separate specialisation.
-4. **WEB, SEO & GROWTH** (shown publicly as "Web corporativa & SEO") — corporate web, repair/recovery and extension of existing websites, technical/local SEO, analytics and conversion.
+1. **PORTALES & SISTEMAS B2B** — professional customers: company access, account-specific terms, private catalogues, orders and repeat purchasing.
+2. **ECOMMERCE & SHOPIFY** — D2C selling: catalogue, product discovery, variants, checkout, measurement and connected operations.
+3. **SISTEMAS & INTEGRACIONES** — integrations, workflows, connected data, internal tools and carefully scoped automation. AI is a supporting capability, not a separate specialisation.
+4. **WEB, SEO & GROWTH** (shown publicly as "Web corporativa & SEO") — corporate websites, repair and improvement of existing sites, technical/local SEO, analytics and conversion.
 
-On the Home the four areas are ordered **Portales & Sistemas B2B → Ecommerce & Shopify → Sistemas & Integraciones → Web corporativa & SEO** (December 2026 repositioning toward commerce and systems). Web and repair keep their dedicated routes and the Web Rescue entry offer; this is a Home presentation order, not a removal of depth.
+The Home, service cards and case archive follow the same order: **Portales & Sistemas B2B → Ecommerce & Shopify → Sistemas & Integraciones → Web corporativa & SEO**. Web and repair keep their dedicated routes and the Web Rescue entry offer; this hierarchy gives priority to the business systems FRN.Q is developing without removing the web work that remains a valid source of projects.
 
 Design (UI/UX), frontend development, web, technical/local SEO, analytics, CRO, accessibility, performance and integrations are **capabilities** used across those areas. They are supporting means, never the headline or a separate top-level service. Do not promise every capability on every engagement.
 
