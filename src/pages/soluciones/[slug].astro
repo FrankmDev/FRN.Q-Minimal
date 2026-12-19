@@ -144,7 +144,7 @@ const faqSchema = {
             <h2 id="problems-title">El problema que ordenamos</h2>
           </div>
           <ul class="solution-list">
-            {service.problems.map((problem) => <li>{problem}</li>)}
+            {(solution.problems ?? service.problems).map((problem) => <li>{problem}</li>)}
           </ul>
         </div>
       </section>
@@ -201,7 +201,7 @@ const faqSchema = {
             <p>{solution.systemDescription}</p>
           </div>
           <ul class="solution-list">
-            {service.includes.map((item) => <li>{item}</li>)}
+            {(solution.includes ?? service.includes).map((item) => <li>{item}</li>)}
           </ul>
         </div>
       </section>

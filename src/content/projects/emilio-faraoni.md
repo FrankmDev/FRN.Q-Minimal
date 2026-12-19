@@ -9,16 +9,16 @@ url: "https://emiliofaraoni.es/"
 urlLabel: "Ver web"
 order: 1
 serviceArea: "b2b"
-tagline: "Plataforma de comercio mayorista B2B con catálogo, tarifas privadas, pedidos rápidos y gestión comercial."
+tagline: "Canal mayorista B2B: acceso verificado, tarifas privadas, pedido por referencia y gestión comercial en un solo sistema."
 summary:
   business: "Fabricante y distribuidor de cinturones, bolsos, paraguas y complementos para clientes profesionales."
   challenge: "Digitalizar la venta mayorista, proteger condiciones comerciales y facilitar pedidos por referencia y reposiciones."
   delivered: "Plataforma B2B a medida con catálogo, cuentas verificadas, tarifas privadas, pedido rápido, historial y administración comercial."
   decision: "Separar catálogo público, datos comerciales y gestión de pedidos mediante permisos en servidor y operaciones de base de datos."
   outcome: "Un canal de venta profesional y un área de gestión que conectan compradores, catálogo y pedidos en un único sistema."
-context: "Emilio Faraoni es un fabricante y distribuidor familiar de Elche especializado en cinturones, bolsos, paraguas y complementos. Su operativa exige gestionar referencias, variantes, tarifas restringidas y pedidos de clientes profesionales recurrentes."
-problem: "La venta mayorista necesita ofrecer un catálogo amplio sin revelar tarifas a visitantes no autorizados. Los compradores deben localizar referencias, preparar pedidos con múltiples variantes y repetir compras; la empresa debe validar clientes y controlar las solicitudes comerciales."
-objective: "Construir un canal digital B2B completo que facilite la consulta, el pedido recurrente y la gestión comercial manteniendo las condiciones de venta bajo control de la empresa."
+context: "Emilio Faraoni es un fabricante y distribuidor familiar de Elche que vende cinturones, bolsos, paraguas y complementos a clientes profesionales. Su canal mayorista maneja muchas referencias y variantes, condiciones comerciales restringidas y pedidos recurrentes de los mismos clientes."
+problem: "Vender a profesionales exige mostrar un catálogo amplio sin exponer tarifas a cualquiera, validar quién es cliente profesional, y permitir que prepare pedidos con muchas variantes y los repita sin pasar por email o teléfono. Del lado de la empresa, alguien debe aprobar cuentas, recibir pedidos estructurados y hacerles seguimiento. Sin un sistema, ese trabajo depende de intercambios manuales."
+objective: "Dar a la empresa un canal mayorista controlado: catálogo público, acceso aprobado a precios, preparación rápida de pedidos para compradores habituales y un único área para gestionar cuentas, pedidos y seguimiento."
 scope:
   - "Catálogo público, búsqueda por referencia y filtros por atributos"
   - "Registro empresarial, documentación y aprobación profesional"
@@ -27,7 +27,7 @@ scope:
   - "Historial de pedidos, reposición y favoritos"
   - "Administración de clientes, pedidos y seguimiento comercial"
   - "SEO técnico, fotografía de producto y analítica con consentimiento"
-solution: "He desarrollado una plataforma con Astro y Supabase que integra catálogo público, acceso profesional, precios protegidos, favoritos, cesta, pedido rápido por referencia e historial con reposición. La empresa administra altas, pedidos y seguimiento comercial desde un entorno privado, sin imponer pagos online al proceso mayorista."
+solution: "La plataforma separa lo que ve cualquiera (catálogo) de lo que solo ven las empresas aprobadas (precios y pedido). El comprador busca por referencia, monta pedidos con colores y tallas, guarda favoritos y repite compras anteriores. El equipo revisa altas y documentación, gestiona pedidos y hace seguimiento desde un entorno privado. Técnicamente es una aplicación Astro y Supabase en Vercel; la tecnología sostiene las reglas comerciales, no define el proyecto."
 features:
   - title: "Catálogo y búsqueda profesional"
     description: "Productos organizados por familias y variantes, búsqueda por referencia, nombre y material, filtros y paginación."
@@ -44,7 +44,7 @@ decisions:
     description: "Permisos en servidor, RLS y operaciones atómicas en PostgreSQL protegen precios, cuentas y pedidos multivariante."
   - title: "Diseñar para la compra mayorista recurrente"
     description: "La búsqueda por referencia, los favoritos y la reposición se adaptan a profesionales que ya conocen los productos."
-result: "La empresa dispone de un canal B2B publicado que conecta catálogo, clientes autorizados, pedidos y administración comercial. Los profesionales pueden localizar referencias, preparar pedidos y repetir compras; el equipo mantiene el control de las tarifas y la tramitación. El sistema puede evolucionar sobre una base de datos y permisos propios."
+result: "La empresa dispone de un canal mayorista publicado que conecta catálogo, clientes autorizados, pedidos y administración comercial. Este caso documenta lo que existe y cómo está construido. No se atribuyen cifras de ventas, tiempo ahorrado ni costes: requerirían datos de antes y después de la operación del cliente."
 technologies:
   - "Astro"
   - "TypeScript"

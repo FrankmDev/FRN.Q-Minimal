@@ -1,7 +1,7 @@
 import { serviceAreas } from "./services";
 import { webRescueDiagnosis } from "./web-rescue";
 
-export type SolutionId = "ecommerce" | "b2b" | "sistemas" | "growth";
+export type SolutionId = "ecommerce" | "b2b" | "sistemas" | "growth" | "pedidos";
 
 export interface SolutionFaq {
   q: string;
@@ -97,6 +97,12 @@ export interface SystemsDetails {
 
 export interface SolutionPage {
   id: SolutionId;
+  /** Service area this page belongs to when its id is not an area id. */
+  parentArea?: SolutionId;
+  /** Overrides the area problems list for pages with a narrower intent. */
+  problems?: string[];
+  /** Overrides the area scope list for pages with a narrower intent. */
+  includes?: string[];
   slug: string;
   title: string;
   description: string;
@@ -526,7 +532,7 @@ export const solutionPages: SolutionPage[] = [
           "Pruebo el flujo acordado y entrego accesos y documentación para mantenerlo.",
       },
     ],
-    relatedSolutions: ["ecommerce", "b2b"],
+    relatedSolutions: ["pedidos", "ecommerce", "b2b"],
     ctas: {
       hero: "Revisemos tus procesos",
       mid: "Revisemos qué se hace a mano",
@@ -563,6 +569,132 @@ export const solutionPages: SolutionPage[] = [
       {
         q: "¿Hasta dónde se puede automatizar sin rehacer toda la operación?",
         a: "Se empieza por los pasos que más tiempo o errores generan. Una automatización avanzada o una integración completa se plantean solo después de revisar los sistemas y comprobar que son viables; no se promete un ERP nuevo ni conectar todo sin ese análisis.",
+      },
+    ],
+  },
+  {
+    id: "pedidos",
+    parentArea: "sistemas",
+    slug: "automatizacion-pedidos",
+    title: "Automatización de gestión de pedidos para distribuidores | FRN.Q",
+    description:
+      "Automatización de pedidos para distribuidores y fabricantes: un flujo único con validación, estados y conexión con ERP o CRM.",
+    h1: "Automatización de la gestión de pedidos",
+    intro:
+      "Si tus pedidos llegan por email, teléfono, WhatsApp u hojas de cálculo y alguien los reescribe a mano en otro sistema, el problema no es el volumen: es que no existe un flujo único. Diseño ese flujo: cómo entra el pedido, qué se valida, quién lo revisa y a qué sistema pasa.",
+    audience:
+      "Distribuidores, mayoristas y fabricantes con varios canales de entrada de pedidos, clientes recurrentes y un equipo comercial o administrativo que copia datos entre herramientas.",
+    problems: [
+      "Pedidos que llegan por email, teléfono y hojas de cálculo, cada uno con su formato",
+      "Datos reescritos a mano en el ERP, la facturación o el stock, con errores de referencia, cantidad o tarifa",
+      "Sin un estado claro por pedido: qué se ha recibido, qué se ha validado y qué falta",
+      "Reposiciones de clientes habituales que se rehacen desde cero cada vez",
+      "Un proceso que solo funciona si lo hace la persona que lo conoce",
+    ],
+    includes: [
+      "Punto de entrada único de pedidos: formulario, portal o carga estructurada",
+      "Validación de referencias, cantidades y condiciones del cliente antes de aceptar el pedido",
+      "Estados de pedido y seguimiento visibles para el equipo",
+      "Envío del pedido a ERP, CRM, facturación u hoja de operación cuando la conexión es viable",
+      "Avisos y excepciones: lo que no encaja se deriva a una persona, no se descarta",
+      "Panel o vista de operación para el equipo comercial y administrativo",
+    ],
+    systemDescription:
+      "La mayor parte del valor está en ordenar la entrada y la validación del pedido, no en automatizar todo. Se empieza por el tramo que más trabajo manual y errores genera, y se amplía solo cuando ese primer tramo funciona.",
+    integrationDescription:
+      "Qué se puede conectar depende de las interfaces de cada herramienta. Antes de proponer una automatización reviso cómo recibe y registra pedidos tu empresa hoy, qué sistema debe ser fuente de cada dato y qué permite cada API.",
+    integrationExamples: [
+      "ERP y software de facturación o gestión de stock",
+      "CRM y herramientas de seguimiento comercial",
+      "Ecommerce o portal B2B de la empresa",
+      "Email, formularios y hojas de cálculo como canales de entrada",
+    ],
+    systemsDetails: {
+      tag: "Cómo se decide",
+      title: "Qué se automatiza y qué no",
+      lead: "Un pedido mal interpretado cuesta más que uno gestionado a mano. Por eso cada paso se clasifica antes de automatizarlo.",
+      decisions: [
+        {
+          title: "Entrada única",
+          description:
+            "Se define por dónde debe entrar un pedido y en qué formato mínimo, para dejar de interpretar mensajes distintos.",
+        },
+        {
+          title: "Validación antes de procesar",
+          description:
+            "Referencias, cantidades, tarifas y condiciones del cliente se comprueban contra los datos de la empresa antes de aceptar el pedido.",
+        },
+        {
+          title: "Humano donde importa",
+          description:
+            "Los casos dudosos pasan a revisión. Cuando se aplica IA para leer correos o documentos, el resultado se valida antes de registrarse.",
+        },
+      ],
+      note: "No se promete conectar cualquier ERP ni eliminar toda intervención. Se define qué es viable con tus sistemas y qué queda manual.",
+    },
+    process: [
+      {
+        title: "Diagnóstico del proceso",
+        description:
+          "Una primera conversación para entender cómo recibes pedidos, qué herramientas usas y dónde se repite trabajo.",
+      },
+      {
+        title: "Mapa de sistemas y datos",
+        description:
+          "Defino qué sistema manda sobre cada dato y qué interfaces ofrece cada uno.",
+      },
+      {
+        title: "Diseño del flujo",
+        description:
+          "Entrada, validación, estados, excepciones y conexión con tus sistemas, con alcance y límites por escrito.",
+      },
+      {
+        title: "Implementación y traspaso",
+        description:
+          "Construyo y pruebo el tramo acordado y entrego documentación y accesos para operarlo.",
+      },
+    ],
+    relatedSolutions: ["b2b", "sistemas"],
+    evidenceCategories: ["b2b"],
+    evidenceNote:
+      "El proyecto relacionado es un portal B2B con pedido por referencia, reposición y administración de pedidos. Todavía no hay publicado un caso de automatización con ERP o CRM.",
+    ctas: {
+      hero: "Solicitar diagnóstico de procesos",
+      mid: "Solicitar diagnóstico de procesos",
+      closing: "Cuéntame cómo gestionas hoy tus pedidos",
+    },
+    jump: [
+      { href: "#problema", label: "El problema" },
+      { href: "#decision", label: "Qué automatizar" },
+      { href: "#alcance", label: "Alcance" },
+      { href: "#proceso", label: "Proceso" },
+      { href: "#faq-title", label: "Preguntas frecuentes" },
+    ],
+    headings: {
+      integrations: { tag: "Qué se conecta", title: "Sistemas que pueden participar" },
+      process: { tag: "Cómo trabajo", title: "Del pedido manual al flujo definido" },
+      evidence: { tag: "Evidencia publicada", title: "Proyecto relacionado" },
+    },
+    faqs: [
+      {
+        q: "¿Qué incluye el diagnóstico de procesos?",
+        a: "Una primera conversación para entender cómo recibes pedidos, qué herramientas usas, qué tareas repites a mano y dónde pierdes tiempo. Sirve para cualificar el encargo y decidir si tiene sentido una propuesta; no es una consultoría gratuita extensa.",
+      },
+      {
+        q: "¿Cuánto cuesta automatizar la gestión de pedidos?",
+        a: "No hay tarifa cerrada: depende de los sistemas implicados, el volumen y lo crítico que sea el proceso. Presupuesto después de entender el alcance, con entregables y límites por escrito.",
+      },
+      {
+        q: "¿Se puede conectar con mi ERP?",
+        a: "Depende de si el ERP ofrece API u otra vía de integración y de qué permisos concede. Lo compruebo antes de definir el alcance y lo dejo documentado, incluida la parte que no sea viable.",
+      },
+      {
+        q: "¿Se usa IA para leer pedidos por email?",
+        a: "Solo cuando encaja en el proceso, y con validación humana de lo que se registra. La IA es un recurso puntual dentro del flujo, no el punto de partida.",
+      },
+      {
+        q: "¿Puedo empezar por una parte?",
+        a: "Sí, y es lo recomendable: se empieza por el tramo con más trabajo manual o más errores y se amplía cuando funciona.",
       },
     ],
   },
@@ -768,7 +900,7 @@ export function getSolutionBySlug(slug: string): SolutionPage | undefined {
 }
 
 export function getSolutionForService(serviceId: string): SolutionPage | undefined {
-  return solutionPages.find((solution) => solution.id === serviceId);
+  return solutionPages.find((solution) => solution.id === serviceId && !solution.parentArea);
 }
 
 export function solutionPath(slug: string): string {
@@ -776,7 +908,7 @@ export function solutionPath(slug: string): string {
 }
 
 export function getServiceForSolution(solution: SolutionPage) {
-  return serviceAreas.find((service) => service.id === solution.id);
+  return serviceAreas.find((service) => service.id === (solution.parentArea ?? solution.id));
 }
 
 /**
@@ -812,4 +944,5 @@ export const solutionContactTypes: Record<SolutionId, string> = {
   b2b: "portal",
   sistemas: "sistema",
   growth: "web",
+  pedidos: "sistema",
 };
