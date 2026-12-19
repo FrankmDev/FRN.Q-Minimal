@@ -61,17 +61,17 @@ export interface CaseGroup {
 
 export const caseGroups: CaseGroup[] = [
   {
+    id: "b2b",
+    label: "Portal / Commerce B2B",
+    short: "Empresas verificadas, condiciones por cuenta y pedidos profesionales.",
+    categories: ["b2b"],
+    emphasis: "primary",
+  },
+  {
     id: "ecommerce",
     label: "E-commerce D2C",
     short: "Tienda online con catálogo, variantes y compra directa.",
     categories: ["ecommerce"],
-    emphasis: "primary",
-  },
-  {
-    id: "b2b",
-    label: "Portal / Commerce B2B",
-    short: "Clientes profesionales, precios privados y pedidos.",
-    categories: ["b2b"],
     emphasis: "secondary",
   },
   {
