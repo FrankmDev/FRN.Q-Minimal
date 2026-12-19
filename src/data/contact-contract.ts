@@ -23,7 +23,6 @@ export const CONTACT_TYPES = [
   { value: "reparacion", label: "Reparación / mejora web" },
   { value: "soporte", label: "Soporte y mantenimiento" },
   { value: "seo", label: "SEO / posicionamiento" },
-  { value: "agencia", label: "Agencia / white-label" },
   { value: "otro", label: "Otro / No lo tengo definido" },
 ] as const;
 

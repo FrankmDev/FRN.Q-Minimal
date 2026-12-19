@@ -33,7 +33,6 @@ All editable commercial copy lives in `src/data/*`:
 | `contact.ts` | Contact methods |
 | `contact-result.ts` | Native contact response headings, confirmation and navigation copy |
 | `analytics-consent.ts` | Optional analytics notice, accept/reject labels and Footer preferences label |
-| `agency-collaboration.ts` | Agency collaboration landing copy, capabilities, expectations and process |
 
 Rules:
 
@@ -109,7 +108,7 @@ Both **KingBelt** and **Emilio Faraoni** are published with status `live`, with 
 - **Public price reference:** `src/data/pricing.ts` is the single source of truth, published on `/precios/`. It carries the starting points (`START` from 690 €, `STUDIO` from 990 €, `PRESENCE` from 1.390 €, `BUSINESS` from 1.990 €, `SHOPIFY` from 3.190 €, `CARE` from 49 €/mes), the Web Rescue entry offers and the discovery-led scopes (B2B portals, systems, integrations and custom ecommerce) with no public figure.
 - **Web Rescue:** productized public prices — Diagnóstico Web 360 (99 €, discounted from an eligible repair hired within 30 days) and landing repair (from 299 €); larger repairs are quoted after the review. Amounts live in `pricing.ts`, shown on the Home `#revision-web` block, on `/soluciones/revision-web/`, on `/precios/` and in the corporate-web FAQ.
 - **Budget options:** `CONTACT_BUDGETS` in `src/data/contact-contract.ts` (e.g. "Prefiero comentarlo antes", "Hasta 500 €", "Hasta 2.000 €" … "Más de 10.000 €").
-- **Project types:** `CONTACT_TYPES` (ecommerce, portal, sistema → "Sistema / integración", web, reparacion → "Reparación / mejora web", seo, soporte, agencia → "Agencia / white-label", otro). Solution, repair, support and agency CTAs use their matching `?tipo=` value.
+- **Project types:** `CONTACT_TYPES` (ecommerce, portal, sistema → "Sistema / integración", web, reparacion → "Reparación / mejora web", seo, soporte, otro). Solution, repair and support CTAs use their matching `?tipo=` value.
 
 The contact form asks for context, not commitment. It must never pressure or imply scarcity. Never write an amount outside `pricing.ts`: the page and its `OfferCatalog` schema read the same numbers, distinguishing fixed `price` from starting `minPrice`, excluding applicable taxes and declaring the CARE monthly period. Diagnosis conditions define the reviewed scope, access, deliverable and when the discount applies; do not imply an unlimited audit or a free repair.
 

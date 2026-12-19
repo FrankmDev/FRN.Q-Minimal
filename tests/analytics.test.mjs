@@ -178,7 +178,6 @@ test("page categories are derived from the allowlist, never from user input", ()
   expect(pageType("/guias/como-medir-una-tienda/")).toBe("guide");
   expect(pageType("/soporte/")).toBe("support");
   expect(pageType("/precios/")).toBe("pricing");
-  expect(pageType("/colaboraciones/agencias/")).toBe("agency");
   expect(pageType("/legal/privacidad/")).toBe("legal");
   expect(pageType("/404/")).toBe("not_found");
 });

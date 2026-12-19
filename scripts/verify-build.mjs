@@ -112,7 +112,7 @@ for (const solution of solutionPages) {
   const page = pages.get(`/soluciones/${solution.slug}/`);
   check(page?.links.includes(`/?tipo=${solutionContactTypes[solution.id]}#contacto`), `${solution.slug}: CTA sin preselección`);
 }
-for (const [path, type] of [["/colaboraciones/agencias/", "agencia"], ["/soluciones/revision-web/", "reparacion"], ["/soporte/", "soporte"]]) {
+for (const [path, type] of [["/soluciones/revision-web/", "reparacion"], ["/soporte/", "soporte"]]) {
   check(pages.get(path)?.links.includes(`/?tipo=${type}#contacto`), `${path}: CTA sin tipo correcto`);
 }
 for (const slug of ["kingbelt", "emilio-faraoni", "ilifielt"]) check(pages.get(`/casos/${slug}/`)?.text.includes("Publicado"), `${slug}: estado no visible`);

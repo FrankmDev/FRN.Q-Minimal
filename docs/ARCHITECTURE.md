@@ -43,7 +43,6 @@ src/
 │   ├── Projects.astro             # home cases teaser from the collection
 │   ├── About.astro                # studio intro, capabilities, process
 │   ├── Contact.astro              # contact + form + privacy note + FAQ + STUDIO ↗
-│   ├── AgencyCollaboration.astro  # dedicated agency collaboration landing
 │   ├── AnalyticsConsent.astro     # optional non-modal accept/reject controls, only with a valid GA4 ID
 │   ├── Footer.astro               # contact, nav incl. legal links, STUDIO ↗, social
 │   ├── SEOHead.astro              # all <head> primitives + Person/Brand/WebSite graph
@@ -60,7 +59,6 @@ src/
 │   ├── pricing.ts                 # public price reference: starting points, Web Rescue offers, modes, terms, FAQ, /precios/ copy
 │   ├── web-rescue.ts              # Web Rescue copy: process, public entry offers, Granada use cases, CTA type + repair landing page
 │   ├── support.ts                 # FRN.Q Support copy for /soporte/ (differences, capabilities, scope, onboarding, FAQs); CARE price read from pricing.ts
-│   ├── agency-collaboration.ts    # collaboration landing copy for /colaboraciones/agencias/
 │   ├── engagement.ts              # pricing/engagement FAQ (also used for FAQ schema)
 │   ├── contact.ts                 # contact methods
 │   ├── contact-contract.ts        # shared form contract (limits, types, budgets)
@@ -75,7 +73,6 @@ src/
 │   ├── soluciones/revision-web.astro # /soluciones/revision-web/ repair-intent landing (shared data/web-rescue.ts)
 │   ├── precios/index.astro        # /precios/ public price reference (data/pricing.ts)
 │   ├── soporte/index.astro        # /soporte/ FRN.Q Support continuity page (data/support.ts)
-│   ├── colaboraciones/agencias/index.astro # /colaboraciones/agencias/ collaboration landing
 │   ├── casos/index.astro          # /casos/ published-case archive
 │   ├── casos/[slug].astro         # /casos/<slug>/ published case detail
 │   ├── guias/index.astro          # /guias/ editorial guide index
@@ -118,7 +115,6 @@ tests/*.test.mjs                    # contact API/client, analytics/consent and 
 | Path | File | Notes |
 |------|------|-------|
 | `/` | `pages/index.astro` | Hero → Services → WebRescue (Revisión web) → HiddenCost (Operación) → Projects → About → Contact |
-| `/colaboraciones/agencias/` | `pages/colaboraciones/agencias/index.astro` | Dedicated collaboration landing with published case evidence and contact form preselection |
 | `/soluciones/<slug>/` | `pages/soluciones/[slug].astro` | Static route from `data/solutions.ts`; page-specific `Service`, Inicio → solution `BreadcrumbList`, visible FAQ + `FAQPage` |
 | `/soluciones/revision-web/` | `pages/soluciones/revision-web.astro` | Repair-intent landing (static file, resolved before `[slug].astro`); shares `data/web-rescue.ts` for process, offers and note; `Service` + 2 `Offer` + `BreadcrumbList` + visible `FAQPage`; CTA preseeds `reparacion` |
 | `/casos/` | `pages/casos/index.astro` | Published-case archive (`getPublishedProjects()`) grouped by commercial type with `caseGroups` + a static type index; flagship emphasis for the ecommerce and B2B references; `ItemList` + `BreadcrumbList` |
@@ -161,7 +157,6 @@ data/web-rescue.ts (webRescuePage.path) --> MainLayout.astro (analytics route al
 data/pricing.ts                  -->  data/web-rescue.ts (rescue amounts) --> Home + repair landing + solutions FAQ
 data/pricing.ts                  -->  pages/precios/index.astro (visible prices + OfferCatalog schema)
 data/support.ts                  -->  pages/soporte/index.astro + Services.astro + MainLayout.astro (analytics allowlist) + data/pricing.ts (CARE amount)
-data/agency-collaboration.ts     -->  pages/colaboraciones/agencias/index.astro
 scripts/analytics.ts             -->  MainLayout.astro (all pages) + scripts/contact-form.ts
 PUBLIC_GA4_MEASUREMENT_ID (build env) --> MainLayout.astro (inline config) --> scripts/analytics.ts (lazy gtag after consent)
                                     └── AnalyticsConsent.astro + Footer preferences + conditional privacy notice

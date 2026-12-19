@@ -36,7 +36,7 @@ const canonicalURL = new URL(
 );
 // Build-only route allowlist: the browser never imports case or solution copy.
 const trackingPages = [
-  "/", "/casos/", "/precios/", "/guias/", "/colaboraciones/agencias/", "/legal/", "/legal/privacidad/", "/404/",
+  "/", "/casos/", "/precios/", "/guias/", "/legal/", "/legal/privacidad/", "/404/",
   ...solutionPages.map((solution) => solutionPath(solution.slug)),
   webRescuePage.path,
   supportPath,

@@ -5,7 +5,6 @@ import { serviceAreas } from "../src/data/services.ts";
 import { isContactType } from "../src/data/contact-contract.ts";
 import { supportPrice } from "../src/data/support.ts";
 import { webRescueCopy, webRescueOffers } from "../src/data/web-rescue.ts";
-import { agencyCollaboration } from "../src/data/agency-collaboration.ts";
 
 test("the approved public price references stay central and discovery-led work has no figure", () => {
   expect(publicAmounts.map(({ minimum }) => minimum)).toEqual([690, 990, 1390, 1990, 3190, 49]);
@@ -22,6 +21,4 @@ test("the approved public price references stay central and discovery-led work h
 test("Home leads with B2B commerce and every solution resolves to a valid consultation type", () => {
   expect(serviceAreas.map(({ id }) => id)).toEqual(["b2b", "ecommerce", "sistemas", "growth"]);
   for (const solution of solutionPages) expect(isContactType(solutionContactTypes[solution.id])).toBe(true);
-  expect(isContactType(agencyCollaboration.contactType)).toBe(true);
-  expect(agencyCollaboration.process.at(-1).title).toBe("QA y entrega");
 });

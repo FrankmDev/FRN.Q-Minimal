@@ -27,8 +27,9 @@ test("lead props reject unrecognized options and never include personal contents
   expect(leadProps({ type: "alice@example.test", budget: "Alice", company: "" })).toEqual({ type: undefined, budget: undefined, hasCompany: false });
 });
 
-test("the agency collaboration type is accepted by the frontend contract and preselector", () => {
-  expect(resolvePreselectType("agencia")).toBe("agencia");
+test("only contracted types are accepted by the frontend preselector", () => {
+  expect(resolvePreselectType("portal")).toBe("portal");
+  expect(resolvePreselectType("agencia")).toBeUndefined();
   expect(resolvePreselectType("unknown")).toBeUndefined();
 });
 
@@ -205,14 +206,6 @@ test("a ?tipo= deep link preselects a known contact type and strips the paramete
   expect(error.textContent).toBe("");
   expect(changed).toEqual(["/?utm_source=x#contacto"]);
   expect(listeners.map(([name]) => name)).toContain("click");
-});
-
-test("the agency landing deep link preselects Agencia / white-label", async () => {
-  const { select, changed } = preselectFixture("?tipo=agencia");
-  await import(`../src/scripts/contact-form.ts?agency-preselect=${++moduleId}`);
-
-  expect(select.value).toBe("agencia");
-  expect(changed).toEqual(["/#contacto"]);
 });
 
 test("an unknown ?tipo= value is ignored and leaves the URL untouched", async () => {

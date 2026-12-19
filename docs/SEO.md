@@ -46,7 +46,7 @@ No `<meta name="keywords">`. No geo meta. No fabricated ratings or reviews.
 - Integration: `@astrojs/sitemap`; filter excludes `/404/` and `/legal/`.
 - `robots.txt` points to `https://frnq.es/sitemap-index.xml`.
 - `robots.txt` allows public pages and disallows `/api/`, which is a POST-only contact endpoint.
-- The sitemap contains 23 commercial URLs with the current ten published cases: `/`, the four `/soluciones/` routes (`ecommerce`, `b2b`, `sistemas`, `desarrollo-web`), `/soluciones/revision-web/`, `/precios/`, `/soporte/`, `/guias/` and its two guides, `/colaboraciones/agencias/`, `/casos/`, and ten `/casos/<slug>/` pages. It has no build-time `lastmod` values.
+- The sitemap contains 22 commercial URLs with the current ten published cases: `/`, the four `/soluciones/` routes (`ecommerce`, `b2b`, `sistemas`, `desarrollo-web`), `/soluciones/revision-web/`, `/precios/`, `/soporte/`, `/guias/` and its two guides, `/casos/`, and ten `/casos/<slug>/` pages. It has no build-time `lastmod` values.
 - Legal pages remain accessible with self canonicals and `noindex, follow`; they are not search-target pages and are excluded from the commercial sitemap. This keeps required policy pages available to visitors without presenting them as organic landing pages.
 
 ## Robots / noindex
@@ -70,7 +70,6 @@ No `<meta name="keywords">`. No geo meta. No fabricated ratings or reviews.
 | Home | Featured published-work `ItemList` + visible-content `FAQPage` + Web Rescue `Service` (offers with public prices) | `pages/index.astro` |
 | Each `/soluciones/<slug>/` | One matching `Service`, visible-content `FAQPage` + `BreadcrumbList` (Inicio → solution) | `pages/soluciones/[slug].astro` |
 | `/soluciones/revision-web/` | Repair `Service` with two public `Offer`s + visible-content `FAQPage` + `BreadcrumbList` | `pages/soluciones/revision-web.astro` |
-| `/colaboraciones/agencias/` | Collaboration `Service` + `BreadcrumbList` | `pages/colaboraciones/agencias/index.astro` |
 | `/casos/` | Published-work `ItemList` + `BreadcrumbList` | `pages/casos/index.astro` |
 | `/casos/<slug>/` | `CreativeWork` + `BreadcrumbList` | `pages/casos/[slug].astro` |
 | `/soporte/` | `Service` with CARE minimum monthly `Offer` + visible-content `FAQPage` + `BreadcrumbList` (Inicio → Soporte) | `pages/soporte/index.astro` |
@@ -93,7 +92,6 @@ Google Business Profile is an external eligibility decision, not a site schema t
 | `/soluciones/ecommerce/` | Ecommerce development, Shopify stores and D2C online shops | Storefront/catalogue/checkout; B2B-specific customer pricing stays on the B2B page |
 | `/soluciones/b2b/` | B2B order portals, customer accounts, private catalogues/prices | Manufacturers, distributors and wholesalers with professional buyers; platform-agnostic |
 | `/soluciones/sistemas/` | ERP/CRM/system integrations and operational workflows | Data flows and internal operations; automation is a supporting capability |
-| `/colaboraciones/agencias/` | Technical development collaboration and white-label delivery for agencies and studios | Reinforcement or delegated execution with agreed scope, review and delivery; no implied larger team or public agency-client takeover |
 | `/casos/` | Published client/project work | Archive and navigation, not a service landing page |
 | `/soluciones/desarrollo-web/` | Corporate and custom web design/development: creating or redesigning a website, technical SEO, performance, accessibility and measurement | Design/development intent (new or rebuilt sites). Repairing, recovering or improving an existing site is the dedicated `/soluciones/revision-web/` route; B2B portals stay on the B2B page, integrations on systems |
 | `/soluciones/revision-web/` | Repairing, updating, recovering and improving a website that already exists (WordPress, Elementor, WooCommerce or custom); bugs, forms, responsive, performance and technical SEO of a live site | Fixing and improving an existing site without rebuilding it; creating or redesigning a site stays on `/soluciones/desarrollo-web/` |
@@ -214,9 +212,9 @@ Verification: `bun test` (56 passing), `bun run check` (0 errors, 0 warnings, 51
 
 Preserved the existing uncommitted Home, routes, guides, case and pricing work; no duplicate implementation or additional commercial route was needed. This closure corrects the remaining integration and conversion gaps:
 
-- Web creation/redesign and existing-site repair have distinct primary intents. All four solution CTAs select the matching consultation type; support, repair and agency routes also preselect their own types. Agency scope includes development, review, QA and delivery while keeping the agency-client relationship explicit.
+- Web creation/redesign and existing-site repair have distinct primary intents. All four solution CTAs select the matching consultation type; support and repair routes also preselect their own types.
 - The Home selects four cases, including the live Cien Mares web case. KingBelt, Emilio Faraoni and Ilifielt are published as live cases. No unsupported results or metrics were added.
-- Diagnosis scope, access, deliverable, exclusions and the eligible 30-day repair discount are explicit. Approved amounts remain in `pricing.ts`; tax/external-cost terms are visible. Fixed/minimum pricing and the CARE monthly period are distinguished in schema. Agency collaboration has its own factual `Service` schema.
+- Diagnosis scope, access, deliverable, exclusions and the eligible 30-day repair discount are explicit. Approved amounts remain in `pricing.ts`; tax/external-cost terms are visible. Fixed/minimum pricing and the CARE monthly period are distinguished in schema.
 - Native contact POST now receives real success/error HTML, not a static-page redirect. Enhanced and API validation share limits and options; no personal data is reflected in the result or forwarded as analytics props. Contact FAQs use native disclosures.
 - Optional GA4 has accept/reject controls, reopenable preferences, expiry and withdrawal handling, safe configured URL parameters and an `Arguments` command queue. It stays off without a valid environment ID; production reception is not asserted. See `DEVELOPMENT.md` for mandatory GA4-side settings and activation.
 - Home previews have responsive sources and dimensions; accent text on inverted surfaces follows the theme-aware contrast token. The default OG copy/PNG matches the current offer. No browser inspection or measured Core Web Vitals improvement is claimed.

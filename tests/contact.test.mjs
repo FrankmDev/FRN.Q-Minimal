@@ -152,22 +152,11 @@ test("invalid project types and budgets are rejected before delivery", async () 
   expect(budget.payload?.errors?.budget).toBeDefined();
 });
 
-test("agency / white-label is a contracted type and is delivered with its label", async () => {
-  setDeliveryConfig();
-  const agencyType = CONTACT_TYPES.find((type) => type.value === "agencia");
-  expect(agencyType?.label).toBe("Agencia / white-label");
-  expect(isContactType("agencia")).toBe(true);
+test("removed and unknown types are rejected by the contact contract", async () => {
+  expect(isContactType("portal")).toBe(true);
+  expect(isContactType("agencia")).toBe(false);
   expect(isContactType("unknown")).toBe(false);
-
-  const deliver = mock((_url, options) => {
-    expect(JSON.parse(options.body).subject).toContain("Agencia / white-label");
-    return Promise.resolve({ ok: true });
-  });
-  globalThis.fetch = deliver;
-  const response = await send(request({ ...valid, type: "agencia", message: "Colaboración para un proyecto de desarrollo." }));
-
-  expect(response.status).toBe(200);
-  expect(deliver).toHaveBeenCalledTimes(1);
+  expect(CONTACT_TYPES.some((type) => type.value === "agencia")).toBe(false);
 });
 
 test("the message floor is low enough for a short brief but still rejects noise", async () => {

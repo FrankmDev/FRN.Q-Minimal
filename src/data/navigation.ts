@@ -34,7 +34,6 @@ export const navItems: NavItem[] = [
  */
 export const secondaryNavItems: NavItem[] = [
   { href: "/guias/", label: "Guías" },
-  { href: "/colaboraciones/agencias/", label: "Colaboraciones" },
 ];
 
 export interface SolutionNavItem {

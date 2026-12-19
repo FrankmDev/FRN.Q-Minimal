@@ -59,7 +59,7 @@ Engagement is either a closed project, a continuous (non-retainer) collaboration
 ### COMPLETE — Spanish commercial surface
 
 - Single-page composition: Hero → Solutions → Web Rescue (Revisión web) → Operation → Cases → Studio → Contact, plus Footer.
-- Content driven by `src/data/*`: `site`, `navigation`, `services`, `solutions`, `pricing`, `web-rescue`, `support`, `guias`, `agency-collaboration`, `contact`, `contact-contract`, `projects`, `engagement`.
+- Content driven by `src/data/*`: `site`, `navigation`, `services`, `solutions`, `pricing`, `web-rescue`, `support`, `guias`, `contact`, `contact-contract`, `projects`, `engagement`.
 - Contact form with validation contract and Aviso legal / Privacidad pages under `/legal/`.
 - Documentation set in `docs/`.
 - frnq.studio linked externally as `STUDIO ↗`.
@@ -71,7 +71,6 @@ Engagement is either a closed project, a continuous (non-retainer) collaboration
 - `/soluciones/b2b/` — customer portals, private catalogues/pricing and B2B orders.
 - `/soluciones/sistemas/` — business-system integrations and operational workflows.
 - `/soluciones/desarrollo-web/` — corporate and custom web design/development (new or redesigned sites), technical SEO, performance, accessibility and measurement, with national scope and natural Granada relevance on one canonical page. A contextual link directs existing-site repairs to `/soluciones/revision-web/`; repair is not a competing primary intent here.
-- `/colaboraciones/agencias/` — a dedicated collaboration landing for agencies, studios, consultancies and teams. It explains technical scope, collaboration models, delivery expectations, written relationship conditions, published case evidence and briefing flow; its CTA preselects `agencia` in the shared contact form.
 - `/soluciones/revision-web/` — repair-intent landing for businesses that need to fix, update, recover or improve a website that already exists without rebuilding it (WordPress, Elementor, WooCommerce). It reuses the shared Web Rescue data (`src/data/web-rescue.ts`) for the process, offers and note, explains what the Diagnóstico Web 360 includes and excludes on a dedicated panel, and its CTA "Solicitar revisión" opens the contact form with the type `reparacion` preselected. Creating or redesigning a site stays on `/soluciones/desarrollo-web/`.
 - Pages explain scope, audiences, typologies, capabilities, process, deliverables/maintenance, integrations and FAQs. They state clearly when no directly related case has been published.
 - `/precios/` — the public price reference (`src/data/pricing.ts`). It groups the offers by solution and scope, distinguishes precio de partida, alcance definido and presupuesto personalizado, explains scope changes, external costs, taxes and maintenance, answers pricing/payment FAQs and closes with the "Pedir propuesta" CTA. Only offers with a real published amount become `OfferCatalog` structured data; the visible figure and the schema read the same source.

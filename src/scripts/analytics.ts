@@ -86,7 +86,6 @@ export type PageType =
   | "guide"
   | "support"
   | "pricing"
-  | "agency"
   | "case_index"
   | "case"
   | "legal"
@@ -105,7 +104,6 @@ export function pageType(path: string): PageType {
   if (path.startsWith("/guias/")) return "guide";
   if (path.startsWith("/soporte/")) return "support";
   if (path.startsWith("/precios/")) return "pricing";
-  if (path.startsWith("/colaboraciones/")) return "agency";
   if (path.startsWith("/legal/")) return "legal";
   return "not_found";
 }
