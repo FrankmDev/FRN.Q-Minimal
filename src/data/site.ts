@@ -9,7 +9,7 @@
 export const siteConfig = {
   name: "FRN.Q",
   fullName: "Francisco Muñoz",
-  tagline: "Comercio digital y sistemas",
+  tagline: "Comercio B2B y sistemas empresariales",
   url: "https://frnq.es",
   /** Public contact address shown across the site. */
   email: "info@frnq.studio",
@@ -26,7 +26,7 @@ export const siteConfig = {
     country: "ES",
   },
   description:
-    "FRN.Q es un estudio técnico independiente en Granada especializado en comercio digital, portales B2B, automatización, integraciones e IA aplicada para empresas.",
+    "FRN.Q es el estudio técnico independiente de Francisco Muñoz, en Granada. Diseña e implementa ecommerce, portales B2B e integraciones para conectar ventas, clientes, pedidos y operaciones. La automatización y la IA se aplican cuando resuelven una necesidad concreta del proceso.",
 } as const;
 
 /**
@@ -35,7 +35,7 @@ export const siteConfig = {
  */
 export const portfolioLink = {
   label: "STUDIO",
-  title: "Portfolio profesional y técnico",
+  title: "Portfolio técnico de comercio digital y sistemas B2B", 
   href: "https://frnq.studio/",
 } as const;
 
