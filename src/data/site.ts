@@ -9,7 +9,7 @@
 export const siteConfig = {
   name: "FRN.Q",
   fullName: "Francisco Muñoz",
-  tagline: "Web, ecommerce y sistemas",
+  tagline: "Comercio digital y sistemas",
   url: "https://frnq.es",
   /** Public contact address shown across the site. */
   email: "info@frnq.studio",
@@ -26,7 +26,7 @@ export const siteConfig = {
     country: "ES",
   },
   description:
-    "FRN.Q es un estudio independiente en Granada especializado en diseño web, tiendas Shopify, catálogos y portales B2B para empresas.",
+    "FRN.Q es un estudio técnico independiente en Granada especializado en comercio digital, portales B2B, integraciones y sistemas para empresas.",
 } as const;
 
 /**

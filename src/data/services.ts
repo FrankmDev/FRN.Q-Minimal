@@ -43,7 +43,7 @@ export const serviceAreas: ServiceArea[] = [
     problem:
       "Tu web no refleja tu negocio, no aparece en buscadores o no facilita el contacto.",
     short:
-      "Diseño web, SEO y mejoras para ganar visibilidad y facilitar nuevas consultas.",
+      "Web a medida, rendimiento y SEO técnico para ganar visibilidad y generar consultas.",
     audience: "Empresas y profesionales",
     linkLabel: "Ver diseño web y SEO",
     problems: [
@@ -114,7 +114,7 @@ export const serviceAreas: ServiceArea[] = [
     problem:
       "Repites tareas y copias datos entre herramientas desconectadas.",
     short:
-      "Integraciones y automatización para reducir trabajo manual y errores.",
+      "Integraciones, automatización y herramientas internas para reducir trabajo manual y errores.",
     audience: "Equipos con datos dispersos",
     linkLabel: "Ver integraciones",
     problems: [
@@ -127,7 +127,7 @@ export const serviceAreas: ServiceArea[] = [
     includes: [
       "Integraciones entre herramientas y servicios que ya usas",
       "Automatización de tareas y flujos internos",
-      "Paneles e interfaces de operación a medida",
+      "Herramientas internas, paneles y aplicaciones a medida",
       "Consolidación y medición de datos",
     ],
   },
@@ -142,8 +142,8 @@ export const serviceAreas: ServiceArea[] = [
  */
 export const servicesCopy = {
   label: "Servicios",
-  titleLine: "La web, primero.",
-  titleHighlight: "Y lo conectado.",
+  titleLine: "Para vender.",
+  titleHighlight: "Y para operar.",
   lead:
-    "Web y mejora de la que ya existe, tienda online, portal B2B y sistemas conectados. Cuatro áreas para captar clientes y ordenar la operación.",
+    "Web a medida, tienda online, portal B2B y sistemas conectados. Cuatro áreas para vender mejor y ordenar la operación.",
 } as const;

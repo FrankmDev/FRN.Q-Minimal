@@ -2,7 +2,7 @@
 
 Source of truth for strategy, content, architecture and visual system of the Spanish commercial surface of FRN.Q. Code is the first truth; these documents are the second.
 
-**Status: CURRENT.** The Home leads with **Web, comercio y sistemas**, keeps the commercial brutalist identity and uses **Revisión y reparación web** (`#revision-web`) as an entry offer. The surface includes four solution pages, the distinct repair landing, agency collaboration, prices, support, ten cases and two decision-support guides. All amounts come from `src/data/pricing.ts`. The contact API has enhanced JSON and native HTML responses; optional GA4 has built-in consent controls and stays off without a valid environment ID. Further routes require distinct intent and useful evidence-led content; no city or doorway pages.
+**Status: CURRENT.** The Home leads with **Comercio, B2B y sistemas**, keeps the commercial brutalist identity and uses **Revisión y reparación web** (`#revision-web`) as an entry offer. The surface includes four solution pages, the distinct repair landing, agency collaboration, prices, support, ten cases and two decision-support guides. All amounts come from `src/data/pricing.ts`. The contact API has enhanced JSON and native HTML responses; optional GA4 has built-in consent controls and stays off without a valid environment ID. Further routes require distinct intent and useful evidence-led content; no city or doorway pages.
 
 **Constraint:** no browser automation. Do not use Playwright, Puppeteer or any similar tool for screenshots or browser inspection. Work is code-only (`bun run build`).
 

@@ -8,7 +8,7 @@ frnq.es is the **Spanish commercial surface** of FRN.Q, the independent digital 
 
 It is **not** a translation of frnq.studio, **not** an agency, and has **no** language switch or Business Mode.
 
-**Status: CURRENT.** Preserve the existing commercial brutalist identity. The Home leads with **Web, comercio y sistemas**, shows web first and retains Ecommerce/B2B depth. The surface includes four solution pages, a distinct repair landing, agency collaboration, prices, support, ten cases and two decision-support guides. Web Rescue (`#revision-web`) remains the Home entry offer. Add further routes only for distinct intent and useful evidence-led content; no city or doorway pages. Prices live only in `src/data/pricing.ts`.
+**Status: CURRENT.** Preserve the existing commercial brutalist identity. The Home leads with **Comercio, B2B y sistemas** (positioning: technical studio for digital commerce, B2B systems and integration), keeps web first in the service order and retains Ecommerce/B2B depth. The surface includes four solution pages, a distinct repair landing, agency collaboration, prices, support, ten cases and two decision-support guides. Web Rescue (`#revision-web`) remains the Home entry offer. Add further routes only for distinct intent and useful evidence-led content; no city or doorway pages. Prices live only in `src/data/pricing.ts`.
 
 - Read `docs/POSITIONING.md` for the business definition and language rules.
 - Read `docs/PRODUCT.md` for principles and roadmap.

@@ -1,6 +1,6 @@
 # POSITIONING — frnq.es
 
-> **Status:** CURRENT. Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The Home leads with **Web, comercio y sistemas**, with **Revisión y reparación web** (Web Rescue) as its productized entry offer.
+> **Status:** CURRENT. Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The Home leads with **Comercio, B2B y sistemas**, with **Revisión y reparación web** (Web Rescue) as its productized entry offer.
 
 ## Definition
 
@@ -37,7 +37,9 @@ Design (UI/UX), frontend development, web, technical/local SEO, analytics, CRO, 
 
 ## Value proposition
 
-> FRN.Q helps a business sell better, order its processes and measure what matters through ecommerce, portals and systems built and directed by one person from discovery to launch.
+> FRN.Q designs and builds digital systems that help companies sell, operate and manage their processes better: ecommerce, B2B portals, internal tools and integrations, built and directed by one person from discovery to launch.
+>
+> **Positioning (December 2026):** independent technical studio specialised in digital commerce, B2B systems and process integration. Web development, technical SEO and optimisation remain a core capability and an entry point, not the headline. AI appears only as a transversal capability (analysis, connection of tools, efficiency), never as the commercial hook.
 
 Three durable promises, all defensible:
 

@@ -251,7 +251,7 @@ export const solutionPages: SolutionPage[] = [
       {
         title: "Entender la tienda y sus datos",
         description:
-          "Revisamos catálogo, compra, sistemas actuales, objetivos y fricciones; en migraciones, también qué datos y URLs deben conservarse.",
+          "Reviso catálogo, compra, sistemas actuales, objetivos y fricciones; en migraciones, también qué datos y URLs deben conservarse.",
       },
       {
         title: "Elegir la base adecuada",
@@ -266,7 +266,7 @@ export const solutionPages: SolutionPage[] = [
       {
         title: "Probar y entregar",
         description:
-          "Probamos compra, pagos, envíos y eventos definidos; publico y entrego accesos y documentación acordados.",
+          "Pruebo compra, pagos, envíos y eventos definidos; publico y entrego accesos y documentación acordados.",
       },
     ],
     relatedSolutions: ["b2b", "sistemas"],
@@ -295,7 +295,7 @@ export const solutionPages: SolutionPage[] = [
       },
       {
         q: "¿Puedes crear, migrar o mejorar una tienda que ya existe?",
-        a: "Sí. Revisamos la plataforma actual, catálogo, ventas y dependencias. Antes de migrar se define qué se traslada, cómo se tratan URLs y datos, y qué queda fuera del alcance.",
+        a: "Sí. Reviso la plataforma actual, catálogo, ventas y dependencias. Antes de migrar se define qué se traslada, cómo se tratan URLs y datos, y qué queda fuera del alcance.",
       },
       {
         q: "¿Qué se prueba antes de publicar la tienda?",
@@ -350,12 +350,12 @@ export const solutionPages: SolutionPage[] = [
       {
         title: "Implantar por fases",
         description:
-          "Priorizamos una primera versión útil y dejamos las funciones avanzadas o conexiones para cuando aporten valor.",
+          "Priorizo una primera versión útil y dejamos las funciones avanzadas o conexiones para cuando aporten valor.",
       },
       {
         title: "Validar con el equipo",
         description:
-          "Probamos acceso, catálogo y pedidos con los perfiles que intervienen antes de publicar y entregar el portal.",
+          "Pruebo acceso, catálogo y pedidos con los perfiles que intervienen antes de publicar y entregar el portal.",
       },
     ],
     relatedSolutions: ["ecommerce", "sistemas"],
@@ -463,12 +463,12 @@ export const solutionPages: SolutionPage[] = [
   {
     id: "sistemas",
     slug: "sistemas",
-    title: "Integraciones ERP, CRM y sistemas de empresa | FRN.Q",
+    title: "Integraciones, automatización y sistemas de empresa | FRN.Q",
     description:
-      "Integraciones ERP y CRM, automatización de pedidos, stock y datos empresariales. Soluciones adaptadas a los sistemas que ya utiliza tu empresa.",
+      "Integraciones entre herramientas, APIs y sistemas, automatización de pedidos y stock y herramientas internas a medida para tu empresa.",
     h1: "Conecta los sistemas y datos de tu empresa",
     intro:
-      "Conecto las herramientas de tu empresa para reducir tareas repetitivas, duplicidades y errores. Revisamos primero cómo gestionas pedidos, stock, clientes y datos; después definimos qué integrar o automatizar.",
+      "Conecto las herramientas de tu empresa para reducir tareas repetitivas, duplicidades y errores. Reviso primero cómo gestionas pedidos, stock, clientes y datos; después defino qué integrar, automatizar o desarrollar a medida.",
     audience:
       "Equipos que gestionan pedidos, stock, facturación, clientes o reporting en varias herramientas y necesitan entender cómo hacerlas trabajar juntas.",
     systemDescription:
@@ -518,7 +518,7 @@ export const solutionPages: SolutionPage[] = [
       {
         title: "Definir el flujo y sus límites",
         description:
-          "Diseñamos la integración o herramienta, incluidas validaciones y excepciones relevantes.",
+          "Diseño la integración o herramienta, incluidas validaciones y excepciones relevantes.",
       },
       {
         title: "Implementar y documentar",
