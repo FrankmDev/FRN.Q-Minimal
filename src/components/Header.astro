@@ -3,7 +3,7 @@ import {
   navItems,
   secondaryNavItems,
   solutionNav,
-  rescueNav,
+  complementaryNav,
   headerCta,
 } from "../data/navigation";
 import { portfolioLink, siteConfig } from "../data/site";
@@ -69,8 +69,8 @@ const menuLocation = `${siteConfig.location.city.toUpperCase()}, ${siteConfig.lo
           <span class="drop-caret" aria-hidden="true">+</span>
         </button>
 
-        <!-- Hard plate: the four solution routes plus the productized
-             entry offer. Click-disclosure, Escape and outside-focus close. -->
+        <!-- Hard plate: the solution routes of the three business lines plus
+             the complementary web service. Click-disclosure, Escape and outside-focus close. -->
         <div class="drop-panel" id="drop-panel" inert>
           <div class="drop-head" aria-hidden="true">
             <span class="drop-tag">Soluciones</span>
@@ -90,13 +90,13 @@ const menuLocation = `${siteConfig.location.city.toUpperCase()}, ${siteConfig.lo
             ))
           }
           <div class="drop-rule" aria-hidden="true"></div>
-          <a href={rescueNav.href} class="drop-link drop-rescue" aria-current={currentFor(rescueNav.href)}>
+          <a href={complementaryNav.href} class="drop-link drop-complementary" aria-current={currentFor(complementaryNav.href)}>
             <span class="drop-num drop-num--mark" aria-hidden="true">+</span>
             <span class="drop-body">
               <span class="drop-label">
-                {rescueNav.label} <span class="drop-flag">{rescueNav.tag}</span>
+                {complementaryNav.label} <span class="drop-flag">{complementaryNav.tag}</span>
               </span>
-              <span class="drop-short">{rescueNav.short}</span>
+              <span class="drop-short">{complementaryNav.short}</span>
             </span>
             <span class="drop-arrow" aria-hidden="true">→</span>
           </a>
@@ -186,13 +186,13 @@ const menuLocation = `${siteConfig.location.city.toUpperCase()}, ${siteConfig.lo
         ))
       }
 
-      <!-- Soluciones group: the four routes plus the entry offer, printed as
+      <!-- Soluciones group: the line routes plus the complementary service, printed as
            a numbered mono directory (the footer index device). -->
       <div class="mn-group mn-item" style={`--i: ${navLinks.length + 1}`}>
         <span class="mn-group-tag" aria-hidden="true">Soluciones</span>
         <div class="mn-group-list">
           {
-            [...solutionNav, rescueNav].map((item) => (
+            [...solutionNav, complementaryNav].map((item) => (
               <a
                 href={item.href}
                 class="mn-sub-link"
@@ -895,13 +895,13 @@ const menuLocation = `${siteConfig.location.city.toUpperCase()}, ${siteConfig.lo
   }
 
   /* Current solution route: accent slot numeral plus printed underline. */
-  .drop-link:not(.drop-rescue)[aria-current] .drop-num {
+  .drop-link:not(.drop-complementary)[aria-current] .drop-num {
     background: var(--accent);
     color: var(--text-on-accent);
     padding: 0.125rem 0.3rem;
   }
 
-  .drop-link:not(.drop-rescue)[aria-current] .drop-label {
+  .drop-link:not(.drop-complementary)[aria-current] .drop-label {
     text-decoration: underline;
     text-decoration-color: var(--accent);
     text-decoration-thickness: 2px;
@@ -916,42 +916,9 @@ const menuLocation = `${siteConfig.location.city.toUpperCase()}, ${siteConfig.lo
     opacity: 0.5;
   }
 
-  /* Entry offer: the panel closes on the full-bleed accent plate. */
-  .drop-rescue {
+  /* Complementary service: closes the panel as a quiet row, below a rule. */
+  .drop-complementary {
     border-bottom: 0;
-    background: var(--accent);
-    color: var(--text-on-accent);
-  }
-
-  .drop-rescue .drop-num--mark {
-    color: var(--text-on-accent);
-    font-weight: 800;
-  }
-
-  .drop-rescue .drop-short {
-    color: var(--text-on-accent);
-    opacity: 0.72;
-  }
-
-  .drop-rescue .drop-arrow {
-    opacity: 1;
-    transform: none;
-    color: var(--text-on-accent);
-  }
-
-  .drop-rescue:is(:hover, :focus-visible) {
-    background: var(--text);
-    color: var(--bg);
-  }
-
-  .drop-rescue:is(:hover, :focus-visible) .drop-num--mark,
-  .drop-rescue:is(:hover, :focus-visible) .drop-short {
-    color: var(--bg);
-    opacity: 0.7;
-  }
-
-  .drop-rescue:is(:hover, :focus-visible) .drop-arrow {
-    color: var(--text-accent-inverse);
   }
 
   .drop-num--mark {

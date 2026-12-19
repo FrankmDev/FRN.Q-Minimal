@@ -102,18 +102,18 @@ export interface SupportCopy {
 }
 
 export const supportCopy: SupportCopy = {
-  label: "Soporte y mantenimiento",
-  eyebrow: "FRN.Q Support",
-  titleLine: "Tu proyecto no",
+  label: "Seguridad y mantenimiento",
+  eyebrow: "Security & Reliability",
+  titleLine: "Tu sistema no",
   titleHighlight: "termina al publicarse.",
   intro:
-    "Tu web, tienda o sistema necesita seguir funcionando después del lanzamiento. FRN.Q Support reúne mantenimiento, correcciones y pequeñas mejoras con un alcance acordado por escrito y un interlocutor directo.",
+    "Un portal, una tienda o una integración necesitan seguir funcionando, con accesos controlados y copias recuperables, después del lanzamiento. FRN.Q Support reúne mantenimiento técnico, seguridad preventiva y mejoras con un alcance acordado por escrito y un interlocutor directo.",
   audience:
-    "Para empresas con una web, una tienda o un sistema ya en marcha que necesitan a alguien que responda y que lleve su mantenimiento y sus mejoras sin volver a empezar de cero.",
+    "Para empresas con una web, una tienda o un sistema ya en marcha que necesitan a alguien que lo mantenga, revise su seguridad y lo evolucione sin volver a empezar de cero.",
   meta: {
-    title: "Soporte y mantenimiento web y sistemas | FRN.Q",
+    title: "Mantenimiento técnico y seguridad de aplicaciones web | FRN.Q",
     description:
-      "Mantenimiento web para empresas, tiendas online y sistemas: actualizaciones, incidencias y pequeñas mejoras con alcance y cuota acordados.",
+      "Mantenimiento técnico y seguridad aplicada para webs, ecommerce y sistemas: permisos, credenciales, dependencias, copias, actualizaciones y mejoras.",
   },
   differences: {
     tag: "Antes de contratar",
@@ -145,7 +145,7 @@ export const supportCopy: SupportCopy = {
     tag: "Continuidad",
     title: "FRN.Q Support",
     statement:
-      "FRN.Q Support ofrece continuidad técnica para tu web o sistema, con revisiones, incidencias y ajustes planificados dentro del alcance contratado.",
+      "FRN.Q Support ofrece continuidad técnica para tu web, tienda o sistema: revisiones, seguridad preventiva, incidencias y ajustes planificados dentro del alcance contratado.",
     compatibilityTitle: "Con qué proyectos trabajo",
     compatibility: [
       "Proyectos desarrollados por FRN.Q, con el código y la documentación de entrega.",
@@ -165,7 +165,7 @@ export const supportCopy: SupportCopy = {
     tag: "Qué cubre",
     title: "Un servicio, cuatro frentes",
     lead:
-      "El mantenimiento y las mejoras pequeñas conviven en el mismo acuerdo. La evolución mayor se trata aparte, con su propio alcance.",
+      "El mantenimiento, la seguridad preventiva y las mejoras pequeñas conviven en el mismo acuerdo. Una revisión de seguridad completa y la evolución mayor se tratan aparte, con su propio alcance.",
     items: [
       {
         num: "01",
@@ -183,16 +183,16 @@ export const supportCopy: SupportCopy = {
       },
       {
         num: "03",
-        title: "Revisión técnica y seguimiento",
+        title: "Seguridad preventiva, copias y monitorización",
         description:
-          "Compruebo rendimiento, errores, copias y seguridad básica, y te cuento el estado real con la periodicidad que acordemos.",
+          "Reviso actualizaciones y dependencias, accesos de usuarios, copias de seguridad y su recuperación, errores y rendimiento, y te cuento el estado real con la periodicidad que acordemos.",
         scope: "Dentro del mantenimiento",
       },
       {
         num: "04",
-        title: "Evolución, SEO, datos e integraciones",
+        title: "Revisión de seguridad, evolución e integraciones",
         description:
-          "Funciones nuevas, trabajo de posicionamiento, analítica, nuevos flujos o conexiones con otros sistemas. Por su alcance, se define un acuerdo específico.",
+          "Revisión de usuarios, permisos, autenticación, políticas de acceso a datos, secretos y configuración cloud de una aplicación; funciones nuevas, integraciones u optimización. Por su alcance, se define un acuerdo específico.",
         scope: "Acuerdo aparte",
         detached: true,
       },
@@ -266,7 +266,7 @@ export const supportCopy: SupportCopy = {
   faqs: [
     {
       q: "¿Qué incluye el mantenimiento técnico?",
-      a: "Revisiones del estado del sitio o sistema, las actualizaciones necesarias, copias y la resolución de las incidencias incluidas en el alcance. Lo concreto se fija por escrito antes de empezar: no es lo mismo mantener una web informativa que una tienda o un sistema conectado.",
+      a: "Revisiones del estado del sitio o sistema, las actualizaciones necesarias, copias de seguridad, revisión de accesos y la resolución de las incidencias incluidas en el alcance. Lo concreto se fija por escrito antes de empezar: no es lo mismo mantener una web informativa que una tienda o un sistema conectado.",
     },
     {
       q: "¿Cuánto cuesta el mantenimiento?",
@@ -295,14 +295,18 @@ export const supportCopy: SupportCopy = {
       a: "Se acuerdan por escrito y pueden variar según la criticidad y la disponibilidad del acuerdo. No ofrezco de forma genérica un soporte 24/7 ni tiempos que no pueda cumplir.",
     },
     {
+      q: "¿Qué incluye una revisión de seguridad?",
+      a: "Es una revisión técnica aplicada a tu web, tienda o sistema: usuarios, roles y permisos; autenticación y autorización; políticas de acceso a la base de datos; gestión de secretos y credenciales; dependencias; copias de seguridad y recuperación; y configuración de despliegues y servicios cloud. Recibes los hallazgos priorizados y la corrección de lo acordado. No es un pentesting, una auditoría de cumplimiento ni una certificación.",
+    },
+    {
       q: "¿Qué pasa si necesito una función nueva o trabajo de SEO?",
       a: "Es evolución, no mantenimiento, y se aborda con un acuerdo específico: alcance, calendario y coste propios. Así el mantenimiento no se diluye en un proyecto nuevo.",
     },
   ],
   cta: {
-    label: "Consultar soporte",
+    label: "Consultar mantenimiento o seguridad",
     lead:
-      "Cuéntame qué tienes en marcha y qué necesitas mantener o mejorar. Te respondo con un alcance concreto.",
+      "Cuéntame qué tienes en marcha, quién tiene acceso y qué necesitas mantener, revisar o mejorar. Te respondo con un alcance concreto.",
     type: "soporte",
   },
 };

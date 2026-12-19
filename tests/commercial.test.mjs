@@ -22,3 +22,11 @@ test("Home leads with B2B commerce and every solution resolves to a valid consul
   expect(serviceAreas.map(({ id }) => id)).toEqual(["b2b", "ecommerce", "sistemas", "growth"]);
   for (const solution of solutionPages) expect(isContactType(solutionContactTypes[solution.id])).toBe(true);
 });
+
+test("the offer is three business lines in priority order, with web as a complementary service", async () => {
+  const { businessLines, complementaryService } = await import("../src/data/services.ts");
+  expect(businessLines.map(({ id }) => id)).toEqual(["commerce", "operations", "security"]);
+  expect(businessLines.map(({ href }) => href)).toEqual(["/soluciones/b2b/", "/soluciones/sistemas/", "/soporte/"]);
+  expect(complementaryService.href).toBe("/soluciones/desarrollo-web/");
+  expect(isContactType("seguridad")).toBe(true);
+});

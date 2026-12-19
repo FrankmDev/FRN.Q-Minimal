@@ -16,12 +16,13 @@ export const CONTACT_EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export const CONTACT_SUBMISSION_ID_PATTERN = /^[A-Za-z0-9_-]{8,64}$/;
 
 export const CONTACT_TYPES = [
+  { value: "portal", label: "Portal B2B / catálogo y pedidos" },
   { value: "ecommerce", label: "Ecommerce / Shopify" },
-  { value: "portal", label: "Portal / B2B" },
-  { value: "sistema", label: "Sistema / integración" },
-  { value: "web", label: "Web" },
+  { value: "sistema", label: "Integración / automatización" },
+  { value: "seguridad", label: "Seguridad / revisión técnica" },
+  { value: "soporte", label: "Mantenimiento" },
+  { value: "web", label: "Web corporativa" },
   { value: "reparacion", label: "Reparación / mejora web" },
-  { value: "soporte", label: "Soporte y mantenimiento" },
   { value: "seo", label: "SEO / posicionamiento" },
   { value: "otro", label: "Otro / No lo tengo definido" },
 ] as const;

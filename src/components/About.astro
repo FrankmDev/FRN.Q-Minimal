@@ -1,5 +1,5 @@
 ---
-import { serviceAreas } from "../data/services";
+import { businessLines } from "../data/services";
 import { aboutProcess, directAdvantages } from "../data/about";
 ---
 
@@ -12,7 +12,7 @@ import { aboutProcess, directAdvantages } from "../data/about";
       <div class="about-lead">
         <p class="about-role">Francisco Muñoz · Fundador y responsable técnico</p>
         <p class="about-bio">
-          Soy Francisco Muñoz, fundador de FRN.Q. Diseño e implemento ecommerce, portales B2B y sistemas conectados para empresas. Trabajo directamente contigo: primero entiendo cómo vendes y operas; después defino, desarrollo y pruebo una solución que puedas mantener y evolucionar.
+          Soy Francisco Muñoz, fundador de FRN.Q, un estudio técnico independiente. Diseño, desarrollo, integro y mantengo sistemas comerciales y operativos para empresas. Trabajo directamente contigo, desde Granada o en remoto: primero entiendo cómo vendes y operas; después defino, desarrollo y pruebo una solución segura que puedas mantener y evolucionar.
         </p>
       </div>
       <h2 id="about-title" class="section-title">Del negocio.<br /><span class="title-mark">Al producto.</span></h2>
@@ -45,7 +45,7 @@ import { aboutProcess, directAdvantages } from "../data/about";
           <span class="specialities-label">Especialidades</span>
           <ul class="specialities-list" role="list">
             {
-              serviceAreas.map((service, index) => (
+              businessLines.map((service, index) => (
                 <li>
                   <span class="spec-num" aria-hidden="true">
                     {String(index + 1).padStart(2, "0")}

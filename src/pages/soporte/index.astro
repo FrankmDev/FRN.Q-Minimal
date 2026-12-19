@@ -13,8 +13,8 @@ const supportSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": `${canonical.toString()}#support`,
-  name: supportCopy.eyebrow,
-  serviceType: "Soporte y mantenimiento de webs y sistemas",
+  name: supportCopy.service.title,
+  serviceType: "Mantenimiento técnico y seguridad aplicada de webs, ecommerce y sistemas",
   description: supportCopy.meta.description,
   url: canonical.toString(),
   provider: { "@id": personId },
@@ -24,7 +24,7 @@ const supportSchema = {
     ? {
         offers: {
           "@type": "Offer",
-          name: `${supportCopy.eyebrow} — plan ${supportPrice.plan}`,
+          name: `${supportCopy.service.title} — plan ${supportPrice.plan}`,
           priceCurrency: "EUR",
           priceSpecification: {
             "@type": "UnitPriceSpecification",
@@ -297,9 +297,9 @@ const faqSchema = {
         <div class="container support-related-inner">
           <p>También puede encajar</p>
           <ul>
-            <li><a href="/soluciones/desarrollo-web/">Diseño y desarrollo web <span aria-hidden="true">→</span></a></li>
+            <li><a href="/soluciones/b2b/">Portales & Sistemas B2B <span aria-hidden="true">→</span></a></li>
             <li><a href="/soluciones/ecommerce/">Ecommerce & Shopify <span aria-hidden="true">→</span></a></li>
-            <li><a href="/soluciones/sistemas/">Sistemas & Integraciones <span aria-hidden="true">→</span></a></li>
+            <li><a href="/soluciones/sistemas/">Operaciones & Integraciones <span aria-hidden="true">→</span></a></li>
             <li><a href="/soluciones/revision-web/">Revisión y reparación web <span aria-hidden="true">→</span></a></li>
             <li><a href="/precios/">Precios públicos <span aria-hidden="true">→</span></a></li>
           </ul>

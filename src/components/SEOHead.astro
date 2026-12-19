@@ -1,6 +1,6 @@
 ---
 import { siteConfig, socialLinks } from "../data/site";
-import { serviceAreas } from "../data/services";
+import { businessLines } from "../data/services";
 interface Props {
   title: string;
   description: string;
@@ -48,7 +48,14 @@ const person = {
     "@type": "Place",
     name: `${siteConfig.location.city}, ${siteConfig.location.region}, España`,
   },
-  knowsAbout: serviceAreas.map((area) => area.title),
+  knowsAbout: [
+    ...businessLines.map((line) => line.title),
+    "Ecommerce B2B",
+    "Portales para clientes profesionales",
+    "Integración de sistemas empresariales",
+    "Automatización de procesos empresariales",
+    "Seguridad de aplicaciones web",
+  ],
   sameAs: socialLinks.map((social) => social.href),
 };
 const brand = {

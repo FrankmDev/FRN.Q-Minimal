@@ -39,6 +39,14 @@ export const faqItems: FaqItem[] = [
       : "Sí. El alcance del mantenimiento se acuerda por escrito según lo que tu proyecto necesite.",
   },
   {
+    q: "¿Haces auditorías de seguridad o pentesting?",
+    a: "No como servicio especializado: no hago pentesting, auditorías de cumplimiento ni certificaciones. Sí reviso la seguridad aplicada de webs, tiendas y sistemas: usuarios y permisos, autenticación, políticas de acceso a datos, secretos y credenciales, dependencias, copias de seguridad y configuración de despliegues, y corrijo lo que encuentro dentro del alcance acordado.",
+  },
+  {
+    q: "¿Trabajas solo con empresas de Granada?",
+    a: "No. Granada y Andalucía son mi mercado más cercano, pero trabajo en remoto con empresas de toda España.",
+  },
+  {
     q: "¿Puedes arreglar mi web actual?",
     a: "Sí. Empiezo por el Diagnóstico Web 360: reviso la web en marcha y te entrego un informe con hallazgos y prioridades. Su importe se descuenta de una reparación elegible contratada en los 30 días siguientes; las reparaciones mayores se presupuestan tras el diagnóstico. Trabajo con WordPress, Elementor, WooCommerce y otras plataformas.",
   },

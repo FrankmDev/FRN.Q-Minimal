@@ -1,12 +1,17 @@
 /**
- * Single source of truth for the commercial service areas.
+ * Single source of truth for the commercial offer.
  *
- * Order is intentional: it drives the Home Services composition, where the
- * first entry becomes the priority feature plate.
- *   1. PORTALES & SISTEMAS B2B
- *   2. ECOMMERCE & SHOPIFY
- *   3. SISTEMAS & INTEGRACIONES
- *   4. WEB, SEO & GROWTH — shown publicly as "Web corporativa & SEO"
+ * Two layers:
+ * - `businessLines`: the three commercial lines of FRN.Q, in priority order.
+ *   They drive the Home Services section, the About specialities and the
+ *   `knowsAbout` schema.
+ *     1. COMERCIO & SISTEMAS B2B (Commerce & Business Systems) — main line
+ *     2. OPERACIONES & INTEGRACIONES (Operations & Integrations)
+ *     3. SEGURIDAD & FIABILIDAD (Security & Reliability)
+ * - `serviceAreas`: the solution pages behind those lines. B2B and Ecommerce
+ *   belong to line 1, Operaciones to line 2; Web corporativa & SEO is a
+ *   complementary service and never leads the positioning. Line 3 lives on
+ *   `/soporte/` (maintenance and applied security), not on a solution page.
  *
  * Each area is sold as a solution to a business problem, not as a list of
  * technologies. `problem` states the recognisable situation; `short` states
@@ -84,11 +89,11 @@ export const serviceAreas: ServiceArea[] = [
   {
     num: "03",
     id: "sistemas",
-    title: "Sistemas & Integraciones",
+    title: "Operaciones & Integraciones",
     problem:
       "Tu equipo repite tareas, mueve datos a mano y depende de varias herramientas que no comparten la misma información.",
     short:
-      "Conecta herramientas y ordena flujos de trabajo para reducir duplicidades, errores y tareas manuales; IA solo cuando aporta valor y puede supervisarse.",
+      "Conecta CRM, ERP, ecommerce y herramientas internas, y automatiza tareas repetitivas para reducir errores; IA solo en procesos concretos y supervisados.",
     audience: "Empresas con procesos y herramientas desconectados",
     linkLabel: "Ver integraciones",
     problems: [
@@ -133,6 +138,72 @@ export const serviceAreas: ServiceArea[] = [
   },
 ];
 
+export interface BusinessLine {
+  num: string;
+  id: "commerce" | "operations" | "security";
+  /** Public Spanish title of the line. */
+  title: string;
+  /** English line name shared with frnq.studio, shown as a mono kicker. */
+  line: string;
+  audience: string;
+  problem: string;
+  short: string;
+  href: string;
+  linkLabel: string;
+  /** Other routes that belong to the same line. */
+  related?: { href: string; label: string }[];
+}
+
+export const businessLines: BusinessLine[] = [
+  {
+    num: "01",
+    id: "commerce",
+    title: "Comercio & Sistemas B2B",
+    line: "Commerce & Business Systems",
+    audience: "Fabricantes, distribuidores y mayoristas",
+    problem:
+      "Tus clientes profesionales piden tarifas y hacen pedidos por email, teléfono o WhatsApp, y el catálogo, las cuentas y los precios se gestionan por separado.",
+    short:
+      "Catálogos privados, portales para clientes profesionales, validación de empresas, roles, tarifas por cliente, presupuestos y pedidos; también ecommerce y aplicaciones de gestión.",
+    href: "/soluciones/b2b/",
+    linkLabel: "Ver portales B2B",
+    related: [{ href: "/soluciones/ecommerce/", label: "Ecommerce & Shopify" }],
+  },
+  {
+    num: "02",
+    id: "operations",
+    title: "Operaciones & Integraciones",
+    line: "Operations & Integrations",
+    audience: "Empresas con herramientas desconectadas",
+    problem:
+      "Los datos de productos, clientes y pedidos se copian a mano entre la tienda, el CRM, el ERP y las hojas de cálculo.",
+    short:
+      "Integraciones por API, sincronización de productos, clientes y pedidos, automatización administrativa y procesamiento de documentos. IA solo en tareas concretas y revisables.",
+    href: "/soluciones/sistemas/",
+    linkLabel: "Ver integraciones",
+  },
+  {
+    num: "03",
+    id: "security",
+    title: "Seguridad & Fiabilidad",
+    line: "Security & Reliability",
+    audience: "Empresas con una web, tienda o sistema en marcha",
+    problem:
+      "Nadie revisa quién tiene acceso a qué, dónde están las credenciales ni si las copias de seguridad se pueden recuperar.",
+    short:
+      "Revisión de usuarios, permisos y autenticación, políticas de acceso a datos, secretos, dependencias y despliegues; copias, mantenimiento preventivo y mejoras.",
+    href: "/soporte/",
+    linkLabel: "Ver mantenimiento",
+  },
+];
+
+/** Complementary service: available, but outside the three-line positioning. */
+export const complementaryService = {
+  label: "Servicio complementario",
+  title: "Web corporativa & SEO",
+  href: "/soluciones/desarrollo-web/",
+} as const;
+
 /**
  * Section header copy for the Services block.
  *
@@ -145,5 +216,5 @@ export const servicesCopy = {
   titleLine: "Para vender.",
   titleHighlight: "Y para operar.",
   lead:
-    "Portales B2B, ecommerce, integraciones y desarrollo web. Soluciones distintas para ordenar el canal comercial, conectar la operación y facilitar la relación con tus clientes.",
+    "Tres líneas de trabajo, en este orden: el sistema comercial con el que vendes, las integraciones que lo conectan con tu operación y la seguridad y el mantenimiento que lo mantienen fiable.",
 } as const;

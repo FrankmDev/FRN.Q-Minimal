@@ -7,9 +7,9 @@ import { serviceAreas } from "../data/services";
 const projects = await getFeaturedProjects();
 
 /**
- * KingBelt (ecommerce) and Emilio Faraoni (B2B) are the flagship references of
- * the two priority services, so they carry their commercial area as a label on
- * the Home list. Other cases keep the neutral metadata line.
+ * Emilio Faraoni (B2B) and KingBelt (ecommerce) are the flagship references of
+ * the main commercial line, so they carry their solution area as a label on
+ * the Home list; B2B is the primary one. Other cases keep the neutral line.
  */
 function flagshipArea(project: Project) {
   if (project.serviceArea !== "ecommerce" && project.serviceArea !== "b2b") {
@@ -28,7 +28,7 @@ const cases = await Promise.all(
     alt: project.cover.alt,
     cover: project.cover.src,
     area: flagshipArea(project)?.title,
-    areaPrimary: project.serviceArea === "ecommerce",
+    areaPrimary: project.serviceArea === "b2b",
     host: project.url
       ? new URL(project.url).hostname.replace(/^www\./, "")
       : null,

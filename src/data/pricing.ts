@@ -149,9 +149,9 @@ export interface PricingGroup {
 }
 
 /**
- * Public offers grouped by solution and scope, in commercial priority order
- * (B2B → Systems → Ecommerce → Web), followed by the cross-cutting support
- * and repair scopes.
+ * Public offers grouped by the three commercial lines, in priority order:
+ * Comercio & Sistemas B2B (B2B → Ecommerce), Operaciones & Integraciones,
+ * Seguridad & Mantenimiento; then the complementary web and repair scopes.
  */
 export const pricingGroups: readonly PricingGroup[] = [
   {
@@ -167,22 +167,6 @@ export const pricingGroups: readonly PricingGroup[] = [
         fit: "Dar de alta empresas y ofrecer referencias, precios por cuenta y pedidos o solicitudes a clientes profesionales.",
         scope:
           "Puede empezar por el catálogo y crecer por fases. Se presupuesta según cuentas, reglas y permisos.",
-      },
-    ],
-  },
-  {
-    id: "sistemas",
-    label: "Sistemas & Integraciones",
-    summary: "Conectar herramientas y ordenar procesos internos.",
-    href: "/soluciones/sistemas/",
-    hrefLabel: "Ver la solución",
-    offers: [
-      {
-        name: "Integraciones y sistemas",
-        mode: "scoped",
-        fit: "Datos repartidos entre herramientas y tareas que hoy se copian a mano.",
-        scope:
-          "Depende de las APIs, la calidad de los datos y los sistemas implicados. Se cierra tras revisarlos.",
       },
     ],
   },
@@ -207,6 +191,38 @@ export const pricingGroups: readonly PricingGroup[] = [
         fit: "Reglas de negocio, catálogo o flujos que no encajan razonablemente en una plataforma estándar.",
         scope:
           "Se presupuesta tras el discovery, valorando también el coste de construir y mantenerlo.",
+      },
+    ],
+  },
+  {
+    id: "sistemas",
+    label: "Operaciones & Integraciones",
+    summary: "Conectar CRM, ERP, ecommerce y herramientas internas, y automatizar tareas repetitivas.",
+    href: "/soluciones/sistemas/",
+    hrefLabel: "Ver la solución",
+    offers: [
+      {
+        name: "Integraciones y automatización",
+        mode: "scoped",
+        fit: "Datos repartidos entre herramientas y tareas que hoy se copian a mano.",
+        scope:
+          "Depende de las APIs, la calidad de los datos y los sistemas implicados. Se cierra tras revisarlos.",
+      },
+    ],
+  },
+  {
+    id: "soporte",
+    label: "Seguridad & Mantenimiento",
+    summary: "Continuidad, seguridad preventiva y mejoras después del lanzamiento.",
+    href: "/soporte/",
+    hrefLabel: "Ver mantenimiento y límites",
+    offers: [
+      {
+        id: "care",
+        name: "CARE",
+        mode: "from",
+        fit: "Mantener la web o la tienda al día: actualizaciones, copias, contenido, ajustes y pequeñas mejoras.",
+        scope: "Cuota mensual sin permanencia obligatoria; el alcance se acuerda.",
       },
     ],
   },
@@ -244,22 +260,6 @@ export const pricingGroups: readonly PricingGroup[] = [
         mode: "from",
         fit: "Web corporativa con más estructura o funciones específicas: áreas, catálogos o herramientas propias.",
         scope: "Alcance ampliado; el proyecto mayor se cierra en la propuesta.",
-      },
-    ],
-  },
-  {
-    id: "soporte",
-    label: "Mantenimiento y soporte",
-    summary: "Continuidad después del lanzamiento.",
-    href: "/soporte/",
-    hrefLabel: "Ver soporte y límites",
-    offers: [
-      {
-        id: "care",
-        name: "CARE",
-        mode: "from",
-        fit: "Mantener la web o la tienda al día: contenido, ajustes y pequeñas mejoras.",
-        scope: "Cuota mensual sin permanencia obligatoria; el alcance se acuerda.",
       },
     ],
   },
@@ -365,6 +365,6 @@ export const pricingCopy = {
     "Sin sorpresas: el alcance, los costes externos, los impuestos y la continuidad quedan claros antes de empezar.",
   faqTag: "Preguntas frecuentes",
   faqTitle: "Dudas sobre precios y pagos.",
-  cta: { label: "Pedir propuesta", href: "/#contacto" },
+  cta: { label: "Cuéntame qué necesitas resolver", href: "/#contacto" },
   secondaryCta: { label: "Ver soluciones", href: "/#servicios" },
 } as const;

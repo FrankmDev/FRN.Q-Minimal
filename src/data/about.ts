@@ -31,7 +31,7 @@ export const directAdvantages: NumberedItem[] = [
   {
     num: "03",
     title: "Sistemas que puedes mantener",
-    desc: "La entrega deja claros los accesos, el código, la documentación y los límites del trabajo para que puedas mantener y evolucionar el sistema.",
+    desc: "La entrega deja revisados los permisos y las credenciales, y claros los accesos, el código, la documentación y los límites del trabajo, para mantener y evolucionar el sistema después del lanzamiento.",
   },
 ];
 
@@ -54,7 +54,7 @@ export const aboutProcess: NumberedItem[] = [
   },
   {
     num: "04",
-    title: "Probar y lanzar",
-    desc: "Pruebo los recorridos y escenarios acordados, publico y entrego accesos y documentación.",
+    title: "Probar, lanzar y mantener",
+    desc: "Pruebo los recorridos, los permisos y los escenarios acordados, publico y entrego accesos y documentación. Si lo acordamos, sigo manteniendo y evolucionando el sistema.",
   },
 ];

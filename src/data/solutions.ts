@@ -324,9 +324,9 @@ export const solutionPages: SolutionPage[] = [
   {
     id: "b2b",
     slug: "b2b",
-    title: "Portal B2B y catálogo mayorista para distribuidores | FRN.Q",
+    title: "Portal B2B y catálogo privado para distribuidores | FRN.Q",
     description:
-      "Portal B2B y catálogo mayorista para fabricantes y distribuidores: registro de empresas, precios privados, referencias y pedidos online.",
+      "Ecommerce B2B para fabricantes y distribuidores: catálogo privado, validación de empresas, roles y permisos, tarifas por cliente, presupuestos y pedidos.",
     h1: "Portal B2B para vender a clientes profesionales",
     intro:
       "Diseño portales para fabricantes y distribuidores que venden a clientes profesionales. Cada empresa accede a las referencias, tarifas y funciones que le corresponden; puede consultar catálogo, solicitar presupuesto, preparar pedidos o repetir compras según las reglas comerciales. El alcance parte de tu proceso actual, desde un catálogo privado hasta un portal con cuentas, pedidos y administración.",
@@ -469,9 +469,9 @@ export const solutionPages: SolutionPage[] = [
   {
     id: "sistemas",
     slug: "sistemas",
-    title: "Integraciones, automatización y sistemas de empresa | FRN.Q",
+    title: "Integración de sistemas y automatización de procesos | FRN.Q",
     description:
-      "Integraciones entre herramientas, APIs y sistemas, automatización de pedidos y stock y herramientas internas a medida para tu empresa.",
+      "Integración de CRM, ERP y ecommerce, sincronización de productos, clientes y pedidos, automatización administrativa e IA aplicada a tareas concretas.",
     h1: "Conecta los sistemas y datos de tu empresa",
     intro:
       "Analizo cómo circulan los pedidos, clientes, productos y datos entre las herramientas de tu empresa. A partir de ese mapa, defino qué integrar, qué tarea conviene automatizar y cuándo hace falta una herramienta interna. El objetivo no es automatizarlo todo: es eliminar pasos manuales y errores donde la mejora sea verificable.",

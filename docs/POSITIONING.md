@@ -1,6 +1,6 @@
 # POSITIONING — frnq.es
 
-> **Status:** CURRENT. Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The Home leads with **Comercio, B2B y sistemas**, with **Revisión y reparación web** (Web Rescue) as its productized entry offer.
+> **Status:** CURRENT (updated 19-12-2026). Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The Home leads with **Comercio, B2B y sistemas** and presents the offer as three commercial lines (see below). Web Rescue keeps its own route (`/soluciones/revision-web/`) but is no longer shown on the Home.
 
 ## Definition
 
@@ -26,12 +26,15 @@ They buy **outcomes and reduced friction**, not technology. They care about thei
 
 ## Commercial hierarchy (priority order)
 
-1. **PORTALES & SISTEMAS B2B** — professional customers: company access, account-specific terms, private catalogues, orders and repeat purchasing.
-2. **ECOMMERCE & SHOPIFY** — D2C selling: catalogue, product discovery, variants, checkout, measurement and connected operations.
-3. **SISTEMAS & INTEGRACIONES** — integrations, workflows, connected data, internal tools and carefully scoped automation. AI is a supporting capability, not a separate specialisation.
-4. **WEB, SEO & GROWTH** (shown publicly as "Web corporativa & SEO") — corporate websites, repair and improvement of existing sites, technical/local SEO, analytics and conversion.
+Concept shared with frnq.studio: **Business Systems · Commerce · Automation · Security**. The offer is organised in three lines, never shown as equals:
 
-The Home, service cards and case archive follow the same order: **Portales & Sistemas B2B → Ecommerce & Shopify → Sistemas & Integraciones → Web corporativa & SEO**. Web and repair keep their dedicated routes and the Web Rescue entry offer; this hierarchy gives priority to the business systems FRN.Q is developing without removing the web work that remains a valid source of projects.
+1. **COMERCIO & SISTEMAS B2B** (*Commerce & Business Systems*) — main line. Fabricantes, distribuidores, mayoristas and companies selling to professionals: catálogos B2B privados, portales para clientes profesionales, registro y validación de empresas, usuarios, roles y permisos, tarifas por cliente, presupuestos y pedidos, ecommerce and business applications. Solution routes: `/soluciones/b2b/` and `/soluciones/ecommerce/`.
+2. **OPERACIONES & INTEGRACIONES** (*Operations & Integrations*) — CRM/ERP/ecommerce integration, product/customer/order sync, administrative automation, document and data processing, APIs. AI only applied to concrete, reviewable tasks; never chatbots or AI as a hook. Routes: `/soluciones/sistemas/`, `/soluciones/automatizacion-pedidos/`.
+3. **SEGURIDAD & FIABILIDAD** (*Security & Reliability*) — applied capability, proportionate to current experience: users and permissions, authentication/authorisation, app configuration, database access policies, secrets, dependencies, backups and recovery, preventive maintenance, deployment/cloud configuration. Route: `/soporte/`. **Never** present FRN.Q as a pentesting, SOC, incident-response, compliance-audit or certification provider, and never promise 24/7 or generic response times.
+
+**Complementary service:** Web corporativa & SEO (`/soluciones/desarrollo-web/`) and web repair (`/soluciones/revision-web/`) remain available and priced, but never lead the positioning. Source of truth: `businessLines` and `complementaryService` in `src/data/services.ts`; `serviceAreas` keeps the solution pages behind the lines.
+
+Target profile: SMEs of roughly 5–100 employees. Granada and Andalucía are the initial market; remote work across Spain is explicit.
 
 Design (UI/UX), frontend development, web, technical/local SEO, analytics, CRO, accessibility, performance and integrations are **capabilities** used across those areas. They are supporting means, never the headline or a separate top-level service. Do not promise every capability on every engagement.
 

@@ -8,9 +8,8 @@
  * (textual secondary link); HABLEMOS remains the only highlighted CTA.
  */
 
-import { serviceAreas } from "./services";
+import { complementaryService, serviceAreas } from "./services";
 import { getSolutionForService, solutionPath } from "./solutions";
-import { webRescueCopy, webRescueDiagnosis } from "./web-rescue";
 
 export interface NavItem {
   href: string;
@@ -22,7 +21,7 @@ export const navItems: NavItem[] = [
   { href: "/#servicios", label: "Soluciones" },
   { href: "/casos/", label: "Casos" },
   { href: "/precios/", label: "Precios" },
-  { href: "/soporte/", label: "Soporte" },
+  { href: "/soporte/", label: "Mantenimiento" },
   { href: "/#sobre-mi", label: "Estudio" },
   { href: "/#contacto", label: "Contacto" },
 ];
@@ -44,28 +43,33 @@ export interface SolutionNavItem {
 }
 
 /**
- * The four solution routes, in Home presentation order (`services.ts`).
- * Rendered as the desktop "Soluciones" dropdown and the mobile menu group.
+ * Solution routes in commercial order: the three business lines (B2B and
+ * Ecommerce under Comercio & Sistemas B2B, then Operaciones & Integraciones,
+ * then Seguridad & Mantenimiento on `/soporte/`). Rendered as the desktop
+ * "Soluciones" dropdown and the mobile menu group.
  */
-export const solutionNav: SolutionNavItem[] = serviceAreas.flatMap((area) => {
-  const solution = getSolutionForService(area.id);
-  if (!solution) return [];
-  return [
-    {
-      href: solutionPath(solution.slug),
-      label: area.title,
-      short: area.short,
-      num: area.num,
-    },
-  ];
-});
+const lineAreaIds = ["b2b", "ecommerce", "sistemas"] as const;
 
-/** The productized entry offer, closing the Soluciones group. */
-export const rescueNav = {
-  href: solutionPath("revision-web"),
-  label: webRescueCopy.label,
-  short: webRescueDiagnosis.detail,
-  tag: "Punto de entrada",
+export const solutionNav: SolutionNavItem[] = [
+  ...lineAreaIds.flatMap((id) => {
+    const area = serviceAreas.find((item) => item.id === id);
+    const solution = getSolutionForService(id);
+    if (!area || !solution) return [];
+    return [{ href: solutionPath(solution.slug), label: area.title, short: area.short }];
+  }),
+  {
+    href: "/soporte/",
+    label: "Seguridad & Mantenimiento",
+    short: "Permisos, accesos, copias, actualizaciones y mantenimiento preventivo de lo que ya funciona.",
+  },
+].map((item, index) => ({ ...item, num: String(index + 1).padStart(2, "0") }));
+
+/** The complementary service, closing the Soluciones group below a rule. */
+export const complementaryNav = {
+  href: complementaryService.href,
+  label: complementaryService.title,
+  short: "Webs corporativas, reparación de webs existentes y SEO técnico.",
+  tag: "Complementario",
 } as const;
 
 /** Header action. Primary conversion path into the contact section. */

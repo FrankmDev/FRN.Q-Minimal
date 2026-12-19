@@ -72,8 +72,8 @@ const breadcrumbSchema = {
 ---
 
 <MainLayout
-   title={`Casos de ecommerce, B2B y sistemas | ${siteConfig.name}`}
-    description="Casos reales de ecommerce Shopify, portales B2B y webs a medida: problema, solución técnica y decisiones de desarrollo."
+   title={`Casos de portales B2B, ecommerce y sistemas | ${siteConfig.name}`}
+    description="Casos reales de FRN.Q: portal B2B mayorista, ecommerce Shopify headless, proyectos propios y webs a medida, con problema, solución técnica y decisiones."
 >
   <script
     type="application/ld+json"
@@ -163,8 +163,8 @@ const breadcrumbSchema = {
                     <a
                       class:list={[
                         "card",
-                        project.serviceArea === "ecommerce" && "card--primary",
-                        project.serviceArea === "b2b" && "card--secondary",
+                        project.serviceArea === "b2b" && "card--primary",
+                        project.serviceArea === "ecommerce" && "card--secondary",
                       ]}
                       href={casePath(project.slug)}
                       data-track="case_click"
