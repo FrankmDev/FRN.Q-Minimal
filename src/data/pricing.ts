@@ -150,34 +150,10 @@ export interface PricingGroup {
 
 /**
  * Public offers grouped by solution and scope, in commercial priority order
- * (Ecommerce → B2B → Systems → Web), followed by the cross-cutting support
+ * (B2B → Systems → Ecommerce → Web), followed by the cross-cutting support
  * and repair scopes.
  */
 export const pricingGroups: readonly PricingGroup[] = [
-  {
-    id: "ecommerce",
-    label: "Ecommerce & Shopify",
-    summary: "Vender producto online con catálogo, checkout y pedidos conectados.",
-    href: "/soluciones/ecommerce/",
-    hrefLabel: "Ver la solución",
-    offers: [
-      {
-        id: "shopify",
-        name: "Shopify",
-        mode: "from",
-        fit: "Lanzar o renovar una tienda con catálogo, ficha de producto, checkout y pedidos conectados con tu operación.",
-        scope:
-          "Incluye la tienda definida en el alcance. Apps, pasarelas y suscripciones de plataforma son externas.",
-      },
-      {
-        name: "Ecommerce a medida",
-        mode: "scoped",
-        fit: "Reglas de negocio, catálogo o flujos que no encajan razonablemente en una plataforma estándar.",
-        scope:
-          "Se presupuesta tras el discovery, valorando también el coste de construir y mantenerlo.",
-      },
-    ],
-  },
   {
     id: "b2b",
     label: "Portales & Sistemas B2B",
@@ -207,6 +183,30 @@ export const pricingGroups: readonly PricingGroup[] = [
         fit: "Datos repartidos entre herramientas y tareas que hoy se copian a mano.",
         scope:
           "Depende de las APIs, la calidad de los datos y los sistemas implicados. Se cierra tras revisarlos.",
+      },
+    ],
+  },
+  {
+    id: "ecommerce",
+    label: "Ecommerce & Shopify",
+    summary: "Vender producto online con catálogo, checkout y pedidos conectados.",
+    href: "/soluciones/ecommerce/",
+    hrefLabel: "Ver la solución",
+    offers: [
+      {
+        id: "shopify",
+        name: "Shopify",
+        mode: "from",
+        fit: "Lanzar o renovar una tienda con catálogo, ficha de producto, checkout y pedidos conectados con tu operación.",
+        scope:
+          "Incluye la tienda definida en el alcance. Apps, pasarelas y suscripciones de plataforma son externas.",
+      },
+      {
+        name: "Ecommerce a medida",
+        mode: "scoped",
+        fit: "Reglas de negocio, catálogo o flujos que no encajan razonablemente en una plataforma estándar.",
+        scope:
+          "Se presupuesta tras el discovery, valorando también el coste de construir y mantenerlo.",
       },
     ],
   },
