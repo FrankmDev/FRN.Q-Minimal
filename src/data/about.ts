@@ -21,17 +21,17 @@ export const directAdvantages: NumberedItem[] = [
   {
     num: "01",
     title: "Trato directo",
-    desc: "Tratas directamente con quien diseña, desarrolla y mantiene tu proyecto.",
+    desc: "Hablas con Francisco, que define el alcance y participa directamente en las decisiones técnicas y la implementación.",
   },
   {
     num: "02",
     title: "El negocio primero",
-    desc: "Entiendo tus objetivos y procesos antes de decidir cómo construir la solución.",
+    desc: "Primero reviso cómo vendes, gestionas clientes y pedidos; después decido qué plataforma, integración o desarrollo tiene sentido.",
   },
   {
     num: "03",
     title: "Sistemas que puedes mantener",
-    desc: "Recibes los accesos, el código y la documentación acordados para poder evolucionar.",
+    desc: "La entrega deja claros los accesos, el código, la documentación y los límites del trabajo para que puedas mantener y evolucionar el sistema.",
   },
 ];
 
@@ -40,21 +40,21 @@ export const aboutProcess: NumberedItem[] = [
   {
     num: "01",
     title: "Descubrir y acotar",
-    desc: "Analizo el negocio, sus procesos y objetivos para fijar un alcance claro.",
+    desc: "Entiendo el proceso actual, quién interviene, qué herramientas utiliza y dónde se pierde tiempo o información.",
   },
   {
     num: "02",
     title: "Diseñar",
-    desc: "Defino estructura y experiencia desde las necesidades del negocio.",
+    desc: "Defino el recorrido, los datos, los permisos y la experiencia a partir de las reglas reales del negocio.",
   },
   {
     num: "03",
     title: "Desarrollar",
-    desc: "Construyo el producto e integro los sistemas necesarios.",
+    desc: "Implemento el alcance acordado y conecto las herramientas necesarias, comprobando antes sus límites y posibilidades.",
   },
   {
     num: "04",
     title: "Probar y lanzar",
-    desc: "Pruebas, publicación y entrega documentada.",
+    desc: "Pruebo los recorridos y escenarios acordados, publico y entrego accesos y documentación.",
   },
 ];
