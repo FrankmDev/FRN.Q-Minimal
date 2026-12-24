@@ -34,14 +34,13 @@ See `POSITIONING.md` for the authoritative business definition and language rule
 
 The hierarchy (see `POSITIONING.md`):
 
-1. ECOMMERCE & SHOPIFY
-2. PORTALES & SISTEMAS B2B
-3. SISTEMAS & INTEGRACIONES
-4. WEB, SEO & GROWTH
+1. COMERCIO & SISTEMAS B2B (B2B first, then Ecommerce & Shopify)
+2. OPERACIONES, AUTOMATIZACIÓN & IA
+3. SEGURIDAD & FIABILIDAD
 
-On the Home the four areas are presented with **WEB, SEO & GROWTH** (Web corporativa & SEO, including the repair of existing sites) first, as the fastest entry point for new work; this is a presentation order, not a change of depth. The other areas keep their dedicated routes and evidence.
+Web corporativa & SEO (including the repair of existing sites) is a complementary service and never leads.
 
-Engagement is either a closed project, a continuous (non-retainer) collaboration, or a discovery session. Pricing is scope-specific and agreed after discovery; published figures are scope-specific starting points, never a universal quote. `/precios/` publishes the reference from `src/data/pricing.ts`: the starting points (START from 690 €, STUDIO from 990 €, PRESENCE from 1.390 €, BUSINESS from 1.990 €, SHOPIFY from 3.190 €, CARE from 49 €/mes) and the **Web Rescue** entry offers (Diagnóstico Web 360 at 99 €, discounted from an eligible repair within 30 days, and landing repair from 299 €); B2B portals, systems, integrations and custom ecommerce are quoted after discovery. Projects are invoiced by milestones fixed in the proposal.
+Engagement is either a closed project, a continuous (non-retainer) collaboration, or a discovery session. Pricing is scope-specific and agreed after discovery; published figures are scope-specific starting points, never a universal quote. `/precios/` publishes the reference from `src/data/pricing.ts`: the starting points (START from 690 €, STUDIO from 990 €, PRESENCE from 1.390 €, BUSINESS from 1.990 €, SHOPIFY from 3.190 €, CARE from 49 €/mes) and the **Web Rescue** entry offers (Diagnóstico Web 360 at 99 €, discounted from an eligible repair within 30 days, and landing repair from 299 €); B2B publishes the standard tool (from 690 €) and the order-intake pilot (890 €); custom B2B portals, systems, integrations and custom ecommerce are quoted after discovery. Projects are invoiced by milestones fixed in the proposal.
 
 ## What frnq.es is not
 

@@ -7,8 +7,9 @@
  * - Only scope-specific starting points and the productized Web Rescue entry
  *   offers are public. They orient a defined scope; they are never a universal
  *   quote or a fixed project total.
- * - B2B portals, product systems, integrations and custom ecommerce are
- *   discovery-led: no public figure is published.
+ * - B2B publishes two bounded entry offers (the standard-platform tool and the
+ *   order-intake pilot). Custom B2B portals, product systems, integrations and
+ *   custom ecommerce are discovery-led: no public figure is published.
  * - Every amount lives here once. Pages read it from this module, so a visible
  *   price can never drift from its structured data.
  * - No invented metrics, guarantees or outcome promises.
@@ -81,14 +82,14 @@ export const pricingModes: readonly PricingModeInfo[] = [
     num: "02",
     label: "Alcance definido",
     description:
-      "Un entregable concreto con un precio cerrado, como el Diagnóstico Web 360. No cambia mientras el alcance no cambie; la reparación de landing se publica desde un importe, no a precio fijo.",
+      "Un entregable concreto con un precio cerrado, como el piloto de entrada de pedidos o el Diagnóstico Web 360. No cambia mientras el alcance no cambie; la reparación de landing se publica desde un importe, no a precio fijo.",
   },
   {
     mode: "scoped",
     num: "03",
     label: "Presupuesto personalizado",
     description:
-      "Portales B2B, sistemas, integraciones y ecommerce a medida. Se presupuestan tras el discovery, según procesos, datos y sistemas implicados.",
+      "Portales B2B a medida, sistemas, integraciones y ecommerce a medida. Se presupuestan tras el discovery, según procesos, datos y sistemas implicados.",
   },
 ];
 
@@ -136,6 +137,25 @@ export const rescueOffers = [
   },
 ] as const satisfies readonly PublicOffer[];
 
+/** Bounded B2B entry offers, also quoted on the order-automation page. */
+export const standardB2bOffer = {
+  name: "Herramienta B2B estándar",
+  mode: "from",
+  amount: 690,
+  fit: "Recibir pedidos profesionales en una plataforma existente cuando el catálogo y las tarifas encajan en ella.",
+  scope:
+    "Configuración de Holded o Shopify B2B con tu catálogo y tus tarifas. Las licencias de la plataforma van aparte.",
+} as const satisfies PublicOffer;
+
+export const orderPilotOffer = {
+  name: "Piloto de entrada de pedidos",
+  mode: "fixed",
+  amount: 890,
+  fit: "Probar con pedidos reales de tu empresa antes de decidir una solución mayor.",
+  scope:
+    "Tres semanas, un canal, revisión humana y salida a Excel o CSV. 50 % al empezar y 50 % al superar una prueba pactada por escrito.",
+} as const satisfies PublicOffer;
+
 export interface PricingGroup {
   id: string;
   /** Commercial area or scope the group belongs to. */
@@ -161,6 +181,8 @@ export const pricingGroups: readonly PricingGroup[] = [
     href: "/soluciones/b2b/",
     hrefLabel: "Ver la solución",
     offers: [
+      standardB2bOffer,
+      orderPilotOffer,
       {
         name: "Portal B2B o catálogo privado",
         mode: "scoped",
@@ -315,7 +337,7 @@ export interface PricingFaq {
 export const pricingFaqs: readonly PricingFaq[] = [
   {
     q: "¿Por qué hay precios públicos y también presupuestos?",
-    a: "Porque no todos los proyectos se parecen. Las webs, las tiendas y el mantenimiento tienen puntos de partida publicados para un alcance definido; los portales B2B, los sistemas y el ecommerce a medida dependen de procesos, datos y sistemas que hay que revisar antes de poner una cifra.",
+    a: "Porque no todos los proyectos se parecen. Las webs, las tiendas, la herramienta B2B estándar, el piloto de pedidos y el mantenimiento tienen precios publicados para un alcance definido; los portales B2B a medida, los sistemas y el ecommerce a medida dependen de procesos, datos y sistemas que hay que revisar antes de poner una cifra.",
   },
   {
     q: "¿El precio de partida es el precio final?",
@@ -352,7 +374,7 @@ export const pricingCopy = {
   label: "Precios",
   title: "Una inversión según lo que necesitas.",
   lead:
-    "Estos son los precios públicos y los puntos de partida de FRN.Q. Cada solución tiene un alcance distinto, así que no aplico una tarifa única: los proyectos grandes y los sistemas B2B se presupuestan tras entender qué hay que resolver.",
+    "Estos son los precios públicos y los puntos de partida de FRN.Q. Cada solución tiene un alcance distinto, así que no aplico una tarifa única: los proyectos grandes y los portales B2B a medida se presupuestan tras entender qué hay que resolver.",
   tableTag: "Precios públicos",
   tableTitle: "Qué cuesta cada solución.",
   tableLead:

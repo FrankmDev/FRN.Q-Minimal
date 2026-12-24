@@ -1,12 +1,12 @@
 # POSITIONING — frnq.es
 
-> **Status:** CURRENT (updated 24-12-2026). Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The Home leads with **business improvement through operations, automation and applied AI**, followed by commerce systems and security/reliability. Web Rescue remains a complementary entry offer for existing websites.
+> **Status:** CURRENT (updated 24-12-2026). Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The main line is **Comercio & Sistemas B2B** (orders from professional customers), followed by operations/automation/AI and security/reliability. Reason: B2B is the only line with a real case in production. Web corporativa stays a complementary service.
 
 ## Definition
 
 frnq.es is the **Spanish commercial surface** of FRN.Q, the independent digital practice of Francisco Muñoz (Granada, Spain).
 
-- **frnq.es** — commercial. Spanish. Sells business outcomes: process improvement, automation, applied AI, integrations, commerce systems and operational reliability.
+- **frnq.es** — commercial. Spanish. Sells business outcomes: B2B order intake and commerce systems first, then process automation, applied AI, integrations and operational reliability.
 - **frnq.studio** — professional/technical portfolio. English. Evidence of craft and engineering. Linked **externally** as `STUDIO ↗` everywhere (header, hero, mobile menu, contact and footer), never merged or duplicated.
 
 frnq.es is **not** a translation of frnq.studio, **not** an English portfolio with a language switch, and **not** an agency site. It is a one-person, named practice with direct execution.
@@ -26,10 +26,10 @@ They buy **outcomes and reduced friction**, not technology. They care about thei
 
 ## Commercial hierarchy (priority order)
 
-Concept shared with frnq.studio: **Business Systems · Automation & Applied AI · Commerce · Security**. The offer is organised in three lines, with process improvement and operations first:
+Concept shared with frnq.studio: **Commerce & B2B · Operations, Automation & AI · Security**. The offer is organised in three lines, in this order everywhere:
 
-1. **OPERACIONES, AUTOMATIZACIÓN & IA** (*Operations, Automation & Applied AI*) — process analysis, integration between existing tools, administrative automation, document and data processing, internal workflows and bounded AI implementations with human review. Routes: `/soluciones/sistemas/` and focused workflow pages.
-2. **COMERCIO & SISTEMAS B2B** (*Commerce & Business Systems*) — ecommerce and professional commerce: private catalogues, customer portals, company registration and approval, users, roles and permissions, customer-specific pricing, quotes and orders. Routes: `/soluciones/b2b/` and `/soluciones/ecommerce/`.
+1. **COMERCIO & SISTEMAS B2B** (*Commerce & Business Systems*) — ecommerce and professional commerce: private catalogues, customer portals, company registration and approval, users, roles and permissions, customer-specific pricing, quotes and orders. Routes: `/soluciones/b2b/` and `/soluciones/ecommerce/`.
+2. **OPERACIONES, AUTOMATIZACIÓN & IA** (*Operations, Automation & Applied AI*) — process analysis, integration between existing tools, administrative automation, document and data processing, internal workflows and bounded AI implementations with human review. Routes: `/soluciones/sistemas/` and focused workflow pages.
 3. **SEGURIDAD & FIABILIDAD** (*Security & Reliability*) — applied capability, proportionate to current experience: users and permissions, authentication/authorisation, app configuration, database access policies, secrets, dependencies, backups and recovery, preventive maintenance, deployment/cloud configuration. Route: `/soporte/`. **Never** present FRN.Q as a pentesting, SOC, incident-response, compliance-audit or certification provider, and never promise 24/7 or generic response times.
 
 **Complementary service:** Web corporativa & SEO (`/soluciones/desarrollo-web/`) and web repair (`/soluciones/revision-web/`) remain available and priced, but never lead the positioning. Source of truth: `businessLines` and `complementaryService` in `src/data/services.ts`; `serviceAreas` keeps the solution pages behind the lines.
@@ -42,7 +42,7 @@ Design (UI/UX), frontend development, web, technical/local SEO, analytics, CRO, 
 
 > FRN.Q helps companies improve how work gets done: analysing processes, selecting and implementing practical solutions across automation, applied AI, integrations, commerce systems and digital tools. Every engagement is scoped around a real business need and delivered directly by Francisco Muñoz.
 >
-> **Positioning (December 2026):** independent technical practice for business systems, operations, automation and applied AI, with security and reliability built into delivery. Ecommerce, B2B commerce, websites and technical SEO remain available capabilities, but do not define the whole offer. AI is implemented in bounded workflows with human review where needed.
+> **Positioning (December 2026):** independent technical practice that puts professional-customer orders in order: how each order comes in, then the smallest thing that solves it (standard tool, pilot or custom portal). Operations, automation and applied AI, security and websites remain available. AI is implemented in bounded workflows with human review where needed. No automation or AI client case is published.
 
 Three durable promises, all defensible:
 
@@ -131,7 +131,9 @@ frnq.studio  English, technical  →  shows craft and evidence (external link)
 - Capability areas are **not** price tiers.
 - Prices are scope-specific. Published starting points orient a defined scope; they are never a universal quote or a fixed total.
 - The public price reference lives in `src/data/pricing.ts` and is published on `/precios/`: START from 690 €, STUDIO from 990 €, PRESENCE from 1.390 €, BUSINESS from 1.990 €, SHOPIFY from 3.190 € and CARE from 49 €/mes, alongside the Web Rescue entry offers. Every visible amount on the site reads from that module.
-- B2B portals, product systems, integrations and custom ecommerce stay discovery-led: quoted after discovery, with no public figure.
+- B2B publishes two bounded offers, excl. VAT: **Herramienta B2B estándar** from 690 € (Holded or Shopify B2B configured with the client's catalogue and price lists; platform licences apart) and **Piloto de entrada de pedidos** at 890 € (three weeks, one channel, the company's real orders, human review, Excel or CSV output; 50 % at start and 50 % after passing a test agreed in writing).
+- Custom B2B portals, product systems, integrations and custom ecommerce stay discovery-led: quoted after discovery, with no public figure.
+- The 45-minute order review is free and delivers one page: where orders come in, where time is lost and what I would do.
 - The Web Rescue entry offers are productized and scoped — Diagnóstico Web 360 at 99 € (discounted from an eligible repair hired within 30 days) and landing repair from 299 €. Larger repairs are quoted after the review.
 - FRN.Q Support (mantenimiento y evolución) starts from the published CARE price; each agreement fixes its scope, availability and terms in writing.
 - Prices are shown without taxes; applicable taxes are added under current regulations. Domain, hosting, platform licences, apps and other external providers are excluded unless the proposal states otherwise.
@@ -141,11 +143,11 @@ frnq.studio  English, technical  →  shows craft and evidence (external link)
 
 ## Current status
 
-- **CURRENT.** The Home acquisition order is Operaciones, Automatización & IA → Comercio & Sistemas B2B → Seguridad & Fiabilidad, with Web corporativa & SEO as a complementary service. Its commercial brutalist identity is preserved; the **Revisión y reparación web** block (`#revision-web`) remains the entry offer, with a discreet block for businesses of any type and sector (retail, hospitality, industry, services, professionals and B2B). This does not remove Ecommerce/B2B depth or evidence.
+- **CURRENT.** The Home leads with professional-customer orders (H1 "Pedidos de clientes profesionales, en orden.") and presents Comercio & Sistemas B2B → Operaciones, Automatización & IA → Seguridad & Fiabilidad, with Web corporativa & SEO as a complementary service. The commercial brutalist identity is preserved. Web Rescue keeps its route (`/soluciones/revision-web/`) but is not on the Home.
 - The organic-search scope includes static solution routes for Ecommerce & Shopify, Portales & Sistemas B2B, Sistemas & Integraciones and Web corporativa & SEO (`/soluciones/desarrollo-web/`, covering diseño y desarrollo web a medida, including natural Granada relevance on one canonical page), plus the repair-intent route below; these deepen the existing offer without creating new specialisations or city doorway pages.
 - **Repair landing** (`/soluciones/revision-web/`) is the repair-intent page: fixing, updating and improving an existing website (WordPress, Elementor, WooCommerce), starting from the Diagnóstico Web 360 (99 €, descontable de una reparación elegible) and landing repair (desde 299 €) reused from the Home Web Rescue block. Creating or redesigning a site stays on `/soluciones/desarrollo-web/`.
 - Further routes require distinct search intent and useful evidence-led content; no city doorway pages.
 - **FRN.Q Support** (`/soporte/`) is published as a commercial continuity page (mantenimiento, cambios menores, seguimiento y evolución por acuerdo), linked from the services block, published cases and the footer. It creates no portal, ticket system or SLA.
-- **Precios** (`/precios/`) is the public price reference: the scope-specific starting points, the Web Rescue entry offers and the three pricing modes (precio de partida, alcance definido, presupuesto personalizado), with the written terms on scope changes, external costs, taxes and maintenance, and a pricing/payment FAQ. All amounts read from `src/data/pricing.ts`; B2B portals, systems, integrations and custom ecommerce publish no figure.
+- **Precios** (`/precios/`) is the public price reference: the scope-specific starting points, the Web Rescue entry offers and the three pricing modes (precio de partida, alcance definido, presupuesto personalizado), with the written terms on scope changes, external costs, taxes and maintenance, and a pricing/payment FAQ. All amounts read from `src/data/pricing.ts`; the standard B2B tool and the order pilot publish their figures; custom B2B portals, systems, integrations and custom ecommerce publish none.
 - Public previews with `status: in-development` (if any are added) require explicit editorial approval and visible status.
 - No language switch, no "Business Mode", no fabricated metrics, guarantees, testimonials or exclusivity language.

@@ -5,8 +5,8 @@
  * - `businessLines`: the three commercial lines of FRN.Q, in priority order.
  *   They drive the Home Services section, the About specialities and the
  *   `knowsAbout` schema.
- *     1. OPERACIONES, AUTOMATIZACIÓN & IA (Operations, Automation & Applied AI) — main line
- *     2. COMERCIO & SISTEMAS B2B (Commerce & Business Systems)
+ *     1. COMERCIO & SISTEMAS B2B (Commerce & Business Systems) — main line
+ *     2. OPERACIONES, AUTOMATIZACIÓN & IA (Operations, Automation & Applied AI)
  *     3. SEGURIDAD & FIABILIDAD (Security & Reliability)
  * - `serviceAreas`: the solution pages behind those lines. B2B and Ecommerce
  *   belong to line 1, Operaciones to line 2; Web corporativa & SEO is a
@@ -157,19 +157,6 @@ export interface BusinessLine {
 export const businessLines: BusinessLine[] = [
   {
     num: "01",
-    id: "operations",
-    title: "Operaciones, Automatización & IA",
-    line: "Operations, Automation & Applied AI",
-    audience: "Empresas con procesos manuales o herramientas desconectadas",
-    problem:
-      "El equipo dedica tiempo a copiar datos, revisar documentos y coordinar tareas entre herramientas que no comparten información.",
-    short:
-      "Diseño e implanto automatizaciones, integraciones e IA aplicada para procesar información, conectar herramientas y reducir trabajo repetitivo, con validación humana donde importa.",
-    href: "/soluciones/sistemas/",
-    linkLabel: "Ver soluciones de operaciones",
-  },
-  {
-    num: "02",
     id: "commerce",
     title: "Comercio & Sistemas B2B",
     line: "Commerce & Business Systems",
@@ -181,6 +168,19 @@ export const businessLines: BusinessLine[] = [
     href: "/soluciones/b2b/",
     linkLabel: "Ver sistemas comerciales",
     related: [{ href: "/soluciones/ecommerce/", label: "Ecommerce & Shopify" }],
+  },
+  {
+    num: "02",
+    id: "operations",
+    title: "Operaciones, Automatización & IA",
+    line: "Operations, Automation & Applied AI",
+    audience: "Empresas con procesos manuales o herramientas desconectadas",
+    problem:
+      "El equipo dedica tiempo a copiar datos, revisar documentos y coordinar tareas entre herramientas que no comparten información.",
+    short:
+      "Diseño e implanto automatizaciones, integraciones e IA aplicada para procesar información, conectar herramientas y reducir trabajo repetitivo, con validación humana donde importa.",
+    href: "/soluciones/sistemas/",
+    linkLabel: "Ver soluciones de operaciones",
   },
   {
     num: "03",

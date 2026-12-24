@@ -1,3 +1,4 @@
+import { formatPrice, orderPilotOffer } from "./pricing";
 import { serviceAreas } from "./services";
 import { webRescueDiagnosis } from "./web-rescue";
 
@@ -126,6 +127,8 @@ export interface SolutionPage {
   operations?: SolutionBlock;
   /** Systems page: symptoms and the decisions behind an integration. */
   systemsDetails?: SystemsDetails;
+  /** Priced entry offer explained on the page, with a link to /precios/. */
+  pilot?: { tag: string; title: string; description: string; label: string };
   /** Contextual sentence rendered above the related evidence. */
   evidenceNote?: string;
   /** Contextual CTA labels, kept specific to each route. */
@@ -657,6 +660,12 @@ export const solutionPages: SolutionPage[] = [
     ],
     relatedSolutions: ["b2b", "sistemas"],
     evidenceCategories: ["b2b"],
+    pilot: {
+      tag: "Piloto",
+      title: "Empieza con un piloto de tres semanas",
+      description: `${formatPrice(orderPilotOffer.amount)} sin IVA, con alcance definido: un canal de entrada, pedidos reales de tu empresa, revisión humana y salida a Excel o CSV. Pagas el 50 % al empezar y el 50 % al superar una prueba que pactamos por escrito.`,
+      label: "Ver precios",
+    },
     evidenceNote:
       "El proyecto relacionado es un portal B2B con pedido por referencia, reposición y administración de pedidos. Todavía no hay publicado un caso de automatización con ERP o CRM.",
     ctas: {
@@ -668,6 +677,7 @@ export const solutionPages: SolutionPage[] = [
       { href: "#problema", label: "El problema" },
       { href: "#decision", label: "Qué automatizar" },
       { href: "#alcance", label: "Alcance" },
+      { href: "#piloto", label: "Piloto" },
       { href: "#proceso", label: "Proceso" },
       { href: "#faq-title", label: "Preguntas frecuentes" },
     ],
@@ -683,7 +693,7 @@ export const solutionPages: SolutionPage[] = [
       },
       {
         q: "¿Cuánto cuesta automatizar la gestión de pedidos?",
-        a: "No hay tarifa cerrada: depende de los sistemas implicados, el volumen y lo crítico que sea el proceso. Presupuesto después de entender el alcance, con entregables y límites por escrito.",
+        a: `El piloto de entrada de pedidos cuesta ${formatPrice(orderPilotOffer.amount)} sin IVA, con alcance definido. Fuera de ese alcance depende de los sistemas implicados, el volumen y lo crítico que sea el proceso: presupuesto después de entenderlo, con entregables y límites por escrito.`,
       },
       {
         q: "¿Se puede conectar con mi ERP?",

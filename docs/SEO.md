@@ -88,7 +88,7 @@ Google Business Profile is an external eligibility decision, not a site schema t
 
 | Canonical URL | Primary intent | Target boundary |
 |------|------|------|
-| `/` | Ecommerce, B2B portals and corporate web for businesses; brand/entity and contact conversion | Summarizes the four areas without turning the page into a long guide |
+| `/` | B2B orders and portals for distributors and manufacturers; brand/entity and contact conversion | Leads with professional-customer orders, then the three lines |
 | `/soluciones/ecommerce/` | Ecommerce development, Shopify stores and D2C online shops | Storefront/catalogue/checkout; B2B-specific customer pricing stays on the B2B page |
 | `/soluciones/b2b/` | B2B order portals, customer accounts, private catalogues/prices | Manufacturers, distributors and wholesalers with professional buyers; platform-agnostic |
 | `/soluciones/sistemas/` | ERP/CRM/system integrations and operational workflows | Data flows and internal operations; automation is a supporting capability |
@@ -102,7 +102,7 @@ Google Business Profile is an external eligibility decision, not a site schema t
 | Home section `#sol-growth` | Web corporativa & SEO overview, linking to the canonical page | Presented first on the Home as the priority feature plate; the dedicated route carries the search intent |
 | Home section `#revision-web` | Web review and repair (WordPress, Elementor, WooCommerce), local Granada business use cases | A single productized entry block on the Home; its detail, process and offers continue on `/soluciones/revision-web/` |
 | `/soporte/` | Post-launch maintenance, minor changes and evolution of existing sites and systems | Continuity service, scope agreed in writing. No unlimited support or generic response times; the public CARE starting point (from 49 €/mes) is read from `pricing.ts`; evolution, SEO, data and integrations quoted through a specific agreement |
-| `/precios/` | Price and budget research: what a web, a store, maintenance or a repair costs before contacting | Scope-specific starting points and the Web Rescue entry offers read from `pricing.ts`; B2B, systems, integrations and custom ecommerce stay discovery-led, with no published figure |
+| `/precios/` | Price and budget research: what a web, a store, maintenance or a repair costs before contacting | Scope-specific starting points and the Web Rescue entry offers read from `pricing.ts`; the standard B2B tool and order pilot publish figures; custom B2B, systems, integrations and custom ecommerce publish none |
 
 Each published case has a unique, factual `seo.title` and `seo.description`. Public case routes and archive entries include `status: live` plus authorised `in-development` entries (`publicPreview: true`). `kingbelt` sets `serviceArea: ecommerce` and `emilio-faraoni` sets `serviceArea: b2b`, so the matching solution routes list them as evidence with a contextual solution link. `/soluciones/desarrollo-web/` adds corporate/web/website cases (including `asercord-energia`, `cien-mares`, `lucia-millan-psicologia`, `wanda-animalart` and `ilifielt`) as evidence by `category` without asserting an unverified `serviceArea`; those cases link back to it from their own detail page.
 

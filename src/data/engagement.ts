@@ -22,7 +22,7 @@ const careAmount = getPublicAmount("care");
 export const faqItems: FaqItem[] = [
   {
     q: "¿Cuánto cuesta un proyecto?",
-    a: "Consulta los precios de partida para webs, tiendas y mantenimiento. Tras revisar tus necesidades, concretamos una propuesta por escrito con alcance, entregables, calendario y coste. Los portales B2B y sistemas a medida se valoran según el proceso.",
+    a: "Consulta los precios de partida para webs, tiendas y mantenimiento. Tras revisar tus necesidades, concretamos una propuesta por escrito con alcance, entregables, calendario y coste. La herramienta B2B estándar y el piloto de pedidos tienen precio publicado; el portal B2B y los sistemas a medida se valoran según el proceso.",
   },
   {
     q: "¿Cuánto tarda un proyecto?",

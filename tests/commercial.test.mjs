@@ -30,3 +30,12 @@ test("the offer is three business lines in priority order, with web as a complem
   expect(complementaryService.href).toBe("/soluciones/desarrollo-web/");
   expect(isContactType("seguridad")).toBe(true);
 });
+
+test("B2B publishes the standard tool and the order pilot, and keeps the custom portal scoped", () => {
+  const b2b = pricingGroups.find(({ id }) => id === "b2b").offers;
+  expect(b2b.map((offer) => [offer.name, offer.mode, lineAmount(offer)])).toEqual([
+    ["Herramienta B2B estándar", "from", 690],
+    ["Piloto de entrada de pedidos", "fixed", 890],
+    ["Portal B2B o catálogo privado", "scoped", undefined],
+  ]);
+});

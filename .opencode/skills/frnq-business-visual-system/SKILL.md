@@ -155,13 +155,13 @@ Three colours carry the identity. Use the tokens, never raw hex in components.
 
 ## Commercial hierarchy
 
-Keep the depth and evidence of Ecommerce and B2B, while distinguishing the
-**Home acquisition order** from the longer-term specialisation:
+The order is the same everywhere (see `docs/POSITIONING.md`):
 
-1. Web corporativa & SEO (Web & Growth) — the Home accent feature plate.
-2. Ecommerce & Shopify.
-3. Portales & Sistemas B2B.
-4. Sistemas & Integraciones.
+1. Comercio & Sistemas B2B — the Home accent feature plate.
+2. Operaciones, Automatización & IA.
+3. Seguridad & Fiabilidad.
+
+Web corporativa & SEO is complementary.
 
 The case archive retains ecommerce accent / B2B inverted emphasis. Do not
 rebuild the Home into the superseded 2×2 service grid. On inverted surfaces,

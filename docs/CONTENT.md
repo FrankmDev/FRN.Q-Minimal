@@ -24,7 +24,7 @@ All editable commercial copy lives in `src/data/*`:
 | `projects.ts` | Collection accessor (`getProjects`), category/status labels, case groups for `/casos/`, case paths |
 | `guias.ts` | Guides accessor (`getGuides`), `guidePath` and `formatEditorialDate` |
 | `navigation.ts` | Primary navigation and header CTA |
-| `services.ts` | The four commercial areas (Home order: Portales & Sistemas B2B first), each with its problem, outcome and section copy |
+| `services.ts` | `businessLines` (B2B commerce, operations/automation/AI, security, in that order) and the four solution areas behind them, each with its problem, outcome and section copy |
 | `solutions.ts` | The four focused solution pages: unique metadata, audience, process, integration scope, page-specific blocks (`webDetails`, `b2bDetails`), evidence selection, FAQs and cross-links |
 | `pricing.ts` | The public price reference: the published starting points (`START`, `STUDIO`, `PRESENCE`, `BUSINESS`, `SHOPIFY`, `CARE`), the Web Rescue entry offers, the three pricing modes, the written-conditions copy, the `/precios/` FAQ and page copy. Every visible amount comes from here |
 | `support.ts` | The FRN.Q Support page (`/soporte/`) copy: differences, capabilities, scope, onboarding and FAQs. The public CARE starting point is read from `pricing.ts`; `/precios/` remains the full reference |
@@ -105,7 +105,7 @@ Both **KingBelt** and **Emilio Faraoni** are published with status `live`, with 
 
 - **Philosophy:** scope-based pricing. Published starting points orient a defined scope; they are never a universal quote or a fixed total. No guaranteed ROI.
 - **Engagement:** scope agreed after discovery; the on-page FAQ describes pricing and collaboration. Projects are invoiced by milestones fixed in the proposal.
-- **Public price reference:** `src/data/pricing.ts` is the single source of truth, published on `/precios/`. It carries the starting points (`START` from 690 €, `STUDIO` from 990 €, `PRESENCE` from 1.390 €, `BUSINESS` from 1.990 €, `SHOPIFY` from 3.190 €, `CARE` from 49 €/mes), the Web Rescue entry offers and the discovery-led scopes (B2B portals, systems, integrations and custom ecommerce) with no public figure.
+- **Public price reference:** `src/data/pricing.ts` is the single source of truth, published on `/precios/`. It carries the starting points (`START` from 690 €, `STUDIO` from 990 €, `PRESENCE` from 1.390 €, `BUSINESS` from 1.990 €, `SHOPIFY` from 3.190 €, `CARE` from 49 €/mes), the two B2B entry offers (standard tool from 690 €, order-intake pilot 890 €), the Web Rescue entry offers and the discovery-led scopes (custom B2B portals, systems, integrations and custom ecommerce).
 - **Web Rescue:** productized public prices — Diagnóstico Web 360 (99 €, discounted from an eligible repair hired within 30 days) and landing repair (from 299 €); larger repairs are quoted after the review. Amounts live in `pricing.ts`, shown on `/soluciones/revision-web/`, on `/precios/` and in the corporate-web FAQ.
 - **Budget options:** `CONTACT_BUDGETS` in `src/data/contact-contract.ts` (e.g. "Prefiero comentarlo antes", "Hasta 500 €", "Hasta 2.000 €" … "Más de 10.000 €").
 - **Project types:** `CONTACT_TYPES` (ecommerce, portal, sistema → "Sistema / integración", web, reparacion → "Reparación / mejora web", seo, soporte, otro). Solution, repair and support CTAs use their matching `?tipo=` value.
@@ -149,7 +149,7 @@ Guides answer a single pre-hire question and lead to the matching service. They 
 |------|---------|--------|
 | Commercial surfaces | Single Spanish site; `/`, four `/soluciones/` routes, `/soluciones/revision-web/`, `/soporte/`, `/precios/`, `/guias/`, `/casos/` present; Home includes the Web Rescue block | Further routes only with distinct intent and useful evidence |
 | Cases | 10 cases, all published as `status: live` | Add verified UI captures and measurable outcomes as evidence becomes available |
-| Pricing | `/precios/` publishes the scope-specific starting points and the Web Rescue entry offers from `pricing.ts`; B2B, systems, integrations and custom ecommerce stay discovery-led | Keep the published starting points current; no universal price list |
+| Pricing | `/precios/` publishes the scope-specific starting points, the two B2B entry offers and the Web Rescue entry offers from `pricing.ts`; custom B2B portals, systems, integrations and custom ecommerce stay discovery-led | Keep the published starting points current; no universal price list |
 | i18n | Spanish only | Not planned; `.studio` is the English surface |
 
 Do not document future content as shipped.

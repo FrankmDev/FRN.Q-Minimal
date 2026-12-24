@@ -21,9 +21,9 @@ import { portfolioLink } from "../data/site";
 
     <h1 class="hero-title" id="hero-title">
       <span class="hero-line hero-line-top">
-        <span class="hero-part">Soluciones</span>
+        Pedidos de clientes profesionales,
       </span>
-      <span class="hero-line hero-line-bottom"><span class="hero-accent">para empresas.</span></span>
+      <span class="hero-line hero-line-bottom"><span class="hero-accent">en orden.</span></span>
     </h1>
 
     <div class="hero-figure" aria-hidden="true">
@@ -34,7 +34,7 @@ import { portfolioLink } from "../data/site";
 
     <div class="hero-bottom">
       <p class="hero-desc">
-        Analizo cómo trabaja tu empresa, detecto dónde se pierde tiempo o información y diseño una solución viable: automatización, IA aplicada, integración de herramientas o sistemas comerciales. Me encargo de definir el alcance, implantarlo y dejarlo probado y documentado, con seguridad y mantenimiento según lo acordado.
+        Si tus clientes piden por correo, teléfono o WhatsApp y alguien vuelve a teclearlo, reviso cómo entra cada pedido y propongo lo mínimo que lo resuelve: una herramienta estándar, un piloto o un portal a medida. Con Shopify, Holded o desarrollo propio, según lo que encaje.
       </p>
       <div class="hero-actions">
         <a
@@ -42,19 +42,19 @@ import { portfolioLink } from "../data/site";
           class="hero-cta"
           data-track="cta_click"
           data-track-location="hero"
-          data-track-label="Cuéntame qué necesitas mejorar"
+          data-track-label="Revisar cómo entran mis pedidos (45 min)"
         >
-          <span>Cuéntame qué necesitas mejorar</span>
+          <span>Revisar cómo entran mis pedidos (45 min)</span>
           <span aria-hidden="true">→</span>
         </a>
         <a
-          href="/casos/"
+          href="/casos/emilio-faraoni/"
           class="hero-work-link"
           data-track="cta_click"
           data-track-location="hero"
-          data-track-label="Ver casos reales"
+          data-track-label="Ver un portal B2B en producción"
         >
-          <span>Ver casos reales</span>
+          <span>Ver un portal B2B en producción</span>
           <span aria-hidden="true">↘</span>
         </a>
       </div>
@@ -153,12 +153,10 @@ import { portfolioLink } from "../data/site";
     position: relative;
     width: fit-content;
     max-width: 100%;
-    /* Two uppercase lines take 1.78em (2 × 0.84 line-height plus the 0.1em
-       margin of the accent line). The width term holds the longer line at
-       ~85% of the container; the height term caps the size so the hero
-       still clears the fixed header and fits the first screen. */
-    font-size: clamp(2.9rem, min(10.5vw, calc(56svh - 13rem)), 8.25rem);
-    line-height: 0.84;
+    /* The first line is ~16.8em wide in Manrope 800, so 5.5vw keeps it on
+       one line from 900px up; below that it wraps (see the 899px block). */
+    font-size: clamp(3rem, 5.5vw, 4.6rem);
+    line-height: 0.9;
     letter-spacing: -0.085em;
     font-weight: 800;
     text-transform: uppercase;
@@ -172,13 +170,6 @@ import { portfolioLink } from "../data/site";
   .hero-line {
     display: block;
     white-space: nowrap;
-  }
-
-  /* Both words share the first line on wide viewports; on phones each one
-     takes its own line (see the 720px block) so the headline can be much
-     larger without leaving the container. */
-  .hero-part {
-    display: inline;
   }
 
   .hero-line-bottom {
@@ -327,19 +318,10 @@ import { portfolioLink } from "../data/site";
     }
 
     .hero-title {
-      /* Three lines on phones: the widest one ('y sistemas.') is ~6.2em, which
-         pays for a considerably larger headline than the two-line lockup. The
-         top margin drops so the label row and the headline read as one block,
-         and the free height is spent around the spine below. */
+      /* The top margin drops so the label row and the headline read as one
+         block, and the free height is spent around the spine below. */
       margin-top: 0;
       margin-bottom: auto;
-      font-size: clamp(2.2rem, min(12.5vw, calc(56svh - 13rem)), 5rem);
-      line-height: 0.88;
-      letter-spacing: -0.08em;
-    }
-
-    .hero-part {
-      display: block;
     }
 
     .hero-line-bottom {
@@ -374,9 +356,16 @@ import { portfolioLink } from "../data/site";
     }
   }
 
-  @media (max-width: 380px) {
+  @media (max-width: 899px) {
+    .hero-line {
+      white-space: normal;
+    }
+
     .hero-title {
-      font-size: 12vw;
+      /* Widest word ('profesionales,') is ~7.4em: 264px at the 2.25rem floor,
+         inside the 288px content box of a 320px screen. */
+      font-size: clamp(2.25rem, 10vw, 4.5rem);
+      letter-spacing: -0.08em;
     }
   }
 

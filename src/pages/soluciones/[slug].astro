@@ -407,6 +407,19 @@ const faqSchema = {
         </section>
       )}
 
+      {solution.pilot && (
+        <section class="solution-section solution-repair" id="piloto" aria-labelledby="pilot-title">
+          <div class="container">
+            <aside class="repair-plate">
+              <p class="repair-tag mono">{solution.pilot.tag}</p>
+              <h2 id="pilot-title">{solution.pilot.title}</h2>
+              <p class="repair-text">{solution.pilot.description}</p>
+              <a class="solution-contact" href="/precios/">{solution.pilot.label} <span aria-hidden="true">→</span></a>
+            </aside>
+          </div>
+        </section>
+      )}
+
       <section class="solution-section" aria-labelledby="integrations-title">
         <div class="container solution-grid">
           <div>
