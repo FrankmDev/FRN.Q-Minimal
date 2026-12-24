@@ -9,7 +9,7 @@
 export const siteConfig = {
   name: "FRN.Q",
   fullName: "Francisco Muñoz",
-  tagline: "Soluciones para empresas · Sistemas, IA, automatización y seguridad",
+  tagline: "Soluciones para empresas · Automatización, IA y sistemas",
   url: "https://frnq.es",
   /** Public contact address shown across the site. */
   email: "info@frnq.studio",
@@ -35,7 +35,7 @@ export const siteConfig = {
  */
 export const portfolioLink = {
   label: "STUDIO",
-  title: "Portfolio técnico de comercio digital y sistemas B2B", 
+  title: "Portfolio técnico de sistemas empresariales, automatización y comercio digital", 
   href: "https://frnq.studio/",
 } as const;
 

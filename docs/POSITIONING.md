@@ -1,12 +1,12 @@
 # POSITIONING — frnq.es
 
-> **Status:** CURRENT (updated 19-12-2026). Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The Home leads with **Comercio, B2B y sistemas** and presents the offer as three commercial lines (see below). Web Rescue keeps its own route (`/soluciones/revision-web/`) but is no longer shown on the Home.
+> **Status:** CURRENT (updated 24-12-2026). Authoritative business definition for the Spanish commercial surface. Preserve the commercial brutalist identity. The Home leads with **business improvement through operations, automation and applied AI**, followed by commerce systems and security/reliability. Web Rescue remains a complementary entry offer for existing websites.
 
 ## Definition
 
 frnq.es is the **Spanish commercial surface** of FRN.Q, the independent digital practice of Francisco Muñoz (Granada, Spain).
 
-- **frnq.es** — commercial. Spanish. Sells outcomes: ecommerce, B2B commerce, systems, web & growth.
+- **frnq.es** — commercial. Spanish. Sells business outcomes: process improvement, automation, applied AI, integrations, commerce systems and operational reliability.
 - **frnq.studio** — professional/technical portfolio. English. Evidence of craft and engineering. Linked **externally** as `STUDIO ↗` everywhere (header, hero, mobile menu, contact and footer), never merged or duplicated.
 
 frnq.es is **not** a translation of frnq.studio, **not** an English portfolio with a language switch, and **not** an agency site. It is a one-person, named practice with direct execution.
@@ -26,10 +26,10 @@ They buy **outcomes and reduced friction**, not technology. They care about thei
 
 ## Commercial hierarchy (priority order)
 
-Concept shared with frnq.studio: **Business Systems · Commerce · Automation · Security**. The offer is organised in three lines, never shown as equals:
+Concept shared with frnq.studio: **Business Systems · Automation & Applied AI · Commerce · Security**. The offer is organised in three lines, with process improvement and operations first:
 
-1. **COMERCIO & SISTEMAS B2B** (*Commerce & Business Systems*) — main line. Fabricantes, distribuidores, mayoristas and companies selling to professionals: catálogos B2B privados, portales para clientes profesionales, registro y validación de empresas, usuarios, roles y permisos, tarifas por cliente, presupuestos y pedidos, ecommerce and business applications. Solution routes: `/soluciones/b2b/` and `/soluciones/ecommerce/`.
-2. **OPERACIONES & INTEGRACIONES** (*Operations & Integrations*) — CRM/ERP/ecommerce integration, product/customer/order sync, administrative automation, document and data processing, APIs. AI only applied to concrete, reviewable tasks; never chatbots or AI as a hook. Routes: `/soluciones/sistemas/`, `/soluciones/automatizacion-pedidos/`.
+1. **OPERACIONES, AUTOMATIZACIÓN & IA** (*Operations, Automation & Applied AI*) — process analysis, integration between existing tools, administrative automation, document and data processing, internal workflows and bounded AI implementations with human review. Routes: `/soluciones/sistemas/` and focused workflow pages.
+2. **COMERCIO & SISTEMAS B2B** (*Commerce & Business Systems*) — ecommerce and professional commerce: private catalogues, customer portals, company registration and approval, users, roles and permissions, customer-specific pricing, quotes and orders. Routes: `/soluciones/b2b/` and `/soluciones/ecommerce/`.
 3. **SEGURIDAD & FIABILIDAD** (*Security & Reliability*) — applied capability, proportionate to current experience: users and permissions, authentication/authorisation, app configuration, database access policies, secrets, dependencies, backups and recovery, preventive maintenance, deployment/cloud configuration. Route: `/soporte/`. **Never** present FRN.Q as a pentesting, SOC, incident-response, compliance-audit or certification provider, and never promise 24/7 or generic response times.
 
 **Complementary service:** Web corporativa & SEO (`/soluciones/desarrollo-web/`) and web repair (`/soluciones/revision-web/`) remain available and priced, but never lead the positioning. Source of truth: `businessLines` and `complementaryService` in `src/data/services.ts`; `serviceAreas` keeps the solution pages behind the lines.
@@ -40,9 +40,9 @@ Design (UI/UX), frontend development, web, technical/local SEO, analytics, CRO, 
 
 ## Value proposition
 
-> FRN.Q designs and builds digital systems that help companies sell, operate and manage their processes better: ecommerce, B2B portals, internal tools and integrations, built and directed by one person from discovery to launch.
+> FRN.Q helps companies improve how work gets done: analysing processes, selecting and implementing practical solutions across automation, applied AI, integrations, commerce systems and digital tools. Every engagement is scoped around a real business need and delivered directly by Francisco Muñoz.
 >
-> **Positioning (December 2026):** independent technical studio specialised in digital commerce, B2B systems and process integration. Web development, technical SEO and optimisation remain a core capability and an entry point, not the headline. AI appears only as a transversal capability (analysis, connection of tools, efficiency), never as the commercial hook.
+> **Positioning (December 2026):** independent technical practice for business systems, operations, automation and applied AI, with security and reliability built into delivery. Ecommerce, B2B commerce, websites and technical SEO remain available capabilities, but do not define the whole offer. AI is implemented in bounded workflows with human review where needed.
 
 Three durable promises, all defensible:
 
@@ -141,7 +141,7 @@ frnq.studio  English, technical  →  shows craft and evidence (external link)
 
 ## Current status
 
-- **CURRENT.** The Home acquisition order is Portales & Sistemas B2B → Ecommerce & Shopify → Sistemas & Integraciones → Web corporativa & SEO. Its commercial brutalist identity is preserved; the **Revisión y reparación web** block (`#revision-web`) remains the entry offer, with a discreet block for businesses of any type and sector (retail, hospitality, industry, services, professionals and B2B). This does not remove Ecommerce/B2B depth or evidence.
+- **CURRENT.** The Home acquisition order is Operaciones, Automatización & IA → Comercio & Sistemas B2B → Seguridad & Fiabilidad, with Web corporativa & SEO as a complementary service. Its commercial brutalist identity is preserved; the **Revisión y reparación web** block (`#revision-web`) remains the entry offer, with a discreet block for businesses of any type and sector (retail, hospitality, industry, services, professionals and B2B). This does not remove Ecommerce/B2B depth or evidence.
 - The organic-search scope includes static solution routes for Ecommerce & Shopify, Portales & Sistemas B2B, Sistemas & Integraciones and Web corporativa & SEO (`/soluciones/desarrollo-web/`, covering diseño y desarrollo web a medida, including natural Granada relevance on one canonical page), plus the repair-intent route below; these deepen the existing offer without creating new specialisations or city doorway pages.
 - **Repair landing** (`/soluciones/revision-web/`) is the repair-intent page: fixing, updating and improving an existing website (WordPress, Elementor, WooCommerce), starting from the Diagnóstico Web 360 (99 €, descontable de una reparación elegible) and landing repair (desde 299 €) reused from the Home Web Rescue block. Creating or redesigning a site stays on `/soluciones/desarrollo-web/`.
 - Further routes require distinct search intent and useful evidence-led content; no city doorway pages.

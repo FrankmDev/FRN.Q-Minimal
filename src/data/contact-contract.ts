@@ -18,7 +18,7 @@ export const CONTACT_SUBMISSION_ID_PATTERN = /^[A-Za-z0-9_-]{8,64}$/;
 export const CONTACT_TYPES = [
   { value: "portal", label: "Portal B2B / catálogo y pedidos" },
   { value: "ecommerce", label: "Ecommerce / Shopify" },
-  { value: "sistema", label: "Integración / automatización" },
+  { value: "sistema", label: "Automatización / IA aplicada / integraciones" },
   { value: "seguridad", label: "Seguridad / revisión técnica" },
   { value: "soporte", label: "Mantenimiento" },
   { value: "web", label: "Web corporativa" },

@@ -474,18 +474,19 @@ export const solutionPages: SolutionPage[] = [
       "Integración de CRM, ERP y ecommerce, sincronización de productos, clientes y pedidos, automatización administrativa e IA aplicada a tareas concretas.",
     h1: "Conecta los sistemas y datos de tu empresa",
     intro:
-      "Analizo cómo circulan los pedidos, clientes, productos y datos entre las herramientas de tu empresa. A partir de ese mapa, defino qué integrar, qué tarea conviene automatizar y cuándo hace falta una herramienta interna. El objetivo no es automatizarlo todo: es eliminar pasos manuales y errores donde la mejora sea verificable.",
+      "Analizo cómo circula la información y cómo se ejecutan las tareas entre las herramientas de tu empresa. A partir de ese mapa, defino qué integrar, qué automatizar y dónde puede aportar valor la IA: por ejemplo, al extraer datos de documentos, clasificar solicitudes o preparar información para revisión. El objetivo no es automatizarlo todo, sino resolver fricciones concretas con resultados comprobables y supervisión donde importa.",
     audience:
-      "Equipos que gestionan pedidos, stock, facturación, clientes o reporting en varias herramientas y necesitan entender cómo hacerlas trabajar juntas.",
+      "Empresas cuyos equipos gestionan documentación, solicitudes, clientes, operaciones o reporting en varias herramientas y necesitan reducir tareas manuales y mejorar el flujo de información.",
     systemDescription:
-      "El trabajo puede abarcar conexiones entre software existente, automatización de pasos concretos, paneles de operación o una herramienta interna. Se prioriza el flujo que resuelve un problema real, no automatizar por automatizar.",
+      "El trabajo puede abarcar conexiones entre software existente, automatización de tareas, flujos con IA, paneles de operación o herramientas internas. Se prioriza el caso de uso que resuelve un problema real, comprobando antes la calidad de los datos, las integraciones disponibles y el coste de mantenerlo.",
     integrationDescription:
       "Una integración empieza por identificar la fuente de cada dato, cuándo debe actualizarse y qué ocurre si falla. La viabilidad depende de las APIs, permisos, formatos y límites de los sistemas implicados.",
     integrationExamples: [
       "ERP, CRM, ecommerce y herramientas internas",
-      "Datos de pedidos, inventario, clientes y facturación",
-      "Workflows con validación y tratamiento de errores",
-      "Paneles e interfaces para tareas de operación",
+      "Lectura, extracción y clasificación asistida de documentos",
+      "Gestión de solicitudes, avisos, aprobaciones y tareas internas",
+      "Sincronización de datos, reporting y paneles de operación",
+      "Flujos con validación, registro de errores y revisión humana",
     ],
     systemsDetails: {
       tag: "Cómo se decide",

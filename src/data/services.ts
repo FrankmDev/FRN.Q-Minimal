@@ -5,8 +5,8 @@
  * - `businessLines`: the three commercial lines of FRN.Q, in priority order.
  *   They drive the Home Services section, the About specialities and the
  *   `knowsAbout` schema.
- *     1. COMERCIO & SISTEMAS B2B (Commerce & Business Systems) — main line
- *     2. OPERACIONES & INTEGRACIONES (Operations & Integrations)
+ *     1. OPERACIONES, AUTOMATIZACIÓN & IA (Operations, Automation & Applied AI) — main line
+ *     2. COMERCIO & SISTEMAS B2B (Commerce & Business Systems)
  *     3. SEGURIDAD & FIABILIDAD (Security & Reliability)
  * - `serviceAreas`: the solution pages behind those lines. B2B and Ecommerce
  *   belong to line 1, Operaciones to line 2; Web corporativa & SEO is a
@@ -157,30 +157,30 @@ export interface BusinessLine {
 export const businessLines: BusinessLine[] = [
   {
     num: "01",
-    id: "commerce",
-    title: "Comercio & Sistemas B2B",
-    line: "Commerce & Business Systems",
-    audience: "Fabricantes, distribuidores y mayoristas",
+    id: "operations",
+    title: "Operaciones, Automatización & IA",
+    line: "Operations, Automation & Applied AI",
+    audience: "Empresas con procesos manuales o herramientas desconectadas",
     problem:
-      "Tus clientes profesionales piden tarifas y hacen pedidos por email, teléfono o WhatsApp, y el catálogo, las cuentas y los precios se gestionan por separado.",
+      "El equipo dedica tiempo a copiar datos, revisar documentos y coordinar tareas entre herramientas que no comparten información.",
     short:
-      "Catálogos privados, portales para clientes profesionales, validación de empresas, roles, tarifas por cliente, presupuestos y pedidos; también ecommerce y aplicaciones de gestión.",
-    href: "/soluciones/b2b/",
-    linkLabel: "Ver portales B2B",
-    related: [{ href: "/soluciones/ecommerce/", label: "Ecommerce & Shopify" }],
+      "Diseño e implanto automatizaciones, integraciones e IA aplicada para procesar información, conectar herramientas y reducir trabajo repetitivo, con validación humana donde importa.",
+    href: "/soluciones/sistemas/",
+    linkLabel: "Ver soluciones de operaciones",
   },
   {
     num: "02",
-    id: "operations",
-    title: "Operaciones & Integraciones",
-    line: "Operations & Integrations",
-    audience: "Empresas con herramientas desconectadas",
+    id: "commerce",
+    title: "Comercio & Sistemas B2B",
+    line: "Commerce & Business Systems",
+    audience: "Empresas que venden online o a clientes profesionales",
     problem:
-      "Los datos de productos, clientes y pedidos se copian a mano entre la tienda, el CRM, el ERP y las hojas de cálculo.",
+      "Catálogos, clientes, precios y pedidos se gestionan en herramientas separadas y parte del trabajo comercial sigue siendo manual.",
     short:
-      "Integraciones por API, sincronización de datos, automatización administrativa e implantación de IA en flujos concretos: documentos, clasificación, consulta y procesamiento asistido, con revisión humana y límites definidos.",
-    href: "/soluciones/sistemas/",
-    linkLabel: "Ver integraciones",
+      "Ecommerce, portales privados y sistemas comerciales para organizar catálogo, cuentas, tarifas, presupuestos y pedidos.",
+    href: "/soluciones/b2b/",
+    linkLabel: "Ver sistemas comerciales",
+    related: [{ href: "/soluciones/ecommerce/", label: "Ecommerce & Shopify" }],
   },
   {
     num: "03",
@@ -189,11 +189,11 @@ export const businessLines: BusinessLine[] = [
     line: "Security & Reliability",
     audience: "Empresas con una web, tienda o sistema en marcha",
     problem:
-      "Nadie revisa quién tiene acceso a qué, dónde están las credenciales ni si las copias de seguridad se pueden recuperar.",
+      "Nadie revisa de forma periódica quién tiene acceso, cómo se protegen los datos ni si las copias de seguridad pueden recuperarse.",
     short:
-      "Revisión de usuarios, permisos y autenticación, políticas de acceso a datos, secretos, dependencias y despliegues; copias, mantenimiento preventivo y mejoras.",
+      "Revisión de accesos, permisos, autenticación, configuración, dependencias y copias; mantenimiento preventivo y mejoras dentro de un alcance definido.",
     href: "/soporte/",
-    linkLabel: "Ver mantenimiento",
+    linkLabel: "Ver mantenimiento y seguridad",
   },
 ];
 
