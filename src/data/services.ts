@@ -93,7 +93,7 @@ export const serviceAreas: ServiceArea[] = [
     problem:
       "Tu equipo repite tareas, mueve datos a mano y depende de varias herramientas que no comparten la misma información.",
     short:
-      "Conecta CRM, ERP, ecommerce y herramientas internas, y automatiza tareas repetitivas para reducir errores; IA solo en procesos concretos y supervisados.",
+      "Diseña e implanta automatizaciones, integraciones y soluciones de IA para conectar herramientas, procesar información y reducir tareas manuales, con validación y supervisión donde importa.",
     audience: "Empresas con procesos y herramientas desconectados",
     linkLabel: "Ver integraciones",
     problems: [
@@ -105,7 +105,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     includes: [
       "Integraciones entre herramientas y servicios que ya usas",
-      "Automatización de flujos internos, con IA aplicada donde encaja y revisión humana",
+      "Diseño e implantación de flujos automatizados y soluciones de IA, con revisión humana",
       "Herramientas internas, paneles y aplicaciones a medida",
       "Consolidación y medición de datos",
     ],
@@ -178,7 +178,7 @@ export const businessLines: BusinessLine[] = [
     problem:
       "Los datos de productos, clientes y pedidos se copian a mano entre la tienda, el CRM, el ERP y las hojas de cálculo.",
     short:
-      "Integraciones por API, sincronización de productos, clientes y pedidos, automatización administrativa y procesamiento de documentos. IA solo en tareas concretas y revisables.",
+      "Integraciones por API, sincronización de datos, automatización administrativa e implantación de IA en flujos concretos: documentos, clasificación, consulta y procesamiento asistido, con revisión humana y límites definidos.",
     href: "/soluciones/sistemas/",
     linkLabel: "Ver integraciones",
   },
@@ -216,5 +216,5 @@ export const servicesCopy = {
   titleLine: "Para vender.",
   titleHighlight: "Y para operar.",
   lead:
-    "Tres líneas de trabajo, en este orden: el sistema comercial con el que vendes, las integraciones que lo conectan con tu operación y la seguridad y el mantenimiento que lo mantienen fiable.",
+    "Analizo el proceso y combino sistemas comerciales, automatización, IA aplicada, integraciones y seguridad según lo que necesita cada empresa. Tres líneas de trabajo, con alcance y prioridades definidos antes de implantar.",
 } as const;
