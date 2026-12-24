@@ -21,7 +21,7 @@ import { portfolioLink } from "../data/site";
 
     <h1 class="hero-title" id="hero-title">
       <span class="hero-line hero-line-top">
-        Pedidos de clientes profesionales,
+        <span class="hero-part">Pedidos B2B,</span>
       </span>
       <span class="hero-line hero-line-bottom"><span class="hero-accent">en orden.</span></span>
     </h1>
@@ -153,10 +153,12 @@ import { portfolioLink } from "../data/site";
     position: relative;
     width: fit-content;
     max-width: 100%;
-    /* The first line is ~16.8em wide in Manrope 800, so 5.5vw keeps it on
-       one line from 900px up; below that it wraps (see the 899px block). */
-    font-size: clamp(3rem, 5.5vw, 4.6rem);
-    line-height: 0.9;
+    /* Two uppercase lines take 1.78em (2 × 0.84 line-height plus the 0.1em
+       margin of the accent line). The width term holds the longer line at
+       ~85% of the container; the height term caps the size so the hero
+       still clears the fixed header and fits the first screen. */
+    font-size: clamp(2.9rem, min(10.5vw, calc(56svh - 13rem)), 8.25rem);
+    line-height: 0.84;
     letter-spacing: -0.085em;
     font-weight: 800;
     text-transform: uppercase;
@@ -170,6 +172,13 @@ import { portfolioLink } from "../data/site";
   .hero-line {
     display: block;
     white-space: nowrap;
+  }
+
+  /* Both words share the first line on wide viewports; on phones each one
+     takes its own line (see the 720px block) so the headline can be much
+     larger without leaving the container. */
+  .hero-part {
+    display: inline;
   }
 
   .hero-line-bottom {
@@ -318,10 +327,19 @@ import { portfolioLink } from "../data/site";
     }
 
     .hero-title {
-      /* The top margin drops so the label row and the headline read as one
-         block, and the free height is spent around the spine below. */
+      /* Three lines on phones: each phrase fits on its own line, which
+         pays for a considerably larger headline than the two-line lockup. The
+         top margin drops so the label row and the headline read as one block,
+         and the free height is spent around the spine below. */
       margin-top: 0;
       margin-bottom: auto;
+      font-size: clamp(2.2rem, min(12.5vw, calc(56svh - 13rem)), 5rem);
+      line-height: 0.88;
+      letter-spacing: -0.08em;
+    }
+
+    .hero-part {
+      display: block;
     }
 
     .hero-line-bottom {
@@ -356,16 +374,9 @@ import { portfolioLink } from "../data/site";
     }
   }
 
-  @media (max-width: 899px) {
-    .hero-line {
-      white-space: normal;
-    }
-
+  @media (max-width: 380px) {
     .hero-title {
-      /* Widest word ('profesionales,') is ~7.4em: 264px at the 2.25rem floor,
-         inside the 288px content box of a 320px screen. */
-      font-size: clamp(2.25rem, 10vw, 4.5rem);
-      letter-spacing: -0.08em;
+      font-size: 12vw;
     }
   }
 
