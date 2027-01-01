@@ -164,7 +164,7 @@ export const businessLines: BusinessLine[] = [
     problem:
       "Catálogos, clientes, precios y pedidos se gestionan en herramientas separadas y parte del trabajo comercial sigue siendo manual.",
     short:
-      "Ecommerce, portales privados y sistemas comerciales para organizar catálogo, cuentas, tarifas, presupuestos y pedidos.",
+      "Portales donde cada cliente ve sus tarifas y repite pedidos, y tiendas Shopify o a medida conectadas con tu forma de trabajar.",
     href: "/soluciones/b2b/",
     linkLabel: "Ver sistemas comerciales",
     related: [{ href: "/soluciones/ecommerce/", label: "Ecommerce & Shopify" }],
@@ -178,7 +178,7 @@ export const businessLines: BusinessLine[] = [
     problem:
       "El equipo dedica tiempo a copiar datos, revisar documentos y coordinar tareas entre herramientas que no comparten información.",
     short:
-      "Diseño e implanto automatizaciones, integraciones e IA aplicada para procesar información, conectar herramientas y reducir trabajo repetitivo, con validación humana donde importa.",
+      "Pasar pedidos del correo a tu sistema, extraer datos de documentos o sincronizar herramientas: automatización, integraciones e IA aplicada, con validación humana donde importa.",
     href: "/soluciones/sistemas/",
     linkLabel: "Ver soluciones de operaciones",
   },
@@ -191,7 +191,7 @@ export const businessLines: BusinessLine[] = [
     problem:
       "Nadie revisa de forma periódica quién tiene acceso, cómo se protegen los datos ni si las copias de seguridad pueden recuperarse.",
     short:
-      "Revisión de accesos, permisos, autenticación, configuración, dependencias y copias; mantenimiento preventivo y mejoras dentro de un alcance definido.",
+      "Que cada usuario vea solo sus datos, que quien se va pierda el acceso y que las copias se puedan restaurar. Revisión y mantenimiento con alcance definido.",
     href: "/soporte/",
     linkLabel: "Ver mantenimiento y seguridad",
   },

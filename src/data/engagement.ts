@@ -21,6 +21,10 @@ const careAmount = getPublicAmount("care");
 
 export const faqItems: FaqItem[] = [
   {
+    q: "¿Por dónde empezamos?",
+    a: "Por un solo problema. Me cuentas cómo trabajas hoy y qué te frena, y te digo si puedo ayudar. Si hace falta analizarlo a fondo o revisar la seguridad, acordamos alcance y precio antes de empezar.",
+  },
+  {
     q: "¿Cuánto cuesta un proyecto?",
     a: "Consulta los precios de partida para webs, tiendas y mantenimiento. Tras revisar tus necesidades, concretamos una propuesta por escrito con alcance, entregables, calendario y coste. La herramienta B2B estándar y el piloto de pedidos tienen precio publicado; el portal B2B y los sistemas a medida se valoran según el proceso.",
   },
