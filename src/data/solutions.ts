@@ -1,4 +1,4 @@
-import { formatPrice, orderPilotOffer, orderPortalOffer, privateCatalogueOffer } from "./pricing";
+import { formatPrice, getPublicAmount, orderPilotOffer, orderPortalOffer, privateCatalogueOffer } from "./pricing";
 import { serviceAreas } from "./services";
 import { webRescueDiagnosis } from "./web-rescue";
 
@@ -129,6 +129,20 @@ export interface SolutionPage {
   systemsDetails?: SystemsDetails;
   /** Priced entry offer explained on the page, with a link to /precios/. */
   pilot?: { tag: string; title: string; description: string; label: string };
+  /** Free trial shown before the pilot, with a clearly fictitious example. */
+  trial?: {
+    tag: string;
+    title: string;
+    lead: string;
+    messageLabel: string;
+    message: string;
+    tableCaption: string;
+    rows: { product: string; quantity: string; status: string; pending?: boolean }[];
+    note: string;
+    label: string;
+  };
+  /** Optional monthly fee explained right under the pilot. */
+  continuity?: { title: string; description: string; items: SolutionCard[] };
   /** Contextual sentence rendered above the related evidence. */
   evidenceNote?: string;
   /** Contextual CTA labels, kept specific to each route. */
@@ -144,6 +158,8 @@ export interface SolutionPage {
   headings?: Partial<Record<"integrations" | "process" | "evidence", SolutionHeading>>;
   faqs: SolutionFaq[];
 }
+
+const careB2bMonthly = getPublicAmount("care-b2b")!.minimum;
 
 export const solutionPages: SolutionPage[] = [
   {
@@ -664,6 +680,38 @@ export const solutionPages: SolutionPage[] = [
     ],
     relatedSolutions: ["b2b", "sistemas"],
     evidenceCategories: ["b2b"],
+    trial: {
+      tag: "Prueba gratis",
+      title: "Pruébalo con tres pedidos tuyos",
+      lead: "Envíame tres pedidos ya servidos, tal como llegaron y sin datos de tus clientes. Te los devuelvo ordenados línea a línea en un Excel, con las dudas marcadas, para que compruebes el resultado antes de pagar nada.",
+      messageLabel: "Ejemplo ficticio: así llega",
+      message:
+        "Buenas! Para el jueves ponme 6 cajas de vasos de 330, 2 cajas de servilletas negras y 3 botellas de sirope de vainilla. Ah, y del café lo de siempre. Gracias!",
+      tableCaption: "Así lo recibes, con entrega el jueves",
+      rows: [
+        { product: "Vaso 330 ml", quantity: "6 cajas", status: "Claro" },
+        { product: "Servilleta negra", quantity: "2 cajas", status: "Claro" },
+        { product: "Sirope de vainilla", quantity: "3 botellas", status: "Claro" },
+        {
+          product: "Café",
+          quantity: "Sin indicar",
+          status: "Por confirmar: «lo de siempre» no dice cuál ni cuánto",
+          pending: true,
+        },
+      ],
+      note: "Lo que no está claro no se adivina: se marca para que lo confirme una persona.",
+      label: "Probar con tres pedidos míos",
+    },
+    continuity: {
+      title: "Después del piloto, solo si quieres seguir",
+      description: `El piloto no te obliga a continuar. Si lo dejas en uso diario, la cuota parte de ${formatPrice(careB2bMonthly)} al mes sin IVA y sin permanencia. El alcance y las horas se acuerdan por escrito.`,
+      items: [
+        { title: "Vigilancia", description: "Compruebo que los pedidos siguen entrando y reviso errores, copias y permisos." },
+        { title: "Correcciones", description: "Ajusto la lectura cuando cambia la forma de pedir de un cliente o falla un caso." },
+        { title: "Referencias nuevas", description: "Incorporo altas, bajas y cambios de tu catálogo." },
+        { title: "Informe mensual", description: "Pedidos leídos, dudas que pasaron a revisión y fallos corregidos." },
+      ],
+    },
     pilot: {
       tag: "Piloto",
       title: "Empieza con un piloto de tres semanas",
@@ -673,7 +721,7 @@ export const solutionPages: SolutionPage[] = [
     evidenceNote:
       "El proyecto relacionado es un portal B2B con pedido por referencia, reposición y administración de pedidos. Todavía no hay publicado un caso de automatización con ERP o CRM.",
     ctas: {
-      hero: "Solicitar diagnóstico de procesos",
+      hero: "Probar con tres pedidos míos",
       mid: "Solicitar diagnóstico de procesos",
       closing: "Cuéntame cómo gestionas hoy tus pedidos",
     },
@@ -681,7 +729,8 @@ export const solutionPages: SolutionPage[] = [
       { href: "#problema", label: "El problema" },
       { href: "#decision", label: "Qué automatizar" },
       { href: "#alcance", label: "Alcance" },
-      { href: "#piloto", label: "Piloto" },
+      { href: "#prueba", label: "Prueba gratis" },
+      { href: "#piloto", label: "Piloto y cuota" },
       { href: "#proceso", label: "Proceso" },
       { href: "#faq-title", label: "Preguntas frecuentes" },
     ],
@@ -698,6 +747,14 @@ export const solutionPages: SolutionPage[] = [
       {
         q: "¿Cuánto cuesta automatizar la gestión de pedidos?",
         a: `El piloto de entrada de pedidos cuesta ${formatPrice(orderPilotOffer.amount)} sin IVA, con alcance definido. Fuera de ese alcance depende de los sistemas implicados, el volumen y lo crítico que sea el proceso: presupuesto después de entenderlo, con entregables y límites por escrito.`,
+      },
+      {
+        q: "¿No puedo hacerlo yo con ChatGPT?",
+        a: "Para un pedido suelto, sí: lo pegas y te lo ordena. Lo que queda por resolver es el día a día: que nadie tenga que copiar y pegar, que cada línea se compruebe con tus referencias, que las dudas lleguen a una persona y que alguien lo corrija cuando falla. Si con copiar y pegar te basta, no me necesitas.",
+      },
+      {
+        q: "¿Cuándo no me compensa?",
+        a: "Como orientación, compensa a partir de una hora al día pasando pedidos, unas 20 horas al mes. Con media hora al día casi no compensa, y te lo diré. Tampoco es buena idea si casi todos tus pedidos ya entran por un portal o una tienda online.",
       },
       {
         q: "¿Se puede conectar con mi ERP?",
