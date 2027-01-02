@@ -407,6 +407,45 @@ const faqSchema = {
         </section>
       )}
 
+      {solution.trial && (
+        <section class="solution-section solution-section--ruled" id="prueba" aria-labelledby="trial-title">
+          <div class="container">
+            <p class="section-tag">{solution.trial.tag}</p>
+            <h2 id="trial-title">{solution.trial.title}</h2>
+            <p>{solution.trial.lead}</p>
+            <div class="trial-example">
+              <figure class="trial-message">
+                <figcaption class="mono">{solution.trial.messageLabel}</figcaption>
+                <blockquote>{solution.trial.message}</blockquote>
+              </figure>
+              <table class="trial-table">
+                <caption class="mono">{solution.trial.tableCaption}</caption>
+                <thead>
+                  <tr><th scope="col">Producto</th><th scope="col">Cantidad</th><th scope="col">Estado</th></tr>
+                </thead>
+                <tbody>
+                  {solution.trial.rows.map((row) => (
+                    <tr class:list={{ "trial-pending": row.pending }}>
+                      <th scope="row">{row.product}</th>
+                      <td>{row.quantity}</td>
+                      <td>{row.status}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p>{solution.trial.note}</p>
+            <a
+              class="solution-contact"
+              href={contactHref}
+              data-track="cta_click"
+              data-track-location="solution_trial"
+              data-track-slug={solution.slug}
+            >{solution.trial.label} <span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+      )}
+
       {solution.pilot && (
         <section class="solution-section solution-repair" id="piloto" aria-labelledby="pilot-title">
           <div class="container">
@@ -416,6 +455,17 @@ const faqSchema = {
               <p class="repair-text">{solution.pilot.description}</p>
               <a class="solution-contact" href="/precios/">{solution.pilot.label} <span aria-hidden="true">→</span></a>
             </aside>
+            {solution.continuity && (
+              <div class="continuity">
+                <h3>{solution.continuity.title}</h3>
+                <p>{solution.continuity.description}</p>
+                <ul>
+                  {solution.continuity.items.map((item) => (
+                    <li><h4>{item.title}</h4><p>{item.description}</p></li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </section>
       )}
@@ -705,7 +755,26 @@ const faqSchema = {
   .solution-section--dark .b2b-lead, .solution-section--dark .b2b-phases p { color: var(--bg); opacity: 0.78; }
   .solution-section--dark .b2b-phases li { border-color: var(--bg); }
   .solution-section--dark .b2b-step-number { color: var(--accent); }
+  /* Free trial: the message as it arrives next to the ordered result. */
+  .trial-example { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(var(--space-xl), 5vw, var(--space-4xl)); align-items: start; margin-top: var(--space-2xl); }
+  .trial-message { margin: 0; padding: var(--space-lg); border: 3px solid var(--border); }
+  .trial-message blockquote { margin: var(--space-md) 0 0; font-size: 1.0625rem; line-height: 1.6; }
+  .trial-message figcaption, .trial-table caption { font-size: 0.75rem; font-weight: 700; line-height: 1.5; text-align: left; }
+  .trial-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.45; text-align: left; }
+  .trial-table caption { padding-bottom: var(--space-md); }
+  .trial-table th, .trial-table td { padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-bottom: 1px solid var(--border-light); vertical-align: top; overflow-wrap: break-word; }
+  .trial-table thead th { border-bottom: 3px solid var(--border); }
+  .trial-table .trial-pending th, .trial-table .trial-pending td { padding-left: var(--space-sm); background: var(--accent); color: var(--text-on-accent); }
+  /* Optional monthly fee, directly under the pilot plate. */
+  .continuity { margin-top: clamp(var(--space-2xl), 6vw, var(--space-4xl)); }
+  .continuity h3 { max-width: 24ch; font-size: clamp(1.25rem, 2.5vw, 1.75rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.035em; }
+  .continuity ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-lg); margin: var(--space-2xl) 0 0; padding: 0; list-style: none; }
+  .continuity li { padding-top: var(--space-md); border-top: 3px solid var(--border); }
+  .continuity h4 { font-size: 1.125rem; font-weight: 800; line-height: 1.2; }
+  .continuity li p { margin-top: var(--space-sm) !important; font-size: 0.9375rem; line-height: 1.6; }
   @media (max-width: 900px) {
+    .trial-example { grid-template-columns: 1fr; }
+    .continuity ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .scenario-row { grid-template-columns: 3.5rem minmax(0, 1fr); }
     .scenario-includes { grid-column: 2; }
     .mode-cards { grid-template-columns: 1fr; gap: var(--space-xl); }
@@ -719,6 +788,7 @@ const faqSchema = {
     .scope-limits ul { grid-template-columns: 1fr; gap: var(--space-md); }
   }
   @media (max-width: 540px) {
+    .continuity ul { grid-template-columns: 1fr; }
     .solution-page { padding-top: 104px; }
     .solution-breadcrumb { margin-bottom: var(--space-xl); }
     .scenario-row { grid-template-columns: 1fr; gap: var(--space-md); padding: var(--space-lg) 0; }
