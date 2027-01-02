@@ -46,7 +46,7 @@ No `<meta name="keywords">`. No geo meta. No fabricated ratings or reviews.
 - Integration: `@astrojs/sitemap`; filter excludes `/404/` and `/legal/`.
 - `robots.txt` points to `https://frnq.es/sitemap-index.xml`.
 - `robots.txt` allows public pages and disallows `/api/`, which is a POST-only contact endpoint.
-- The sitemap contains 22 commercial URLs with the current ten published cases: `/`, the four `/soluciones/` routes (`ecommerce`, `b2b`, `sistemas`, `desarrollo-web`), `/soluciones/revision-web/`, `/precios/`, `/soporte/`, `/guias/` and its two guides, `/casos/`, and ten `/casos/<slug>/` pages. It has no build-time `lastmod` values.
+- The sitemap contains 24 commercial URLs with the current ten published cases: `/`, `/fabricacion-3d/`, the four `/soluciones/` routes (`ecommerce`, `b2b`, `sistemas`, `desarrollo-web`), `/soluciones/revision-web/`, `/precios/`, `/soporte/`, `/guias/` and its two guides, `/casos/`, and ten `/casos/<slug>/` pages. It has no build-time `lastmod` values.
 - Legal pages remain accessible with self canonicals and `noindex, follow`; they are not search-target pages and are excluded from the commercial sitemap. This keeps required policy pages available to visitors without presenting them as organic landing pages.
 
 ## Robots / noindex
@@ -73,6 +73,7 @@ No `<meta name="keywords">`. No geo meta. No fabricated ratings or reviews.
 | `/casos/` | Published-work `ItemList` + `BreadcrumbList` | `pages/casos/index.astro` |
 | `/casos/<slug>/` | `CreativeWork` + `BreadcrumbList` | `pages/casos/[slug].astro` |
 | `/soporte/` | `Service` with CARE minimum monthly `Offer` + visible-content `FAQPage` + `BreadcrumbList` (Inicio → Soporte) | `pages/soporte/index.astro` |
+| `/fabricacion-3d/` | `Service` + visible-content `FAQPage` + `BreadcrumbList` | `pages/fabricacion-3d/index.astro` |
 | `/precios/` | `OfferCatalog` (only offers with a published amount) + visible-content `FAQPage` + `BreadcrumbList` (Inicio → Precios) | `pages/precios/index.astro` |
 | `/guias/` | Guide `ItemList` + `BreadcrumbList` | `pages/guias/index.astro` |
 | `/guias/<slug>/` | `Article` + `BreadcrumbList`, with authored editorial dates | `pages/guias/[slug].astro` |
@@ -102,7 +103,8 @@ Google Business Profile is an external eligibility decision, not a site schema t
 | Home section `#sol-growth` | Web corporativa & SEO overview, linking to the canonical page | Presented first on the Home as the priority feature plate; the dedicated route carries the search intent |
 | Home section `#revision-web` | Web review and repair (WordPress, Elementor, WooCommerce), local Granada business use cases | A single productized entry block on the Home; its detail, process and offers continue on `/soluciones/revision-web/` |
 | `/soporte/` | Post-launch maintenance, minor changes and evolution of existing sites and systems | Continuity service, scope agreed in writing. No unlimited support or generic response times; the public CARE starting point (from 49 €/mes) is read from `pricing.ts`; evolution, SEO, data and integrations quoted through a specific agreement |
-| `/precios/` | Price and budget research: what a web, a store, maintenance or a repair costs before contacting | Scope-specific starting points and the Web Rescue entry offers read from `pricing.ts`; the standard B2B tool and order pilot publish figures; custom B2B, systems, integrations and custom ecommerce publish none |
+| `/precios/` | Price and budget research: what a web, a store, maintenance or a repair costs before contacting | Scope-specific starting points and the Web Rescue entry offers read from `pricing.ts`; the B2B, integration and CARE B2B offers publish figures; custom ecommerce and large repairs publish none |
+| `/fabricacion-3d/` | Custom 3D-printed pieces for hospitality, events and retail companies | Product families, ordering steps and material limits. No case, price or food-contact claim |
 
 Each published case has a unique, factual `seo.title` and `seo.description`. Public case routes and archive entries include `status: live` plus authorised `in-development` entries (`publicPreview: true`). `kingbelt` sets `serviceArea: ecommerce` and `emilio-faraoni` sets `serviceArea: b2b`, so the matching solution routes list them as evidence with a contextual solution link. `/soluciones/desarrollo-web/` adds corporate/web/website cases (including `asercord-energia`, `cien-mares`, `lucia-millan-psicologia`, `wanda-animalart` and `ilifielt`) as evidence by `category` without asserting an unverified `serviceArea`; those cases link back to it from their own detail page.
 

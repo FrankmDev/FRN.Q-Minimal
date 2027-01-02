@@ -7,7 +7,7 @@ import { supportPrice } from "../src/data/support.ts";
 import { webRescueCopy, webRescueOffers } from "../src/data/web-rescue.ts";
 
 test("the approved public price references stay central and discovery-led work has no figure", () => {
-  expect(publicAmounts.map(({ minimum }) => minimum)).toEqual([690, 990, 1390, 1990, 3190, 49]);
+  expect(publicAmounts.map(({ minimum }) => minimum)).toEqual([690, 990, 1390, 1990, 3190, 49, 150]);
   expect(rescueOffers.slice(0, 2).map(({ amount }) => amount)).toEqual([99, 299]);
   expect(supportPrice.amount).toBe(publicAmounts.find(({ id }) => id === "care").minimum);
   for (const group of pricingGroups) {
@@ -31,11 +31,12 @@ test("the offer is three business lines in priority order, with web as a complem
   expect(isContactType("seguridad")).toBe(true);
 });
 
-test("B2B publishes the standard tool and the order pilot, and keeps the custom portal scoped", () => {
+test("B2B publishes every step, from the standard tool to the order portal", () => {
   const b2b = pricingGroups.find(({ id }) => id === "b2b").offers;
   expect(b2b.map((offer) => [offer.name, offer.mode, lineAmount(offer)])).toEqual([
     ["Herramienta B2B estándar", "from", 690],
     ["Piloto de entrada de pedidos", "fixed", 890],
-    ["Portal B2B o catálogo privado", "scoped", undefined],
+    ["Catálogo privado B2B", "from", 2400],
+    ["Portal de pedidos B2B", "from", 3400],
   ]);
 });

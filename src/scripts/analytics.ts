@@ -98,7 +98,7 @@ export function isGa4MeasurementId(value: unknown): value is string {
 
 export function pageType(path: string): PageType {
   if (path === "/") return "home";
-  if (path.startsWith("/soluciones/")) return "solution";
+  if (path.startsWith("/soluciones/") || path.startsWith("/fabricacion-3d/")) return "solution";
   if (path === "/casos/") return "case_index";
   if (path.startsWith("/casos/")) return "case";
   if (path.startsWith("/guias/")) return "guide";

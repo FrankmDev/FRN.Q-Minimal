@@ -7,6 +7,7 @@ import { siteConfig } from "../data/site";
 import { getPublishedProjects, casePath } from "../data/projects";
 import { solutionPages, solutionPath } from "../data/solutions";
 import { supportPath } from "../data/support";
+import { fabricationPath } from "../data/fabrication";
 import { getGuides, guidePath } from "../data/guias";
 import { webRescuePage } from "../data/web-rescue";
 import { isGa4MeasurementId } from "../scripts/analytics";
@@ -40,6 +41,7 @@ const trackingPages = [
   ...solutionPages.map((solution) => solutionPath(solution.slug)),
   webRescuePage.path,
   supportPath,
+  fabricationPath,
   ...(await getPublishedProjects()).map((project) => casePath(project.slug)),
   ...(await getGuides()).map((guide) => guidePath(guide.slug)),
 ];

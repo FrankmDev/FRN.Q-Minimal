@@ -56,6 +56,7 @@ src/
 │   ├── navigation.ts              # navItems, headerCta
 │   ├── services.ts                # serviceAreas (4, priority order) + servicesCopy
 │   ├── solutions.ts               # copy, metadata, FAQs, process and page-specific blocks for 4 solution routes
+│   ├── fabrication.ts             # /fabricacion-3d/ copy
 │   ├── pricing.ts                 # public price reference: starting points, Web Rescue offers, modes, terms, FAQ, /precios/ copy
 │   ├── web-rescue.ts              # Web Rescue copy: process, public entry offers, Granada use cases, CTA type + repair landing page
 │   ├── support.ts                 # FRN.Q Support copy for /soporte/ (differences, capabilities, scope, onboarding, FAQs); CARE price read from pricing.ts
@@ -71,6 +72,7 @@ src/
 │   ├── index.astro                # Home
 │   ├── soluciones/[slug].astro    # /soluciones/{ecommerce,b2b,sistemas,desarrollo-web}/
 │   ├── soluciones/revision-web.astro # /soluciones/revision-web/ repair-intent landing (shared data/web-rescue.ts)
+│   ├── fabricacion-3d/index.astro # /fabricacion-3d/ 3D-printed pieces for companies (data/fabrication.ts)
 │   ├── precios/index.astro        # /precios/ public price reference (data/pricing.ts)
 │   ├── soporte/index.astro        # /soporte/ FRN.Q Support continuity page (data/support.ts)
 │   ├── casos/index.astro          # /casos/ published-case archive
@@ -121,6 +123,7 @@ tests/*.test.mjs                    # contact API/client, analytics/consent and 
 | `/casos/<slug>/` | `pages/casos/[slug].astro` | `getStaticPaths` from published entries, compact `summary` business reading, solution panel with `?tipo=` CTA (`getSolutionForCase`), `CreativeWork` schema, next-case link |
 | `/guias/` | `pages/guias/index.astro` | Editorial guide index (`getGuides()`), `ItemList` + `BreadcrumbList`; no categories, pagination or CMS |
 | `/guias/<slug>/` | `pages/guias/[slug].astro` | `getStaticPaths` + `render()` from the `guias` collection; `Article` + Inicio → Guías → guide `BreadcrumbList`, visible references and a single service CTA |
+| `/fabricacion-3d/` | `pages/fabricacion-3d/index.astro` | Secondary line in validation, from `data/fabrication.ts`; `Service` + `BreadcrumbList` + visible `FAQPage`; footer link only |
 | `/precios/` | `pages/precios/index.astro` | Public price reference from `data/pricing.ts`; groups offers by solution and scope, `OfferCatalog` (only published amounts) + Inicio → Precios `BreadcrumbList` + visible `FAQPage` |
 | `/soporte/` | `pages/soporte/index.astro` | FRN.Q Support continuity page from `data/support.ts`; `Service` (+ `Offer` for the CARE starting point) + `FAQPage` + `BreadcrumbList`; the CARE amount is read from `data/pricing.ts` |
 | `/legal/` | `pages/legal/index.astro` | Aviso legal; accessible, `noindex, follow`, excluded from sitemap |

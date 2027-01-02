@@ -8,7 +8,7 @@ frnq.es is the **Spanish commercial surface** of FRN.Q, the independent digital 
 
 It is **not** a translation of frnq.studio, **not** an agency, and has **no** language switch or Business Mode.
 
-**Status: CURRENT.** Preserve the existing commercial brutalist identity. The Home leads with **Comercio, B2B y sistemas** (positioning: independent technical studio for business systems, commerce, automation and security) and presents three commercial lines, B2B first. The surface includes four solution pages plus the order-automation page (`soluciones/automatizacion-pedidos`), a distinct repair landing, prices, support, ten cases and two decision-support guides. Web Rescue keeps its route (`/soluciones/revision-web/`) but is no longer on the Home. Add further routes only for distinct intent and useful evidence-led content; no city or doorway pages. Prices live only in `src/data/pricing.ts`.
+**Status: CURRENT.** Preserve the existing commercial brutalist identity. The Home leads with **Comercio, B2B y sistemas** (positioning: independent technical studio for business systems, commerce, automation and security) and presents three commercial lines, B2B first. The surface includes four solution pages plus the order-automation page (`soluciones/automatizacion-pedidos`), a distinct repair landing, prices, support, ten cases and two decision-support guides. Web Rescue keeps its route (`/soluciones/revision-web/`) but is no longer on the Home. `/fabricacion-3d/` is a secondary line in validation, linked from the footer only. Add further routes only for distinct intent and useful evidence-led content; no city or doorway pages. Prices live only in `src/data/pricing.ts`.
 
 - Read `docs/POSITIONING.md` for the business definition and language rules.
 - Read `docs/PRODUCT.md` for principles and roadmap.
@@ -36,9 +36,9 @@ src/
 ├── components/   Header, Hero, Services, WebRescue, HiddenCost, Projects, About, Contact, Footer, SEOHead, CustomCursor, RevealObserver
 ├── content/projects/*.md   case studies (slug = filename)
 ├── content.config.ts
-├── data/         site, navigation, services, solutions, pricing, web-rescue, support, engagement, contact, contact-contract, projects
+├── data/         site, navigation, services, solutions, fabrication, pricing, web-rescue, support, engagement, contact, contact-contract, projects
 ├── layouts/MainLayout.astro
-├── pages/        index, soluciones/[slug], soluciones/revision-web, precios/index, soporte/index, casos/index, casos/[slug], guias/index, guias/[slug], legal/index, legal/privacidad, 404
+├── pages/        index, soluciones/[slug], soluciones/revision-web, precios/index, soporte/index, casos/index, casos/[slug], fabricacion-3d/index, guias/index, guias/[slug], legal/index, legal/privacidad, 404
 ├── scripts/      contact-form, analytics, analytics-consent
 └── styles/       app → tokens, typography, base, motion, composition, utilities
 api/contact.ts

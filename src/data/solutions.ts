@@ -1,4 +1,4 @@
-import { formatPrice, orderPilotOffer } from "./pricing";
+import { formatPrice, orderPilotOffer, orderPortalOffer, privateCatalogueOffer } from "./pricing";
 import { serviceAreas } from "./services";
 import { webRescueDiagnosis } from "./web-rescue";
 
@@ -450,6 +450,10 @@ export const solutionPages: SolutionPage[] = [
       {
         q: "¿Todos los clientes tienen que comprar online?",
         a: "No. El portal puede limitarse a mostrar catálogo y recoger solicitudes de pedido o presupuesto. La compra online se añade cuando encaja con el proceso comercial.",
+      },
+      {
+        q: "¿Cuánto cuesta un portal B2B?",
+        a: `Un catálogo privado con alta de empresas y tarifa por cuenta parte de ${formatPrice(privateCatalogueOffer.amount)}. Un portal con cesta, pedido por referencia, reposición y administración parte de ${formatPrice(orderPortalOffer.amount)}. Son importes sin IVA; el alcance y el precio final se cierran por escrito antes de empezar.`,
       },
       {
         q: "¿Necesito un ERP para tener un catálogo B2B?",

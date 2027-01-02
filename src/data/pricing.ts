@@ -8,8 +8,9 @@
  *   offers are public. They orient a defined scope; they are never a universal
  *   quote or a fixed project total.
  * - B2B publishes two bounded entry offers (the standard-platform tool and the
- *   order-intake pilot). Custom B2B portals, product systems, integrations and
- *   custom ecommerce are discovery-led: no public figure is published.
+ *   order-intake pilot) and a starting point for each custom scope: private
+ *   catalogue, order portal, integration and continuity. Custom ecommerce stays
+ *   discovery-led: no public figure is published.
  * - Every amount lives here once. Pages read it from this module, so a visible
  *   price can never drift from its structured data.
  * - No invented metrics, guarantees or outcome promises.
@@ -21,7 +22,8 @@ export type PricingId =
   | "presence"
   | "business"
   | "shopify"
-  | "care";
+  | "care"
+  | "care-b2b";
 
 export type PricingBilling = "project" | "monthly";
 
@@ -52,6 +54,7 @@ export const publicAmounts: readonly PublicAmount[] = [
   { id: "business", minimum: 1990, billing: "project" },
   { id: "shopify", minimum: 3190, billing: "project" },
   { id: "care", minimum: 49, billing: "monthly" },
+  { id: "care-b2b", minimum: 150, billing: "monthly" },
 ];
 
 export const getPublicAmount = (id: PricingId): PublicAmount | undefined =>
@@ -89,7 +92,7 @@ export const pricingModes: readonly PricingModeInfo[] = [
     num: "03",
     label: "Presupuesto personalizado",
     description:
-      "Portales B2B a medida, sistemas, integraciones y ecommerce a medida. Se presupuestan tras el discovery, según procesos, datos y sistemas implicados.",
+      "Ecommerce a medida y webs con varias incidencias. Se presupuestan tras revisar procesos, datos y sistemas implicados.",
   },
 ];
 
@@ -137,7 +140,7 @@ export const rescueOffers = [
   },
 ] as const satisfies readonly PublicOffer[];
 
-/** Bounded B2B entry offers, also quoted on the order-automation page. */
+/** B2B offers. The order pilot is also quoted on the order-automation page. */
 export const standardB2bOffer = {
   name: "Herramienta B2B estándar",
   mode: "from",
@@ -154,6 +157,33 @@ export const orderPilotOffer = {
   fit: "Probar con pedidos reales de tu empresa antes de decidir una solución mayor.",
   scope:
     "Tres semanas, un canal, revisión humana y salida a Excel o CSV. 50 % al empezar y 50 % al superar una prueba pactada por escrito.",
+} as const satisfies PublicOffer;
+
+export const privateCatalogueOffer = {
+  name: "Catálogo privado B2B",
+  mode: "from",
+  amount: 2400,
+  fit: "Mostrar referencias y tarifas solo a las empresas que apruebas.",
+  scope:
+    "Alta y aprobación de empresas, tarifa por cuenta, búsqueda por referencia y solicitud de pedido por correo.",
+} as const satisfies PublicOffer;
+
+export const orderPortalOffer = {
+  name: "Portal de pedidos B2B",
+  mode: "from",
+  amount: 3400,
+  fit: "Recibir y gestionar los pedidos de clientes profesionales en un solo lugar.",
+  scope:
+    "Todo lo del catálogo privado, más cesta, pedido por referencia, reposición, historial y panel de administración.",
+} as const satisfies PublicOffer;
+
+export const integrationOffer = {
+  name: "Integración o automatización",
+  mode: "from",
+  amount: 1490,
+  fit: "Conectar dos herramientas o automatizar un proceso que hoy se copia a mano.",
+  scope:
+    "Un flujo definido entre sistemas con API o exportación comprobada, con registro de errores y documentación.",
 } as const satisfies PublicOffer;
 
 export interface PricingGroup {
@@ -183,13 +213,8 @@ export const pricingGroups: readonly PricingGroup[] = [
     offers: [
       standardB2bOffer,
       orderPilotOffer,
-      {
-        name: "Portal B2B o catálogo privado",
-        mode: "scoped",
-        fit: "Dar de alta empresas y ofrecer referencias, precios por cuenta y pedidos o solicitudes a clientes profesionales.",
-        scope:
-          "Puede empezar por el catálogo y crecer por fases. Se presupuesta según cuentas, reglas y permisos.",
-      },
+      privateCatalogueOffer,
+      orderPortalOffer,
     ],
   },
   {
@@ -223,13 +248,7 @@ export const pricingGroups: readonly PricingGroup[] = [
     href: "/soluciones/sistemas/",
     hrefLabel: "Ver la solución",
     offers: [
-      {
-        name: "Integraciones y automatización",
-        mode: "scoped",
-        fit: "Datos repartidos entre herramientas y tareas que hoy se copian a mano.",
-        scope:
-          "Depende de las APIs, la calidad de los datos y los sistemas implicados. Se cierra tras revisarlos.",
-      },
+      integrationOffer,
     ],
   },
   {
@@ -245,6 +264,14 @@ export const pricingGroups: readonly PricingGroup[] = [
         mode: "from",
         fit: "Mantener la web o la tienda al día: actualizaciones, copias, contenido, ajustes y pequeñas mejoras.",
         scope: "Cuota mensual sin permanencia obligatoria; el alcance se acuerda.",
+      },
+      {
+        id: "care-b2b",
+        name: "CARE B2B",
+        mode: "from",
+        fit: "Mantener un portal, una integración o una automatización en uso diario.",
+        scope:
+          "Revisión de permisos, copias, errores y dependencias, más ajustes pequeños dentro de las horas acordadas.",
       },
     ],
   },
@@ -337,7 +364,7 @@ export interface PricingFaq {
 export const pricingFaqs: readonly PricingFaq[] = [
   {
     q: "¿Por qué hay precios públicos y también presupuestos?",
-    a: "Porque no todos los proyectos se parecen. Las webs, las tiendas, la herramienta B2B estándar, el piloto de pedidos y el mantenimiento tienen precios publicados para un alcance definido; los portales B2B a medida, los sistemas y el ecommerce a medida dependen de procesos, datos y sistemas que hay que revisar antes de poner una cifra.",
+    a: "Porque no todos los proyectos se parecen. Casi todos los servicios tienen un precio publicado para un alcance definido, incluidos los portales B2B y las integraciones. El ecommerce a medida y las reparaciones grandes dependen de procesos, datos y sistemas que hay que revisar antes de poner una cifra.",
   },
   {
     q: "¿El precio de partida es el precio final?",
@@ -374,7 +401,7 @@ export const pricingCopy = {
   label: "Precios",
   title: "Una inversión según lo que necesitas.",
   lead:
-    "Estos son los precios públicos y los puntos de partida de FRN.Q. Cada solución tiene un alcance distinto, así que no aplico una tarifa única: los proyectos grandes y los portales B2B a medida se presupuestan tras entender qué hay que resolver.",
+    "Estos son los precios públicos y los puntos de partida de FRN.Q. Cada solución tiene un alcance distinto, así que no aplico una tarifa única: el importe final se cierra por escrito después de entender qué hay que resolver.",
   tableTag: "Precios públicos",
   tableTitle: "Qué cuesta cada solución.",
   tableLead:

@@ -24,6 +24,7 @@ export const CONTACT_TYPES = [
   { value: "web", label: "Web corporativa" },
   { value: "reparacion", label: "Reparación / mejora web" },
   { value: "seo", label: "SEO / posicionamiento" },
+  { value: "fabricacion", label: "Fabricación 3D para empresas" },
   { value: "otro", label: "Otro / No lo tengo definido" },
 ] as const;
 

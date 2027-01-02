@@ -59,6 +59,20 @@ Three durable promises, all defensible:
 - Repair, recovery and extension of existing websites (WordPress, Elementor, WooCommerce), with technical/local SEO, Search Console and Google Business Profile.
 - Connected data and measurement across the tools a business already uses.
 
+## Fabricación 3D para empresas (secondary line, in validation)
+
+Custom 3D-printed pieces in small runs for hospitality, catering, events and
+retail: table and buffet identifiers, signage, price stands and counter pieces
+with the client's identity. Route: `/fabricacion-3d/`, linked from the footer only.
+
+- It is a **separate line in commercial validation**. It never appears in the
+  three business lines, the Home hero or the header.
+- No client case is published. Renders are labelled "Visualización conceptual".
+- No food contact, no heat or dishwasher claims, no allergen validation: the
+  client provides and verifies food information.
+- No public price: each quote depends on piece, quantity and finish, after a
+  physical sample is approved.
+
 ## Web Rescue (revisión y reparación web)
 
 A productized, low-friction entry point for businesses that already have a website:
@@ -67,7 +81,7 @@ A productized, low-friction entry point for businesses that already have a websi
 - **Reparación de landing — desde 299 €.** Corrections and improvements on a single page.
 - **Webs mayores — presupuesto.** Quoted after the review, according to incidents and complexity.
 
-Process: **Diagnóstico → Presupuesto → Reparación → Verificación**. The scope and price are agreed in writing before any repair. This block is published on the Home page and its entry offers are the productized part of the repair service; the web starting points, Shopify, Care and the rescue offers are published together on `/precios/`, while B2B, systems, integrations and custom work are quoted after discovery. It is not a new specialisation and does not replace the four commercial areas.
+Process: **Diagnóstico → Presupuesto → Reparación → Verificación**. The scope and price are agreed in writing before any repair. Its entry offers are the productized part of the repair service; they are published with the rest of the starting points on `/precios/`. Custom ecommerce and large repairs are quoted after discovery. It is not a new specialisation and does not replace the four commercial areas.
 
 ## Soporte y mantenimiento (FRN.Q Support)
 
@@ -132,7 +146,7 @@ frnq.studio  English, technical  →  shows craft and evidence (external link)
 - Prices are scope-specific. Published starting points orient a defined scope; they are never a universal quote or a fixed total.
 - The public price reference lives in `src/data/pricing.ts` and is published on `/precios/`: START from 690 €, STUDIO from 990 €, PRESENCE from 1.390 €, BUSINESS from 1.990 €, SHOPIFY from 3.190 € and CARE from 49 €/mes, alongside the Web Rescue entry offers. Every visible amount on the site reads from that module.
 - B2B publishes two bounded offers, excl. VAT: **Herramienta B2B estándar** from 690 € (Holded or Shopify B2B configured with the client's catalogue and price lists; platform licences apart) and **Piloto de entrada de pedidos** at 890 € (three weeks, one channel, the company's real orders, human review, Excel or CSV output; 50 % at start and 50 % after passing a test agreed in writing).
-- Custom B2B portals, product systems, integrations and custom ecommerce stay discovery-led: quoted after discovery, with no public figure.
+- Custom B2B scopes publish a starting point (updated 02-01-2027): **Catálogo privado B2B** from 2.400 €, **Portal de pedidos B2B** from 3.400 €, **Integración o automatización** from 1.490 € and **CARE B2B** from 150 €/mes. Comparable Spanish portals publish 2.500 € and up, so hiding the figure only added friction. Custom ecommerce and large repairs stay discovery-led, with no public figure.
 - The 45-minute order review is free and delivers one page: where orders come in, where time is lost and what I would do.
 - The Web Rescue entry offers are productized and scoped — Diagnóstico Web 360 at 99 € (discounted from an eligible repair hired within 30 days) and landing repair from 299 €. Larger repairs are quoted after the review.
 - FRN.Q Support (mantenimiento y evolución) starts from the published CARE price; each agreement fixes its scope, availability and terms in writing.

@@ -1,0 +1,488 @@
+---
+import { Image } from "astro:assets";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import MainLayout from "../../layouts/MainLayout.astro";
+import tableRender from "../../assets/fabricacion/mesa-y-bufe.jpg";
+import counterRender from "../../assets/fabricacion/vitrina-y-mostrador.jpg";
+import {
+  fabricationCopy as copy,
+  fabricationFamilies,
+  fabricationFaqs,
+  fabricationLimits,
+  fabricationSteps,
+} from "../../data/fabrication";
+import { siteConfig } from "../../data/site";
+
+const canonical = new URL(Astro.url.pathname, Astro.site || siteConfig.url);
+const contactHref = `/?tipo=${copy.cta.type}#contacto`;
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": `${canonical.toString()}#service`,
+  name: "Fabricación 3D para empresas",
+  serviceType: "Diseño e impresión 3D de piezas personalizadas en series cortas",
+  description: copy.meta.description,
+  url: canonical.toString(),
+  provider: { "@id": `${canonical.origin}/#person` },
+  brand: { "@id": `${canonical.origin}/#brand` },
+  areaServed: { "@type": "Country", name: "España" },
+};
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Inicio", item: new URL("/", canonical.origin).toString() },
+    { "@type": "ListItem", position: 2, name: copy.label, item: canonical.toString() },
+  ],
+};
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: fabricationFaqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<MainLayout title={copy.meta.title} description={copy.meta.description}>
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} slot="head" />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} slot="head" />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} slot="head" />
+
+  <Header />
+  <main id="main-content" class="fab-page">
+    <article>
+      <header class="fab-hero">
+        <div class="container">
+          <nav class="fab-breadcrumb" aria-label="Ruta de navegación">
+            <a href="/">Inicio</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{copy.label}</span>
+          </nav>
+          <p class="fab-eyebrow">{copy.eyebrow}</p>
+          <h1>
+            {copy.titleLine}<br />
+            <span class="title-mark">{copy.titleHighlight}</span>
+          </h1>
+          <p class="fab-intro">{copy.intro}</p>
+          <p class="fab-audience"><strong>Para quién:</strong> {copy.audience}</p>
+          <a
+            class="fab-cta-text"
+            href={contactHref}
+            data-contact-type={copy.cta.type}
+            data-track="cta_click"
+            data-track-location="fabricacion_hero"
+          >
+            {copy.cta.label} <span aria-hidden="true">→</span>
+          </a>
+          <figure class="fab-figure fab-figure--lead">
+            <Image
+              src={tableRender}
+              alt={copy.render.tableAlt}
+              widths={[480, 800, 1120]}
+              sizes="(max-width: 1240px) 92vw, 1120px"
+              loading="eager"
+              fetchpriority="high"
+            />
+            <figcaption>{copy.render.note}</figcaption>
+          </figure>
+        </div>
+      </header>
+
+      <section class="fab-section" aria-labelledby="families-title">
+        <div class="container">
+          <span class="section-tag section-tag--inline">{copy.families.tag}</span>
+          <header class="fab-head reveal">
+            <h2 id="families-title">{copy.families.title}</h2>
+          </header>
+          <ol class="family-list reveal">
+            {
+              fabricationFamilies.map((family) => (
+                <li class="family">
+                  <span class="family-num mono" aria-hidden="true">{family.num}</span>
+                  <div>
+                    <h3>{family.title}</h3>
+                    <p class="family-audience">{family.audience}</p>
+                    <p class="family-desc">{family.description}</p>
+                  </div>
+                  <ul class="family-pieces">
+                    {family.pieces.map((piece) => <li>{piece}</li>)}
+                  </ul>
+                </li>
+              ))
+            }
+          </ol>
+        </div>
+      </section>
+
+      <section class="fab-section fab-order" aria-labelledby="order-title">
+        <div class="container fab-order-grid">
+          <div>
+            <p class="fab-eyebrow">{copy.order.tag}</p>
+            <h2 id="order-title">{copy.order.title}</h2>
+            <figure class="fab-figure">
+              <Image
+                src={counterRender}
+                alt={copy.render.counterAlt}
+                widths={[480, 800, 1120]}
+                sizes="(max-width: 760px) 92vw, 640px"
+              />
+              <figcaption>{copy.render.note}</figcaption>
+            </figure>
+          </div>
+          <ol class="order-steps">
+            {
+              fabricationSteps.map((step, index) => (
+                <li>
+                  <span class="order-num mono" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+                  <div>
+                    <h3>{step.title}</h3>
+                    <p>{step.description}</p>
+                  </div>
+                </li>
+              ))
+            }
+          </ol>
+        </div>
+      </section>
+
+      <section class="fab-section" aria-labelledby="limits-title">
+        <div class="container fab-limits">
+          <div>
+            <span class="section-tag section-tag--inline">{copy.limits.tag}</span>
+            <h2 id="limits-title">{copy.limits.title}</h2>
+          </div>
+          <ul class="limit-list reveal">
+            {fabricationLimits.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      </section>
+
+      <section class="fab-section fab-section--faq" aria-labelledby="faq-title">
+        <div class="container">
+          <span class="section-tag section-tag--inline">Preguntas frecuentes</span>
+          <header class="fab-head reveal">
+            <h2 id="faq-title">{copy.faqTitle}</h2>
+          </header>
+          <div class="faq-list reveal">
+            {
+              fabricationFaqs.map((item) => (
+                <details>
+                  <summary>{item.q}</summary>
+                  <p>{item.a}</p>
+                </details>
+              ))
+            }
+          </div>
+        </div>
+      </section>
+
+      <section class="fab-close" aria-labelledby="fab-close-title">
+        <div class="container fab-close-inner">
+          <div>
+            <h2 id="fab-close-title" class="fab-close-title">{copy.cta.label}</h2>
+            <p class="fab-close-lead">{copy.cta.lead}</p>
+          </div>
+          <a
+            class="fab-cta"
+            href={contactHref}
+            data-contact-type={copy.cta.type}
+            data-track="cta_click"
+            data-track-location="fabricacion_close"
+            data-track-label={copy.cta.label}
+          >
+            <span>{copy.cta.label}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+  <Footer />
+</MainLayout>
+
+<style>
+  .fab-page { padding-top: 120px; }
+
+  .mono { font-family: var(--font-mono); }
+
+  /* ---- Hero ---- */
+  .fab-hero {
+    padding: var(--space-2xl) 0 var(--space-3xl);
+    border-bottom: 4px solid var(--border);
+  }
+
+  .fab-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-2xl);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .fab-breadcrumb a { opacity: 0.65; text-underline-offset: 0.25em; }
+  .fab-breadcrumb span { opacity: 0.55; }
+  .fab-breadcrumb [aria-current="page"] { opacity: 1; }
+
+  .fab-eyebrow {
+    margin-bottom: var(--space-md);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .fab-hero h1 {
+    max-width: 17ch;
+    font-size: clamp(2.7rem, 8vw, 7rem);
+    font-weight: 800;
+    line-height: 0.92;
+    letter-spacing: -0.065em;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+  }
+
+  .fab-intro {
+    max-width: 64ch;
+    margin-top: var(--space-xl);
+    font-size: clamp(1.0625rem, 1.8vw, 1.25rem);
+    line-height: 1.6;
+    color: var(--text-secondary);
+  }
+
+  .fab-audience {
+    max-width: 68ch;
+    margin-top: var(--space-lg);
+    line-height: 1.6;
+  }
+
+  .fab-cta-text {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-top: var(--space-xl);
+    font-weight: 800;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+
+  .fab-breadcrumb a:focus-visible,
+  .fab-cta-text:focus-visible { outline: 3px solid var(--text); outline-offset: 4px; }
+
+  /* ---- Generic section rhythm ---- */
+  .fab-section {
+    padding: clamp(var(--space-2xl), 6vw, var(--space-4xl)) 0;
+    border-top: 2px dashed var(--border-light);
+  }
+
+  /* The hero already closes with a solid rule; avoid a doubled divider. */
+  .fab-hero + .fab-section { border-top: none; }
+
+  .fab-section h2 {
+    max-width: 20ch;
+    font-size: clamp(1.8rem, 4vw, 3.25rem);
+    font-weight: 800;
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+    text-transform: uppercase;
+  }
+
+  .fab-head { margin: var(--space-lg) 0 clamp(var(--space-xl), 4vw, var(--space-2xl)); }
+
+  .fab-lead {
+    max-width: 62ch;
+    margin-top: var(--space-lg);
+    line-height: 1.6;
+    color: var(--text-secondary);
+  }
+
+  /* ---- FAQ ---- */
+  .fab-section--faq h2 { max-width: 24ch; }
+
+  .faq-list { max-width: 78ch; }
+
+  .faq-list details {
+    padding: var(--space-md) 0;
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .faq-list details:first-child { border-top: 3px solid var(--border); }
+
+  .faq-list summary {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-md);
+    cursor: pointer;
+    font-size: clamp(1rem, 1.7vw, 1.125rem);
+    font-weight: 700;
+    line-height: 1.45;
+    list-style: none;
+  }
+
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::after {
+    content: "+";
+    flex: 0 0 auto;
+    font-family: var(--font-mono);
+    font-weight: 700;
+  }
+
+  .faq-list details[open] summary::after { content: "−"; }
+
+  .faq-list p {
+    max-width: 68ch;
+    margin-top: var(--space-sm);
+    line-height: 1.6;
+    color: var(--text-secondary);
+  }
+
+  .faq-list summary:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+  /* ---- Close ---- */
+  .fab-close { padding: clamp(var(--space-2xl), 6vw, var(--space-4xl)) 0; }
+
+  .fab-close-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-xl);
+    padding: clamp(var(--space-lg), 3.5vw, var(--space-2xl));
+    border: 4px solid var(--border);
+    background: var(--bg);
+    box-shadow: var(--shadow-brutal-lg);
+  }
+
+  .fab-close-title {
+    font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.055em;
+    text-transform: uppercase;
+  }
+
+  .fab-close-lead {
+    max-width: 52ch;
+    margin-top: var(--space-md);
+    line-height: 1.55;
+    color: var(--text-secondary);
+  }
+
+  .fab-cta {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    gap: var(--space-xl);
+    min-height: 3.25rem;
+    padding: var(--space-sm) var(--space-lg);
+    border: 3px solid var(--border);
+    background: var(--text);
+    color: var(--bg);
+    box-shadow: 6px 6px 0 var(--accent);
+    font-size: 0.8125rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  }
+
+  .fab-cta:hover { transform: translate(-4px, -4px); box-shadow: 10px 10px 0 var(--accent); }
+  .fab-cta span:last-child { transition: transform var(--transition-fast); }
+  .fab-cta:hover span:last-child { transform: translateX(4px); }
+  .fab-cta:focus-visible { outline: 3px solid var(--text); outline-offset: 4px; }
+
+  /* ---- Render frames: offset plates, never side by side ---- */
+  .fab-figure { margin: 0; }
+
+  .fab-figure :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 3px solid var(--border);
+  }
+
+  .fab-figure figcaption {
+    margin-top: var(--space-md);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+  }
+
+  .fab-figure--lead { margin-top: clamp(var(--space-2xl), 6vw, var(--space-4xl)); }
+  .fab-figure--lead :global(img) { box-shadow: 12px 12px 0 var(--accent); }
+  .fab-figure--lead figcaption { margin-top: var(--space-xl); }
+
+  /* ---- Families: ruled rows with a piece index ---- */
+  .family-list { margin: 0; padding: 0; border-top: 3px solid var(--border); list-style: none; }
+
+  .family {
+    display: grid;
+    grid-template-columns: clamp(3.5rem, 7vw, 6rem) minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: var(--space-md) clamp(var(--space-lg), 4vw, var(--space-3xl));
+    padding: clamp(var(--space-xl), 4vw, var(--space-2xl)) 0;
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .family-num { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; color: var(--text-muted); }
+
+  .family h3 {
+    font-size: clamp(1.5rem, 3.4vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.05em;
+  }
+
+  .family-audience { margin-top: var(--space-sm); font-weight: 700; }
+  .family-desc { max-width: 46ch; margin-top: var(--space-md); line-height: 1.6; color: var(--text-secondary); }
+  .family-pieces { margin: 0; padding: 0; list-style: none; }
+  .family-pieces li { padding: var(--space-sm) 0; border-bottom: 1px solid var(--border-light); font-weight: 600; line-height: 1.4; }
+
+  /* ---- Ordering: inverted panel beside the second render ---- */
+  .fab-order { background: var(--text); color: var(--bg); border-top: none; }
+  .fab-order-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(var(--space-xl), 6vw, var(--space-4xl)); align-items: start; }
+  .fab-order h2 { margin-top: var(--space-lg); }
+  .fab-order .fab-figure { margin-top: clamp(var(--space-xl), 4vw, var(--space-2xl)); }
+  .fab-order .fab-figure :global(img) { border-color: var(--bg); }
+  .fab-order .fab-figure figcaption { color: var(--bg); opacity: 0.78; }
+  .order-steps { margin: 0; padding: 0; border-top: 3px solid var(--bg); list-style: none; }
+  .order-steps li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: var(--space-md); padding: var(--space-lg) 0; border-bottom: 1px solid currentColor; }
+  .order-num { font-weight: 700; color: var(--text-accent-inverse); }
+  .order-steps h3 { font-size: clamp(1.1875rem, 2.2vw, 1.5rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.035em; }
+  .order-steps p { max-width: 44ch; margin-top: var(--space-sm); line-height: 1.55; opacity: 0.85; }
+
+  /* ---- Limits ---- */
+  .fab-limits { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: clamp(var(--space-xl), 6vw, var(--space-4xl)); }
+  .fab-limits h2 { margin-top: var(--space-lg); }
+  .limit-list { margin: 0; padding: 0; border-left: 10px solid var(--accent); list-style: none; }
+  .limit-list li { padding: var(--space-md) 0 var(--space-md) var(--space-lg); border-bottom: 1px solid var(--border-light); font-size: clamp(1rem, 1.7vw, 1.125rem); font-weight: 600; line-height: 1.45; }
+  .limit-list li:last-child { border-bottom: none; }
+
+  /* ---- Responsive ---- */
+  @media (max-width: 760px) {
+    .family { grid-template-columns: 2.5rem minmax(0, 1fr); }
+    .family-pieces { grid-column: 2; }
+    .fab-order-grid, .fab-limits { grid-template-columns: 1fr; }
+    .fab-close-inner { align-items: flex-start; flex-direction: column; }
+  }
+
+  @media (max-width: 540px) {
+    .fab-page { padding-top: 104px; }
+    .fab-breadcrumb { margin-bottom: var(--space-xl); }
+    .fab-figure--lead :global(img) { box-shadow: 6px 6px 0 var(--accent); }
+    .fab-cta { width: 100%; justify-content: space-between; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fab-cta, .fab-cta span:last-child { transition: none; }
+  }
+</style>
